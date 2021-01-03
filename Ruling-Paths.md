@@ -28,5 +28,5 @@ Bonus to exploration, sensor range, crit chance
 * **Diplomatic Style** – Charming, relaxed
 * **Orbital Style** – Intricate, detailed, beautiful – Artisan focus – Can use indentured labour
 
-#Vertical Slice
+# Vertical Slice
 Only the lowest rung of active and passive abilities can be viewed or activated in the vertical slice. Fleet, diplomacy and orbital style specialization occurs further along each path.
