@@ -2,7 +2,7 @@ The game will feature both 3D models and 2D digital art. 3D models will be used 
 
 # Character and Interior Environment View
 
-# Space System and Galactic View
+# Star System and Galactic View
 
 # User Interface
 
