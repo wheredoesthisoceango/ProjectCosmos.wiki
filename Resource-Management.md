@@ -47,7 +47,7 @@ Antimatter is used to generate power which is used on the Orbital by every build
 
 Represented as a ratio of stored vs available storage capacity where the numerator is a non-negative integer, and the denominator is an integer greater than zero.
 
-### AI Cores (limited)
+### AI Cores (Rare)
 Advanced AI have been outlawed across the galaxy due to the many various threats they pose and the disruption they can cause. The Orbital has a super core at its centre, constructed by the same race that made the artificial wormhole, and a regular core operating one plate on the Orbital ring. More can be found by exploring the Dwarf Galaxy through the wormhole, which can be used to add additional plates to the Orbital so that more buildings can be built.
 
 Represented as a simple non-negative integer.
