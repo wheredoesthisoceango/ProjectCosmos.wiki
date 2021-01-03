@@ -8,22 +8,27 @@ Population management consists of attracting humans and aliens to the Orbital th
 Residential Districts are required to house the populace - without adequate housing, homelessness will rise leading to deleterious effects. People living in Residential Districts consume resources produced by Commercial Districts, and Energy produced by Industrial Districts. To increase the immigration rate and fill up residential districts, place residential districts near appealing terrain and provide abundant access to medical, security, transit, sanitation, entertainment and arts facilities to satisfy the needs and desires of the populace. 
 
 # Plate Management
-Plates are analogous to the continent plates that exist on Earth, except instead of floating on liquid magma on a planet, they are locked into the base superstructure of the Orbital, on the inner surface of the band. The top surface of Plates are composed of natural terrain features such as grasslands, plains, forests, mountains, rivers and lakes of various sizes.
+Plate management consists of building Districts on the Plate on any non-occupied hexagon, with the aim of placing Districts such that the total value of all the Districts on the Plate is maximized. 
 
-A plate is represented as a series of hexagonal tiles, where each tile is a representation of some terrain type and feature. Districts can be placed on the terrain of plate, and each district requires at least one non-occupied hexagon to be placed. Once a district has been placed on a non-occupied tile, that tile becomes occupied. A plate can support a limited number of districts. The terrain of Plates and placement of Transit Hubs is pre-determined.
+Plates are analogous to continental plates on Earth, except instead of floating on liquid magma on a planet, they are locked into the base superstructure of the Orbital, on the inner surface of the band. The top surface of Plates are composed of natural terrain features such as grasslands, plains, forests, mountains, rivers and lakes of various sizes. Each Plate has a distinct biome, such as forest and grassland, plains, desert, or artic.
+
+A plate is represented as a series of hexagonal tiles, where each tile represents some terrain type and feature. Districts are placed on the surface terrain of the Plate, and each district requires at least one non-occupied hexagon to be placed. Once a district has been placed on a non-occupied tile, that tile becomes occupied. A plate can support a limited number of districts. The terrain of Plates and placement of Transit Hubs is predetermined.
+
+# District Management
+District management consists of placing Districts on a Plate to maximize each Districts base value and bonus adjacency value. It also consists of ensuring each active District is able to function at peak efficiency, and if not then providing resources to improve efficiency or possibly deactivating it.
 
 Districts that require labourers to function can only draw general labour from residents living on the same Plate, while specialized labour can be drawn from any Plate on the Orbital. Districts can gain positive or negative modifiers depending on other districts that are adjacent to them.
 
 ## Residential District
-Receive bonus to overall Satisfaction for adjacent appealing terrain
+* Receive bonus to overall Satisfaction for adjacent appealing terrain
 
 ## Commercial District
 
 ## Industrial District
-Receive bonuses for placement along either edge of the Plate, providing easy access to incoming matter
-Lower the appeal of surrounding area
-Provide power to cities in surrounding area
-Require connection to Trade cities to provide refined goods and matter 
+* Receive bonuses for placement along either edge of the Plate, providing easy access to incoming matter
+* Lower the appeal of surrounding area
+* Provide power to cities in surrounding area
+* Require connection to Trade cities to provide refined goods and matter 
 
 ## Research District
 
