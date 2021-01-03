@@ -8,7 +8,7 @@ Population management consists of attracting humans and aliens to the Orbital th
 Residential Districts are required to house the populace - without adequate housing, homelessness will rise leading to deleterious effects. People living in Residential Districts consume resources produced by Commercial Districts, and Energy produced by Industrial Districts. To increase the immigration rate and fill up residential districts, place residential districts near appealing terrain and provide abundant access to medical, security, transit, sanitation, entertainment and arts facilities to satisfy the needs and desires of the populace. 
 
 ## Satisfaction
-Each Residential District tracks the satisfaction of the residents living within. If Residents are dissatisfied for some period of time they will leave their Residential District and the Orbital. If enough Residential Districts are dissatisfied, immigration will slow down whereas immigration will increase if enough Residential Districts are satisfied. These two effects will also apply to the Ruler's Reputation.
+Each Residential District tracks the satisfaction of the residents living within. If Residents are dissatisfied for some period of time they will leave their Residential District and the Orbital. If enough Residential Districts are dissatisfied, immigration will slow down whereas immigration will increase if enough Residential Districts are satisfied.
 
 # Plate Management
 Plate management consists of building Districts on the Plate on any non-occupied hexagon, with the aim of placing Districts such that the total value of all the Districts on the Plate is maximized. 
