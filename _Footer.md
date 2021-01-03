@@ -1,0 +1,1 @@
+[Home](https://github.com/TachikomaBot/ProjectCosmos/wiki) - [Game Systems](https://github.com/TachikomaBot/ProjectCosmos/wiki/Game-Systems) - [Art Direction](https://github.com/TachikomaBot/ProjectCosmos/wiki/Art-Direction) - [Story and Setting](https://github.com/TachikomaBot/ProjectCosmos/wiki/Story-and-Setting)
