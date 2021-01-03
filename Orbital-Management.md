@@ -7,7 +7,7 @@ Population management consists of attracting humans and aliens to the Orbital th
 
 Residential Districts are required to house the populace - without adequate housing, homelessness will rise leading to deleterious effects. People living in Residential Districts consume resources produced by Commercial Districts, and Energy produced by Industrial Districts. To increase the immigration rate and fill up residential districts, place residential districts near appealing terrain and provide abundant access to medical, security, transit, sanitation, entertainment and arts facilities to satisfy the needs and desires of the populace. 
 
-# Plate
+# Plate Management
 Plates are analogous to the continent plates that exist on Earth, except instead of floating on liquid magma on a planet, they are locked into the base superstructure of the Orbital, on the inner surface of the band. The top surface of Plates are composed of natural terrain features such as grasslands, plains, forests, mountains, rivers and lakes of various sizes.
 
 A plate is represented as a series of hexagonal tiles, where each tile is a representation of some terrain type and feature. Districts can be placed on the terrain of plate, and each district requires at least one non-occupied hexagon to be placed. Once a district has been placed on a non-occupied tile, that tile becomes occupied. A plate can support a limited number of districts. The terrain of Plates and placement of Transit Hubs is pre-determined.
