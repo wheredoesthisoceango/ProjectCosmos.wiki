@@ -22,7 +22,7 @@ Employed in Station security or aboard combat dedicated ships.
 
 Represented as a simple non-negative integer.
 
-## Artisan Specialists
+### Artisan Specialists
 Employed in sectors such as Trade, Entertainment or aboard exploration dedicated ships. 
 
 Represented as a simple non-negative integer.
