@@ -1,5 +1,5 @@
-# Matter
-With Great Power Comes Great Pleasure
+# Matter 
+#### With Great Power Comes Great Pleasure
 
 ## The Pitch
 Chased to the furthest reaches of known space you and your companions discover an ancient alien device with the potential to reshape the galaxy, with you in command. The power is there for the taking if you can seize it, but more importantly, if you can handle it.
@@ -12,3 +12,22 @@ It is a common perception in game funding communities that using Patreon tends t
 
 ## Plot Synopsis
 You and your companions, chased to the far ends of the galaxy and on your last legs, stumble upon an ancient artifact. It is an artificial wormhole that allows for the exploration of a dwarf galaxy that is unexplored. You must rebuild the Orbital station that manages the artificial wormhole to keep your control over it from galactic factions that would try to take it from you. As you go about building and managing the orbital, exploring new lands, and engaging in space battles, you will develop your character, their governing style, and their relationships with other characters, sexual or otherwise.
+
+## Inspirations
+### Games
+Halo
+Frostpunk
+Civilization
+Cities: Skylines
+Subverse
+Stellaris
+
+### Novels 
+The Culture
+
+## Vertical Slice
+Vertical slice specific game alterations will be under their own heading.
+
+The vertical slice will consist of the game’s prologue and first act, finding, activating and taking control of the artifact. This will first involve a tutorial of the fleet combat system, which will involve taking over the Solar system the artifact is in. The player then goes through a tutorial that introduces them to the basic city building mechanics, the research trees and the character progression paths. 
+
+The player will be given a simple goal consisting of getting the first plate of the Orbital up and running and accumulating a certain number of stored resources, income flow, and fleet power. Finally, the player will learn that they will come under attack by a distant enemy in about a year’s time and must prepare for it.
