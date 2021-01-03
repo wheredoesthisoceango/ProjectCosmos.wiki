@@ -5,28 +5,28 @@ It is possible to invest all points into one path or to spread points out into m
 Each path has abilities that provide functional effects that assist in developing and managing your Orbital, fleet, and faction relations.
 
 # Raider
-**Fleet Style** – Swarm – They can’t hit all of us
+* **Fleet Style** – Swarm – They can’t hit all of us
 Bonus to engines, flanking, boarding
-**Diplomatic Style** – Rude, arrogant
-**Orbital Style** – Sprawling, chaotic, dirty – General labour bonus – Can use slavery
+* **Diplomatic Style** – Rude, arrogant
+* **Orbital Style** – Sprawling, chaotic, dirty – General labour bonus – Can use slavery
 
 # Infiltrator
-**Fleet Style** – Stealth – Omae wa mou shindeiru
+* **Fleet Style** – Stealth – Omae wa mou shindeiru
 Bonus to cloaking, ranged, hacking
-**Diplomatic Style** – Calculating, seducing
-**Orbital Style** – Minimalist, efficient, spartan – SciTech focus – Can use robotic workers
+* **Diplomatic Style** – Calculating, seducing
+* **Orbital Style** – Minimalist, efficient, spartan – SciTech focus – Can use robotic workers
 
 # Conqueror
-**Fleet Style** – Overwhelm – Bigger is better
+* **Fleet Style** – Overwhelm – Bigger is better
 Bonus to armour, fields, weapons
-**Diplomatic Style** – Formal, charismatic
-**Orbital Style** – Simple but spacious, grand – Combat focus – Can conscript forces
+* **Diplomatic Style** – Formal, charismatic
+* **Orbital Style** – Simple but spacious, grand – Combat focus – Can conscript forces
 
 # Operator
-**Fleet Style** – Precision – Gotta go fast
+* **Fleet Style** – Precision – Gotta go fast
 Bonus to exploration, sensor range, crit chance
-**Diplomatic Style** – Charming, relaxed
-**Orbital Style** – Intricate, detailed, beautiful – Artisan focus – Can use indentured labour
+* **Diplomatic Style** – Charming, relaxed
+* **Orbital Style** – Intricate, detailed, beautiful – Artisan focus – Can use indentured labour
 
 #Vertical Slice
 Only the lowest rung of active and passive abilities can be viewed or activated in the vertical slice. Fleet, diplomacy and orbital style specialization occurs further along each path.
