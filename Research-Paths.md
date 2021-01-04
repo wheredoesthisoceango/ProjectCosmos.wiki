@@ -20,54 +20,41 @@ Research abilities that raise the defensive strength of the Orbital
 # Plate Districts
 
 ## Residential
-Research upgrades to house more people per Residential District
+Upgrade to house more people per Residential District
 
 ## Commercial
-Research upgrades to extend range of effectiveness
-
-Research upgrades to increase amount of goods provided
-
-Research ability to specialize in providing basic goods or specialty goods
+* Upgrades range of effectiveness
+* Upgrades quantity of goods provided
+* Research ability to specialize in providing basic goods or specialty goods
 
 ## Industrial
-Research upgrades to extend range of effectiveness
-
-Research upgrades to increase amount of energy and products provided
-
-Research ability to specialize in providing more energy or more products
+* Upgrade range of effectiveness
+* Upgrade quantity of energy and products provided
+* Research ability to specialize in providing more energy or more products
 
 ## Research
-Research abilities to increase research productivity
-
-Research ability to specialize in providing fleet research or Orbital research
+* Upgrade research productivity
+* Research ability to specialize in Fleet, Plate or Orbital research
 
 ## Medical
-Research upgrades to extend range of effectiveness
-
-Research upgrades to increase amount of medical services provided
-
-Research ability to specialize in residential or industrial medical services
+* Upgrade range of effectiveness
+* Upgrade quantity of medical services provided
+* Research ability to specialize in Residential or Industrial medical services
 
 ## Sanitation
-Research upgrades to extend range of effectiveness
-
-Research upgrades to increase amount of sanitation services provided
-
-Research ability to specialize in residential or industrial sanitation services
+* Upgrades range of effectiveness
+* Upgrade quantity of sanitation services provided
+* Research ability to specialize in Residential or Industrial sanitation services
 
 ## Entertainment
-Research upgrades to extend range of effectiveness
-
-Research upgrades to increase amount of entertainment provided
-
-Research ability to specialize in basic or specialty entertainment
+* Upgrades range of effectiveness
+* Upgrades quantity of entertainment provided
+* Research ability to specialize in low or high brow entertainment
 
 ## Security
-Research upgrades to extend range of effectiveness
-
-Research upgrades to increase amount of security provided
-
-Research ability to specialize in residential or commercial security
+* Upgrade range of effectiveness
+* Upgrade quantity of security provided
+* Research ability to specialize in Residential or Commercial security
 
 # Ship Systems
 
