@@ -14,15 +14,15 @@ You and your companions, chased to the far ends of the galaxy and on your last l
 
 ## Inspirations
 ### Games
-* Halo
-* Frostpunk
-* Civilization
-* Cities: Skylines
-* Subverse
-* Stellaris
+* Halo (Halo ring, ship, Cortana visual design)
+* Frostpunk (Game Mechanics)
+* Civilization (Game Mechanics)
+* Cities: Skylines (Game Mechanics)
+* Subverse (Visual design)
+* Stellaris (Game Mechanics and Visual Design)
 
 ### Novels 
-* The Culture
+* The Culture (Setting and Story Concepts)
 
 ## Vertical Slice
 Vertical slice specific game alterations will be under their own heading.
