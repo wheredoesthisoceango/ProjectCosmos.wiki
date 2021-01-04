@@ -2,6 +2,7 @@
 
 * [Game Systems](https://github.com/TachikomaBot/ProjectCosmos/wiki/Game-Systems)
   * [Time](https://github.com/TachikomaBot/ProjectCosmos/wiki/Time)
+  * [Diplomacy](https://github.com/TachikomaBot/ProjectCosmos/wiki/Faction-Diplomacy)
   * [Core Game Loops](https://github.com/TachikomaBot/ProjectCosmos/wiki/Core-Game-Loops)
     * [Orbital Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Management)
       * [Plates](https://github.com/TachikomaBot/ProjectCosmos/wiki/Plate-Management)
