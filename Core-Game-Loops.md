@@ -11,4 +11,4 @@ Fleet Management consists of customizing starship templates, constructing ships 
 # Companion Interaction
 Companion Interaction consists of chatting with important characters that are present on the Central AI Hub, and sexual relations with them in your private quarters and elsewhere. 
 
-The player character must transition between different spaces on the Central AI Hub as they manage the other systems, and as the player character moves around to different rooms they have the opportunity to stop for a moment and have a chat.
+The player character must transition between different spaces on the Central AI Hub - to manage the Orbital, to manage the Fleet and to manage their character's progression and research to improve Orbital and Fleet capabilities. As the player character moves around to different rooms they have the opportunity to stop for a moment and have a chat.
