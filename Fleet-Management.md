@@ -1,5 +1,5 @@
 # Combat
-## General Combat
+## Initiation
 To engage in space combat, fleets must be in the same system. There will always be a single rally point in each system that all fleets will travel to at their max speed. This spot can be considered the battlefield.
 
 Before combat, each fleet is decomposed into battle groups that are ordered by effective weapons range.
@@ -21,9 +21,3 @@ There are two primary sections of space available to explore. The relatively sma
 
 ## Events
 When exploring a system, an event is likely to occur that can be resolved in many ways depending on abilities chosen from the ruling paths, and researched abilities.
-
-
-# Vertical Slice
-In the simplified space combat system for the vertical slice, each fleet in a system can be represented by an offensive, defensive and speed integer value. The fleet with the higher speed (or initiative) makes the first attack. After the first attack, each fleet alternates attacking until one fleet’s defence value is reduced to zero. 
-
-For example, consider two fleets. Fleet 1 has an offensive value of 10 and defensive value of 100, while fleet 2 has an offensive value of 10 and defensive value of 50. If fleet 1 attacks first, then fleet 2’s defensive value will be reduced by fleet 1’s offensive value of 10, leaving fleet 2 with a defensive value of 40.
