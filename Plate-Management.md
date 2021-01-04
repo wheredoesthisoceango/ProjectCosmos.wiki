@@ -1,4 +1,3 @@
-# Plate Management
 Plate management consists of building Districts on the Plate on any non-occupied hexagon, with the aim of placing Districts such that the total value of all the Districts on the Plate is maximized. 
 
 Plates are analogous to continental plates on Earth, except instead of floating on liquid magma on a planet, they are locked into the base superstructure of the Orbital, on the inner surface of the band. The top surface of Plates are composed of natural terrain features such as grasslands, plains, forests, mountains, rivers and lakes of various sizes. Each Plate has a distinct biome, such as forest and grassland, plains, desert, or artic.
