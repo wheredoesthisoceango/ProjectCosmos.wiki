@@ -21,39 +21,65 @@ Research abilities that raise the defensive strength of the Orbital
 
 ## Residential
 * Upgrade to house more people per Residential District
+* Upgrade to enable housing for Aliens (provides % modifier to immigration)
+* Upgrade to enable domesticated robotics - Requires Infiltrator ability? (provides Satisfaction)
+* Upgrade to enable domesticated slavery - Requires Raider ability (provides Satisfaction)
+* Upgrade to reduce pollution generated
 
 ## Commercial
 * Upgrades range of effectiveness
-* Upgrades quantity of goods provided
+* Upgrades quantity of finished goods provided
+* Upgrade to reduce required workers to function
 * Research ability to specialize in providing basic goods or specialty goods
+* Upgrade to enable access to Galactic Consumer market (provides Satisfaction)
+* Upgrade to enable access to Galactic Stock market (provides Satisfaction)
+* Upgrade to enable access to Galactic Black market - Requires Operator ability (provides Satisfaction)
 
 ## Industrial
 * Upgrade range of effectiveness
-* Upgrade quantity of energy and products provided
-* Research ability to specialize in providing more energy or more products
+* Upgrade quantity of energy and unfinished goods provided
+* Upgrade to reduce required workers to function
+* Upgrade to reduce pollution generated
+* Upgrade to increase energy efficiency (reduces anti-matter consumed) 
+* Upgrade to increase unfinished goods production efficiency (reduces matter consumed) 
+* Research ability to specialize in providing more energy or more unfinished goods
 
 ## Research
 * Upgrade research productivity
+* Upgrade to reduce required workers to function
+* Upgrade to reduce pollution generated
+* Upgrade to increase energy efficiency (reduces anti-matter consumed) 
 * Research ability to specialize in Fleet, Plate or Orbital research
+* Research ability to enable unethical research - Requires Raider ability? (bonus to research productivity, reduces satisfaction)
 
 ## Medical
 * Upgrade range of effectiveness
 * Upgrade quantity of medical services provided
+* Upgrade to reduce required workers to function
 * Research ability to specialize in Residential or Industrial medical services
+* Upgrade ability to treat aliens (satisfaction bonus)
+* Upgrade ability to provide Cosmetic Genetic/Cybernetic Engineering
+* Upgrade ability to provide Sex/Species Change
 
 ## Sanitation
 * Upgrades range of effectiveness
 * Upgrade quantity of sanitation services provided
-* Research ability to specialize in Residential or Industrial sanitation services
+* Upgrade to reduce required workers to function
+* Research ability to specialize in Residential, Industrial or Research sanitation services
+* Upgrade ability to convert some pollution back into Raw Matter
+* Upgrade ability to scrub air pollution
+* Upgrade ability to filter water pollution - requires placement adjacent to water source?
 
 ## Entertainment
 * Upgrades range of effectiveness
 * Upgrades quantity of entertainment provided
+* Upgrade to reduce required workers to function
 * Research ability to specialize in low or high brow entertainment
 
 ## Security
 * Upgrade range of effectiveness
 * Upgrade quantity of security provided
+* Upgrade to reduce required workers to function
 * Research ability to specialize in Residential or Commercial security
 
 # Ship Systems
