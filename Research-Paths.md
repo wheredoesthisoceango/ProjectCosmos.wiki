@@ -20,7 +20,7 @@ Research abilities that raise the defensive strength of the Orbital
 # Plate Districts
 
 ## Residential
-Upgrade to house more people per Residential District
+* Upgrade to house more people per Residential District
 
 ## Commercial
 * Upgrades range of effectiveness
