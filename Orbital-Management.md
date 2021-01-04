@@ -25,13 +25,21 @@ Districts that require labourers to function can only draw general labour from r
 ## Residential District
 * Receive Satisfaction bonus for adjacent appealing terrain
 
+## Park District
+* Receive adjacency bonus when next to Residential, Entertainment or Medical District
+* Provides appeal to satisfy Residents
+
 ## Commercial District
 * Receive adjacency bonus when next to Residential, Transit or Industrial District
 * Provides goods to satisfy Residents
 
+## Red Light District
+* Receive adjacency bonus when next to Residential, Commercial or Entertainment District
+* Provides special goods and services to satisfy Residents
+
 ## Industrial District
 * Lower the appeal of surrounding area
-* Provides power to cities in surrounding area 
+* Provides power to Districts in surrounding area 
 
 ## Research District
 * Receive adjacency bonus when next to Commercial, Medical or Industrial District
@@ -52,6 +60,36 @@ Districts that require labourers to function can only draw general labour from r
 ## Security District
 * Receive adjacency bonus when next to Commercial or Residential District
 * Provides security services to satisfy Residents
+
+# Unique Districts
+Provide Plate-wide or Orbital-wide satisfaction.
+
+## Desert Oasis Resort
+Must be built adjacent to Desert Oasis. Requires X hexagons of available space.
+
+## Snow Mountain Resort
+Must be built adjacent to Snow-Capped Mountain. Requires X hexagons of available space.
+
+## Hot Spring Resort
+Must be built adjacent to Hot Springs. Requires X hexagons of available space.
+
+## Big Game Hunting Resort
+Must be built adjacent to Forested Grassland or Savannah plains. Requires X hexagons of available space.
+
+## Wine and Beer Tasting Resort
+Must be built adjacent Grassland and River. Requires X hexagons of available space.
+
+## Water Park
+Must be built adjacent to a Lake. Requires X hexagons of available space.
+
+## Amusement Park
+Must be built adjacent to an Entertainment District. Requires X hexagons of available space.
+
+## Beach Resort
+Must be built adjacent to a Sea? Requires X hexagons of available space.
+
+## Casino District?
+Must be built adjacent to a Red Light District. Requires X hexagons of available space.
 
 ## Transit District
 Each Plate has a few pre-determined transit hubs.
