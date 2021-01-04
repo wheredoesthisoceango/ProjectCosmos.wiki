@@ -23,25 +23,35 @@ District management consists of placing Districts on a Plate to maximize each Di
 Districts that require labourers to function can only draw general labour from residents living on the same Plate, while specialized labour can be drawn from any Plate on the Orbital. Districts can gain positive or negative modifiers depending on other districts that are adjacent to them.
 
 ## Residential District
-* Receive bonus to overall Satisfaction for adjacent appealing terrain
+* Receive Satisfaction bonus for adjacent appealing terrain
 
 ## Commercial District
+* Receive adjacency bonus when next to Residential, Transit or Industrial District
+* Provides goods to satisfy Residents
 
 ## Industrial District
-* Receive bonuses for placement along either edge of the Plate, providing easy access to incoming matter
 * Lower the appeal of surrounding area
-* Provide power to cities in surrounding area
-* Require connection to Trade cities to provide refined goods and matter 
+* Provides power to cities in surrounding area 
 
 ## Research District
+* Receive adjacency bonus when next to Commercial, Medical or Industrial District
+* Contributes to Research, increasing speed at which new abilities are researched
 
 ## Medical District
+* Receive adjacency bonus when next to Residential, Research or Industrial District
+* Provides medical services to satisfy Residents
 
 ## Sanitation District
+* Receive adjacency bonus when next to Residential, Medical or Industrial District
+* Provides sanitation services to satisfy Residents
 
 ## Entertainment District
+* Receive adjacency bonus when next to Commercial or Residential District
+* Provides entertainment services to satisfy Residents
 
 ## Security District
+* Receive adjacency bonus when next to Commercial or Residential District
+* Provides security services to satisfy Residents
 
 ## Transit District
 Each Plate has a few pre-determined transit hubs.
@@ -49,3 +59,6 @@ Each Plate has a few pre-determined transit hubs.
 A single super-sonic vacuum tube rail-line runs around the whole Orbital, built into the substructure, connecting all the Plates together.
 
 There are spaceship routes that run between Plates on opposite ends of the Orbital to each other, travelling across space to centralized hubs on each Plate.
+
+# Roads
+Roads form between districts on the same Plate automatically.
