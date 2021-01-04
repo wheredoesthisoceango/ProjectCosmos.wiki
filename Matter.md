@@ -24,8 +24,11 @@ Stellaris
 ### Novels 
 The Culture
 
-## Vertical Slice
-Vertical slice specific game alterations will be under their own heading.
+## Quips
+The player comes (cums) first
+
+## Prototype
+The Prototype will be a vertical slice of the game. Systems that will be altered for the Prototype version will have a heading that notes exactly what the changes will be.
 
 The vertical slice will consist of the game’s prologue and first act, finding, activating and taking control of the artifact. This will first involve a tutorial of the fleet combat system, which will involve taking over the Solar system the artifact is in. The player then goes through a tutorial that introduces them to the basic city building mechanics, the research trees and the character progression paths. 
 
