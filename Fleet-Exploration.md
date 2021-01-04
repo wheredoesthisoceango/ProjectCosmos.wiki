@@ -1,4 +1,3 @@
-# Exploration
 There are two primary sections of space available to explore. The relatively small area of space surrounding the Orbital, and some portion of the dwarf galaxy that is accessed through the artificial wormhole.
 
 ## Events
