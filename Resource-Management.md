@@ -8,22 +8,22 @@ Represented as a ratio of occupied to unoccupied units where the numerator is a 
 The total number of people living on the station. Can be broken down along work specialization. 
 
 ### General Labour
-Employed in all sectors. 
+Employed in all Districts. 
 
 Represented as a simple non-negative integer.
 
 ### SciTech Specialists
-Employed in sectors such as Health, Research or Industry. 
+Employed in Districts such as Medical services, Research or Industry. 
 
 Represented as a simple non-negative integer.
 
 ### Combat Specialists
-Employed in Station security or aboard combat dedicated ships. 
+Employed in Districts such as Security or in the Fleet. 
 
 Represented as a simple non-negative integer.
 
 ### Artisan Specialists
-Employed in sectors such as Trade, Entertainment or aboard exploration dedicated ships. 
+Employed in Districts such as Commercial or Entertainment. 
 
 Represented as a simple non-negative integer.
 
