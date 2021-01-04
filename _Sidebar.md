@@ -2,7 +2,6 @@
 
 * [Game Systems](https://github.com/TachikomaBot/ProjectCosmos/wiki/Game-Systems)
   * [Time](https://github.com/TachikomaBot/ProjectCosmos/wiki/Time)
-  * [Diplomacy](https://github.com/TachikomaBot/ProjectCosmos/wiki/Faction-Diplomacy)
   * [Core Game Loops](https://github.com/TachikomaBot/ProjectCosmos/wiki/Core-Game-Loops)
     * [Orbital Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Management)
       * [Plates](https://github.com/TachikomaBot/ProjectCosmos/wiki/Plate-Management)
@@ -20,6 +19,7 @@
     * [Sexual Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Sexual-Paths)
     * [Ruling Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ruling-Paths)
     * [Research Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Research-Paths)
+  * [Diplomacy](https://github.com/TachikomaBot/ProjectCosmos/wiki/Faction-Diplomacy)
 
 * [Art Direction](https://github.com/TachikomaBot/ProjectCosmos/wiki/Art-Direction)
   * [Character and Interior Environment View](https://github.com/TachikomaBot/ProjectCosmos/wiki/Character-and-Interior-Environment-View)
