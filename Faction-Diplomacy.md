@@ -1,0 +1,1 @@
+Use diplomacy to engage with the Organized Factions of the Galaxy, to declare war, negotiate peace, discuss trade opportunities or more intimate matters.
