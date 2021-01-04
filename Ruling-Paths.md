@@ -5,30 +5,22 @@ It is possible to invest all points into one path or to spread points out into m
 Each path has abilities that provide functional effects that assist in developing and managing your Orbital, fleet, and faction relations.
 
 # Raider
-* **Fleet Style** – Swarm – They can’t hit all of us
-
-Bonus to engines, flanking, boarding
+* **Fleet Style** – Swarm – They can’t hit all of us - Bonus to engines, flanking, boarding
 * **Diplomatic Style** – Rude, arrogant
 * **Orbital Style** – Sprawling, chaotic, dirty
 
 # Infiltrator
-* **Fleet Style** – Stealth – Omae wa mou shindeiru
-
-Bonus to cloaking, ranged, hacking
+* **Fleet Style** – Stealth – Omae wa mou shindeiru - Bonus to cloaking, ranged, hacking
 * **Diplomatic Style** – Calculating, seducing
 * **Orbital Style** – Minimalist, efficient, spartan
 
 # Conqueror
-* **Fleet Style** – Overwhelm – Bigger is better
-
-Bonus to armour, fields, weapons
+* **Fleet Style** – Overwhelm – Bigger is better - Bonus to armour, fields, weapons
 * **Diplomatic Style** – Formal, charismatic
 * **Orbital Style** – Simple but spacious, grand
 
 # Operator
-* **Fleet Style** – Precision – Gotta go fast
-
-Bonus to exploration, sensor range, crit chance
+* **Fleet Style** – Precision – Gotta go fast - Bonus to exploration, sensor range, crit chance
 * **Diplomatic Style** – Charming, relaxed
 * **Orbital Style** – Intricate, detailed, beautiful
 
