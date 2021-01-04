@@ -1,8 +1,8 @@
 * [Main Page](https://github.com/TachikomaBot/ProjectCosmos/wiki/Matter)
 
 * [Game Systems](https://github.com/TachikomaBot/ProjectCosmos/wiki/Game-Systems)
+  * [Time](https://github.com/TachikomaBot/ProjectCosmos/wiki/Time)
   * [Core Game Loops](https://github.com/TachikomaBot/ProjectCosmos/wiki/Core-Game-Loops)
-    * [Time Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Time-Management)
     * [Orbital Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Management)
     * [Resource Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Resource-Management)
     * [Exporation](https://github.com/TachikomaBot/ProjectCosmos/wiki/Exporation)
