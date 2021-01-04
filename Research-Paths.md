@@ -3,22 +3,54 @@ Research technologies that will enable you to develop and specialize your city, 
 # Orbital Facilities
 
 ## Residential
+Research upgrades to house more people per Residential District
 
 ## Commercial
+Research upgrades to extend range of effectiveness
+
+Research upgrades to increase amount of goods provided
+
+Research ability to specialize in providing basic goods or specialty goods
 
 ## Industrial
+Research upgrades to extend range of effectiveness
+
+Research upgrades to increase amount of energy and products provided
+
+Research ability to specialize in providing more energy or more products
 
 ## Research
+Research abilities to increase research productivity
+
+Research ability to specialize in providing fleet research or Orbital research
 
 ## Medical
+Research upgrades to extend range of effectiveness
+
+Research upgrades to increase amount of medical services provided
+
+Research ability to specialize in residential or industrial medical services
 
 ## Sanitation
+Research upgrades to extend range of effectiveness
+
+Research upgrades to increase amount of sanitation services provided
+
+Research ability to specialize in residential or industrial sanitation services
 
 ## Entertainment
+Research upgrades to extend range of effectiveness
+
+Research upgrades to increase amount of entertainment provided
+
+Research ability to specialize in basic or specialty entertainment
 
 ## Security
+Research upgrades to extend range of effectiveness
 
-## Transit
+Research upgrades to increase amount of security provided
+
+Research ability to specialize in residential or commercial security
 
 # Ship Systems
 
@@ -50,7 +82,7 @@ Determines evasiveness and weapon targeting in combat
 ## Centralized Compute
 Determines offensive and defensive electronic warfare capabilities
 
-# Personal Equipment or Enhancements
+# Consumer Tech
 ## Cybernetics
 
 ## Robotics
