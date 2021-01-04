@@ -35,7 +35,7 @@ Districts that require labourers to function can only draw general labour from r
 
 ## Red Light District
 * Receive adjacency bonus when next to Residential, Commercial or Entertainment District
-* Provides special goods and services to satisfy Residents
+* Provides sexual goods and services to satisfy Residents
 
 ## Industrial District
 * Lower the appeal of surrounding area
