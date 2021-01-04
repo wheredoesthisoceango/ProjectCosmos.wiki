@@ -1,3 +1,9 @@
+# Templating
+
+# Construction and Repairs
+
+# Organization
+
 # Combat
 ## Initiation
 To engage in space combat, fleets must be in the same system. There will always be a single rally point in each system that all fleets will travel to at their max speed. This spot can be considered the battlefield.
