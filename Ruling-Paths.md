@@ -8,25 +8,23 @@ Each path has abilities that provide functional effects that assist in developin
 * **Fleet Style** – Swarm – They can’t hit all of us
 Bonus to engines, flanking, boarding
 * **Diplomatic Style** – Rude, arrogant
-* **Orbital Style** – Sprawling, chaotic, dirty – General labour bonus – Can use slavery
+* **Orbital Style** – Sprawling, chaotic, dirty
 
 # Infiltrator
 * **Fleet Style** – Stealth – Omae wa mou shindeiru
 Bonus to cloaking, ranged, hacking
 * **Diplomatic Style** – Calculating, seducing
-* **Orbital Style** – Minimalist, efficient, spartan – SciTech focus – Can use robotic workers
+* **Orbital Style** – Minimalist, efficient, spartan
 
 # Conqueror
 * **Fleet Style** – Overwhelm – Bigger is better
 Bonus to armour, fields, weapons
 * **Diplomatic Style** – Formal, charismatic
-* **Orbital Style** – Simple but spacious, grand – Combat focus – Can conscript forces
+* **Orbital Style** – Simple but spacious, grand
 
 # Operator
 * **Fleet Style** – Precision – Gotta go fast
 Bonus to exploration, sensor range, crit chance
 * **Diplomatic Style** – Charming, relaxed
-* **Orbital Style** – Intricate, detailed, beautiful – Artisan focus – Can use indentured labour
+* **Orbital Style** – Intricate, detailed, beautiful
 
-# Vertical Slice
-Only the lowest rung of active and passive abilities can be viewed or activated in the vertical slice. Fleet, diplomacy and orbital style specialization occurs further along each path.
