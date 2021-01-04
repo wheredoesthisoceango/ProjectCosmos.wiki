@@ -8,11 +8,6 @@ Orbital Management consists of developing the Orbital, by managing the placement
 # Fleet Management
 Fleet Management consists of customizing starship templates, constructing ships from templates, repairing fleets, organizing ships into fleets, deploying fleets to distant star systems to accomplish various tasks and choosing how fleets should act when they encounter certain events.
 
-# Player Character and System Progression
-Player Character Progression consists of developing the player character through four play styles that influence how they run the Orbital and the Fleet, and how the player character develops in their sexual relations with other characters. 
-
-System Progression consists of research into the various systems that underpin the Orbital and the Fleet, to improve mechanics the player has access to or gain access to new mechanics.
-
 # Companion Interaction
 Companion Interaction consists of chatting with important characters that are present on the Central AI Hub, and sexual relations with them in your private quarters and elsewhere. 
 
