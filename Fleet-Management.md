@@ -1,8 +1,11 @@
 # Templating
-
-# Construction and Repairs
+Customize basic ship templates according to a variety of factors such as resource cost, time to construct, and intended purpose. 
 
 # Organization
+To create a fleet of ships, the player can create a new fleet organizational unit and add ship templates in desired quantities to it. A fleet can contain a limited number of ship templates, and ships in total.
+
+# Construction and Repairs
+Add a fleet to the shipyard construction queue to either construct all the ships in it, to construct ships that are missing, or to repair that fleet. A shipyard can only support the work of one fleet at a time.
 
 # Combat
 ## Initiation
