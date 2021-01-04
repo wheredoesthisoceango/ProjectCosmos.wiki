@@ -62,7 +62,7 @@ Districts that require labourers to function can only draw general labour from r
 * Provides security services to satisfy Residents
 
 # Unique Districts
-Provide Plate-wide or Orbital-wide satisfaction.
+Provide Plate-wide or Orbital-wide satisfaction. Limit one per Plate or Orbital, depending on the unique District.
 
 ## Desert Oasis Resort
 Must be built adjacent to Desert Oasis. Requires X hexagons of available space.
