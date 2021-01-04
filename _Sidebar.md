@@ -7,7 +7,7 @@
     * [Resource Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Resource-Management)
     * [Exporation](https://github.com/TachikomaBot/ProjectCosmos/wiki/Exporation)
     * [Space Combat](https://github.com/TachikomaBot/ProjectCosmos/wiki/Space-Combat)
-  * Player Progression
+  * [Player Character and System Progression](https://github.com/TachikomaBot/ProjectCosmos/wiki/Player-Character-and-System-Progression)
     * [Experience Points](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Management)
     * [Sexual Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Sexual-Paths)
     * [Ruling Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ruling-Paths)
