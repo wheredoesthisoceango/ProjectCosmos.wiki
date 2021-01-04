@@ -1,0 +1,7 @@
+# Population Management
+Population management consists of attracting humans and aliens to the Orbital through immigration from elsewhere in the Galaxy, to live and work in Districts that produce Matter that can be used to further develop the Orbital, the Fleet, and perform Research. A higher population means there are more workers available to be employed in Districts that require them. 
+
+Residential Districts are required to house the populace - without adequate housing, homelessness will rise leading to deleterious effects. People living in Residential Districts consume resources produced by Commercial Districts, and Energy produced by Industrial Districts. To increase the immigration rate and fill up residential districts, place residential districts near appealing terrain and provide abundant access to medical, security, transit, sanitation, entertainment and arts facilities to satisfy the needs and desires of the populace. 
+
+## Satisfaction
+Each Residential District tracks the satisfaction of the residents living within. If Residents are dissatisfied for some period of time they will leave their Residential District and the Orbital. If enough Residential Districts are dissatisfied, immigration will slow down whereas immigration will increase if enough Residential Districts are satisfied.
