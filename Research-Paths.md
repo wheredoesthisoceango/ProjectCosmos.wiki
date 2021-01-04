@@ -86,28 +86,41 @@ Determines evasiveness and weapon targeting in combat
 ## Centralized Compute
 Determines offensive and defensive electronic warfare capabilities
 
-# Consumer Tech
+# Combat Gear and Consumer SexTech
+Provides combat gear to operatives in the field that enable unique solutions to Exploration Events.
+
+Enables the use of SexTech by the player character and other inhabitants on the Orbital.
+
 ## Cybernetics
+* Basic and improved cybernetic networking (see, hear, feel, experience another)
 
 ## Robotics
+* Basic and improved bots
 
 ## Genetic Engineering
+* Basic and improved biological strength, speed, durability, physical senses
+* Drug gland?
 
 ## Behaviour Modification
+* Modified pain/pleasure thresholds, submission to authority, modified desires, modified personality
 
 ## Gear and Apparel
+* Basic and improved personal armor, fields
+* Unique bondage apparel?
 
 ## Weapons
+* Basic and improved small arms 
 
 ## Tools
 * Multi-Repair Tool
 * Advanced Translator
-* Personal Comms
 * Quick Hacks?
 * Auto-Lockpick?
 * IR / Night vision?
+* Unique BDSM tools?
 
 ## Meds and Stims
+* Basic and improved medicines and stimulants
 
 # Vertical Slice
 Only the lowest rung of active and passive abilities can be viewed or researched in the vertical slice.
