@@ -6,6 +6,7 @@
     * [Orbital Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Management)
     * [Resource Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Resource-Management)
     * [Fleet Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Fleet-Management)
+      * [Ship Templates](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Templates)
       * [Combat](https://github.com/TachikomaBot/ProjectCosmos/wiki/Fleet-Combat)
       * [Exploration](https://github.com/TachikomaBot/ProjectCosmos/wiki/Fleet-Exploration)
     * [Character Interaction](https://github.com/TachikomaBot/ProjectCosmos/wiki/Character-Interaction)
