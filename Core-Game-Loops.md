@@ -14,3 +14,7 @@ Fleet Management consists of creating and customizing starship templates, constr
 Character Interaction consists of chatting with important characters that are present on the Central AI Hub, and sexual relations with them in your private quarters and elsewhere. 
 
 The player character must transition between different spaces on the Central AI Hub - to manage the Orbital, to manage the Fleet and to manage their character's progression and research to improve Orbital and Fleet capabilities. As the player character moves around to different rooms they have the opportunity to stop for a moment and have a chat.
+
+# Prototype
+
+All core game loops will be playable in the prototype, but only components that would be available in the early portion of the game.
