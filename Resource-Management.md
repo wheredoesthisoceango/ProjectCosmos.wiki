@@ -15,22 +15,22 @@ The fraction of the population living on the Orbital that do not have any work o
 Represented as a ratio of employed to unemployed people where the numerator is a non-negative integer, and the denominator is an integer greater than zero.
 
 ## Raw Matter
-Raw matter is collected from secure, claimed systems and warped to the Orbital. From there it is guided onto a path into the Orbital sub-structure where it can be processed by Industrial facilities. This occurs without player control, and acts as a passive ‘income’ the player generates by claiming and securing systems. Each system has a limited quantity of collectable raw matter. Certain playstyles can extract more from a system (max extraction vs conservationist)
+Raw matter is collected from secure, claimed systems and warped to the Orbital. From there it is guided onto a path into the Orbital sub-structure where it can be processed by Matter Refinery Districts, which are constructed by the player on Plates. Each solar system has a limited quantity of collectable raw matter. Certain playstyles can extract more from a system (exploitation vs conservation)
 
 Represented as a ratio of stored vs available storage capacity where the numerator is a non-negative integer, and the denominator is an integer greater than zero.
 
 ## Smatter (Smart Matter)
-Smatter, or smart matter, is a form of all-purpose matter that when linked to an AI core with sufficient processing power can be used to construct any building on the Orbital. 
+Smatter, or smart matter, is a form of all-purpose matter that when linked to an AI core with sufficient processing power can be used to construct whole Districts and other consumer goods used on the Orbital. 
 
 Represented as a ratio of stored vs available storage capacity where the numerator is a non-negative integer, and the denominator is an integer greater than zero.
 
 ## Ematter (Exotic Matter)
-Ematter, or exotic matter, is a form of matter that is extremely hard to create but even more valuable. It is used to construct a variety of advanced and complex technologies that cannot otherwise be made. 
+Ematter, or exotic matter, is a form of matter that is extremely hard to create but extremely valuable. It is used in the construction of a variety of advanced and complex technologies, performing critical roles. 
 
 Represented as a ratio of stored vs available storage capacity where the numerator is a non-negative integer, and the denominator is an integer greater than zero.
 
 ## Antimatter
-Antimatter is used to generate power which is used on the Orbital by every building. It is also used as a fuel on fleet ships for the same purpose of energy generation (and antimatter torpedoes?). Antimatter is refined from raw material at specialized processing facilities.
+Antimatter is used to generate power which is used by Power Generation Districts to generate energy used by all other Districts. It is also used as a fuel on fleet ships for the same purpose of energy generation. Antimatter is refined from raw material at Matter Refinery Districts.
 
 Represented as a ratio of stored vs available storage capacity where the numerator is a non-negative integer, and the denominator is an integer greater than zero.
 
