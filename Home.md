@@ -20,6 +20,8 @@ You and your companions, chased to the far ends of the galaxy and on your last l
 * Cities: Skylines (Game Mechanics)
 * Subverse (Visual design)
 * Stellaris (Game Mechanics and Visual Design)
+* Genshin Impact (Character Design)
+* Overwatch (Character Design)
 
 ### Novels 
 * The Culture (Setting and Story Concepts)
