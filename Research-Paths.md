@@ -37,14 +37,18 @@ Research abilities that raise the defensive strength of the Orbital
 * Upgrades quantity of finished goods provided
 * Upgrade to reduce required workers to function
 * Research ability to specialize in providing basic goods or specialty goods at the cost of more energy
-* Research ability to access Galactic Consumer market (provides % bonus to Smatter generation)
-* Research ability to access Galactic Stock market (provides % bonus to Raw Matter generation)
-* Research ability to access Galactic Black market - Requires Operator ability (provides % bonus to Ematter generation)
+* Research Galactic Consumer market ability (provides % bonus to Smatter generation)
+* Research Galactic Stock market ability (provides % bonus to Raw Matter generation)
+* Research Galactic Black market ability - Requires Operator ability (provides % bonus to Ematter generation)
 
 ## Red Light
 * Upgrades range of effectiveness
 * Upgrades quantity of adult goods and services provided
 * Upgrade to reduce required workers to function
+* Research robo-brothel ability (increased adjacency bonus)
+* Research holo-dancers ability (increased adjacency bonus)
+* Research xeno-escorts ability (increased adjacency bonus)
+* Research personalized sex fantasy generator ability (increased adjacency bonus)
 
 ## Power Generation
 * Upgrade range of effectiveness
@@ -74,10 +78,10 @@ Research abilities that raise the defensive strength of the Orbital
 * Upgrade range of effectiveness
 * Upgrade quantity of medical services provided
 * Upgrade to reduce required workers to function
-* Research ability to specialize in Residential or Industrial medical services
+* Research ability to specialize in Residential or Industrial medical services (additional adjacency bonus for whichever selected)
 * Research ability to treat aliens (% bonus to immigration)
-* Research ability to provide Cosmetic Genetic/Cybernetic Engineering
-* Research ability to provide Sex/Species Change
+* Research ability to provide Cosmetic Genetic/Cybernetic Engineering (% bonus to immigration)
+* Research ability to provide Sex/Species Change (% bonus to immigration)
 
 ## Sanitation
 * Upgrades range of effectiveness
