@@ -14,6 +14,7 @@
       * [Exploration](https://github.com/TachikomaBot/ProjectCosmos/wiki/Fleet-Exploration)
       * [Combat](https://github.com/TachikomaBot/ProjectCosmos/wiki/Fleet-Combat)
     * [Relationship Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Relationship-Management)
+      * [Dialogue System](https://github.com/TachikomaBot/ProjectCosmos/wiki/Dialogue-System)
   * [Player Character and System Progression](https://github.com/TachikomaBot/ProjectCosmos/wiki/Player-Character-and-System-Progression)
     * [Experience Points](https://github.com/TachikomaBot/ProjectCosmos/wiki/Experience-Points)
     * [Sexual Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Sexual-Paths)
@@ -22,7 +23,7 @@
   * [Statecraft](https://github.com/TachikomaBot/ProjectCosmos/wiki/Statecraft)
     * [Trade](https://github.com/TachikomaBot/ProjectCosmos/wiki/Trade)
     * [War and Peace](https://github.com/TachikomaBot/ProjectCosmos/wiki/War-and-Peace)
-    * [Relations](https://github.com/TachikomaBot/ProjectCosmos/wiki/Faction-Relations)
+    * [Diplomatic Relations](https://github.com/TachikomaBot/ProjectCosmos/wiki/Diplomatic-Relations)
 
 * [Art Design](https://github.com/TachikomaBot/ProjectCosmos/wiki/Art-Design)
   * [Character and Interior Environment View](https://github.com/TachikomaBot/ProjectCosmos/wiki/Character-and-Interior-Environment-View)
