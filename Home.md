@@ -1,7 +1,7 @@
 # Matter
 
 #### The Pitch - With Great Power Comes Great Pleasure
-Chased to the furthest reaches of known space you and your companions discover an ancient alien device with the potential to reshape the galaxy, with you in command. The power is there for the taking if you can seize it, but more importantly, if you can handle it.
+Chased to the furthest reaches of known space you and your companions discover an ancient alien device with the potential to reshape the galaxy. Rebuild and repopulate an artificial construct of truly astronomical scale, construct an armada that can rule the heavens, and bed some beauties to boot! The power is there for the taking, and with great power comes great pleasure.
 
 ## Funding
 Use Patreon to develop a fanbase and source of income which will fund the creation of a vertical game slice. With that built, we can transition away from Patreon to Kickstarter, in order to generate the capital necessary to make the leap from the prototype to a full-fledged game.
