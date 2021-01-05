@@ -9,6 +9,7 @@ Orbital Management consists of developing the Orbital, by building Districts to 
 Fleet Management consists of creating and customizing starship templates, constructing ships from templates, repairing fleets, organizing ships into fleets, deploying fleets to distant star systems to accomplish various tasks and choosing how fleets should act when they encounter certain events.
 
 # Resource Management
+Resource Management consists of accumulating and spending resources such as the various forms of Matter to develop the Orbital, the Fleets and conduct Research. Other resources include the populace and AI cores, used for other purposes.
 
 # Character Interaction
 Character Interaction consists of chatting with important characters that are present on the Central AI Hub, and sexual relations with them in your private quarters and elsewhere. 
