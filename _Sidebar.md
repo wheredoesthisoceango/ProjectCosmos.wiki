@@ -22,6 +22,7 @@
   * [Faction Interaction](https://github.com/TachikomaBot/ProjectCosmos/wiki/Faction-Interaction)
     * [Trade](https://github.com/TachikomaBot/ProjectCosmos/wiki/Trade)
     * [War and Peace](https://github.com/TachikomaBot/ProjectCosmos/wiki/War-and-Peace)
+    * [Relations](https://github.com/TachikomaBot/ProjectCosmos/wiki/Faction-Relations)
 
 * [Art Direction](https://github.com/TachikomaBot/ProjectCosmos/wiki/Art-Direction)
   * [Character and Interior Environment View](https://github.com/TachikomaBot/ProjectCosmos/wiki/Character-and-Interior-Environment-View)
