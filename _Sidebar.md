@@ -16,6 +16,7 @@
     * [Relationship Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Relationship-Management)
       * [Dialogue System](https://github.com/TachikomaBot/ProjectCosmos/wiki/Dialogue-System)
       * [Romance System](https://github.com/TachikomaBot/ProjectCosmos/wiki/Romance-System)
+      * [Sex System](https://github.com/TachikomaBot/ProjectCosmos/wiki/Sex-System)
   * [Player Character and System Progression](https://github.com/TachikomaBot/ProjectCosmos/wiki/Player-Character-and-System-Progression)
     * [Experience Points](https://github.com/TachikomaBot/ProjectCosmos/wiki/Experience-Points)
     * [Sexual Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Sexual-Paths)
