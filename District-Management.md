@@ -17,7 +17,11 @@ Districts that require labourers to function can only draw general labour from r
 * Receive adjacency bonus when next to Residential, Commercial or Entertainment District
 * Provides sexual goods and services to satisfy Residents
 
-## Industrial District
+## Matter Refinery District
+* Lower the appeal of surrounding area
+* Refines Raw Matter into Smatter, Ematter and Antimatter
+
+## Power Generation District
 * Lower the appeal of surrounding area
 * Provides power to Districts in surrounding area 
 
