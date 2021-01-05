@@ -1,0 +1,1 @@
+The dialogue system governs how the player converses with other characters during conversations.
