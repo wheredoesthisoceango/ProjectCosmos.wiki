@@ -1,10 +1,14 @@
 # The Engineer
+Slutty?
 
 # The Doctor
+Tsundere?
 
 # The Scientist
+Dominant in public, submissive in bed?
 
 # The AI
+Vanilla?
 
 # The Bartender?
 
