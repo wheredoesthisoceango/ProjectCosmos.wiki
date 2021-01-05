@@ -26,9 +26,11 @@ You and your companions, chased to the far ends of the galaxy and on your last l
 ### Novels 
 * The Culture (Setting and Story Concepts)
 
-## Vertical Slice
-Vertical slice specific game alterations will be under their own heading.
+## Prototype
+The prototype is a vertical slice of the game that features small, representative portions of the core gameplay systems. Alterations necessary for the vertical slice will be noted in each relevant section.
 
-The vertical slice will consist of the game’s prologue and first act, finding, activating and taking control of the artifact. This will first involve a tutorial of the fleet combat system, which will involve taking over the Solar system the artifact is in. The player then goes through a tutorial that introduces them to the basic city building mechanics, the research trees and the character progression paths. 
+The vertical slice will consist of the game’s prologue and first act, finding, activating and taking control of the artifact. 
 
-The player will be given a simple goal consisting of getting the first plate of the Orbital up and running and accumulating a certain number of stored resources, income flow, and fleet power. Finally, the player will learn that they will come under attack by a distant enemy in about a year’s time and must prepare for it.
+This will first involve a tutorial of the fleet combat system, which will involve taking over the Solar system the artifact is in. The player then goes through a tutorial that introduces them to the basic city building mechanics, the research trees and the character progression paths. 
+
+The player will finally be given a simple goal consisting of getting the first plate on the Orbital up and running by building Districts and accumulating a sufficient quantity of resources, income flow, and fleet power. 
