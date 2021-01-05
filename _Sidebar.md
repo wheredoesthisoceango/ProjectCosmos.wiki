@@ -1,6 +1,6 @@
 * [Home](https://github.com/TachikomaBot/ProjectCosmos/wiki)
 
-* [Game Systems](https://github.com/TachikomaBot/ProjectCosmos/wiki/Game-Systems)
+* [Game Design](https://github.com/TachikomaBot/ProjectCosmos/wiki/Game-Systems)
   * [Time](https://github.com/TachikomaBot/ProjectCosmos/wiki/Time)
   * [Core Game Loops](https://github.com/TachikomaBot/ProjectCosmos/wiki/Core-Game-Loops)
     * [Orbital Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Management)
