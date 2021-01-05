@@ -26,6 +26,7 @@ You and your companions, chased to the far ends of the galaxy and on your last l
 * Stellaris (Game Mechanics and Visual Design)
 * Genshin Impact (Character Design)
 * Overwatch Rule 34 (Character Design)
+* Persona 4/5 (Dialogue System)
 
 ### Novels 
 * The Culture (Setting and Story Concepts)
