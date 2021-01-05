@@ -36,6 +36,6 @@ The prototype is a vertical slice of the game that features small, representativ
 
 The vertical slice will consist of the game’s prologue and first act, finding, activating and taking control of the artifact. 
 
-This will first involve a tutorial of the fleet combat system, which will involve taking over the Solar system the artifact is in. The player then goes through a tutorial that introduces them to the basic city building mechanics, the research trees and the character progression paths. 
+This will first involve a tutorial of the fleet combat system, which will require taking over the Solar system the artifact is in. The player then plays through a tutorial that introduces them to the basic city building mechanics, the research trees and the character progression paths. 
 
-The player will finally be given a simple goal consisting of getting the first plate on the Orbital up and running by building Districts and accumulating a sufficient quantity of resources, income flow, and fleet power. 
+The player will finally be given a simple goal consisting of getting the first Plate on the Orbital up and running by building Districts and accumulating a sufficient quantity of resources, income flow, and fleet power. 
