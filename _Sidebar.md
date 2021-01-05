@@ -24,7 +24,7 @@
     * [War and Peace](https://github.com/TachikomaBot/ProjectCosmos/wiki/War-and-Peace)
     * [Relations](https://github.com/TachikomaBot/ProjectCosmos/wiki/Faction-Relations)
 
-* [Art Direction](https://github.com/TachikomaBot/ProjectCosmos/wiki/Art-Direction)
+* [Art Design](https://github.com/TachikomaBot/ProjectCosmos/wiki/Art-Design)
   * [Character and Interior Environment View](https://github.com/TachikomaBot/ProjectCosmos/wiki/Character-and-Interior-Environment-View)
   * [Star System and Galactic View](https://github.com/TachikomaBot/ProjectCosmos/wiki/Star-System-and-Galactic-View)
   * [User Interface](https://github.com/TachikomaBot/ProjectCosmos/wiki/User-Interface)
