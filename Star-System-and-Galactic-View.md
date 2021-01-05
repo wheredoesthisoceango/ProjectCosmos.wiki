@@ -6,17 +6,12 @@
 
 # Exterior View spaces (3D Isometric)
 ## Solar System View (for each system)
-Contains simulated 3D models of ships, stations, suns, planets and their satellites
+Depicts 3D models of ships, stations, suns, planets and their satellites
 
 ## Scaling
 
 # Primary Galaxy View
-Presents a looping animated 3D model of a galaxy, with highlighted stars representing systems that can be accessed
+Presents a looping animated 3D model of a galaxy, with highlighted stars representing accessible systems
 
 # Dwarf Galaxy View
-Presents a looping animated 3D model of a galaxy, with highlighted stars representing systems that can be accessed
-
-# Orbital City View
-Presents an isometric view of a single Orbital plate, with 3D models representing the environment on the plate, such as buildings and natural features (rivers, trees, canyons).
-
-## Lenses
+Presents a looping animated 3D model of a galaxy, with highlighted stars representing accessible systems
