@@ -1,1 +1,3 @@
 Experience points are earned through the core game loops of Orbital management, such as completing district milestones, and Fleet management, such as exploration and combat. Exp points increase the player character’s level, and alternating every 5 levels, the player will earn a perk point that can be invested in the Sexual Perk tree or the Ruling Perk Path. For example, at level 5 the player earns a Ruling Perk path, and at level 10 the player earns a sexual perk, which alternates on and on as the player continues to level their character.
+
+The player character will be level capped at a level that prevents them from acquiring every ability, but with enough abilities to at least fully pursue one playstyle and dabble in others.
