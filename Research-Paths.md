@@ -46,15 +46,21 @@ Research abilities that raise the defensive strength of the Orbital
 * Upgrades quantity of adult goods and services provided
 * Upgrade to reduce required workers to function
 
-## Industrial
+## Power Generation
 * Upgrade range of effectiveness
-* Upgrade quantity of energy and unfinished goods provided
+* Upgrade quantity of energy generated from a given unit of antimatter
 * Upgrade to reduce required workers to function
 * Upgrade to reduce pollution generated
 * Upgrade the appeal of the district
-* Upgrade to increase energy efficiency (reduces anti-matter consumed) 
-* Upgrade to increase unfinished goods production efficiency (reduces matter consumed) 
-* Research ability to specialize in providing more energy or more unfinished goods
+* Research ability to specialize in providing energy to distant districts, or lots of power to those nearby
+
+## Matter Refinery
+* Upgrade quantity of Raw matter converted to Smatter, Ematter and Antimatter
+* Upgrade to reduce required workers to function
+* Upgrade to reduce pollution generated
+* Upgrade the appeal of the district
+* Upgrade to increase energy efficiency (reduces antimatter consumed) 
+* Research ability to specialize in providing more Smatter, Ematter or Antimatter
 
 ## Research
 * Upgrade research productivity
