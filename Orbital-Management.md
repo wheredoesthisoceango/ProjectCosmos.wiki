@@ -4,7 +4,7 @@ The game begins with 1 active Plate, but more can be built and added to the Orbi
 
 # What is an Orbital?
 
-![](https://www.artstation.com/artwork/yb0bx3)
+![](https://cdnb.artstation.com/p/assets/images/images/013/137/039/large/sebastien-garnier-orbitale-02a-03.jpg?1544544998)
 
 Shamelessly stolen from [A FEW NOTES ON THE CULTURE](http://www.vavatch.co.uk/books/banks/cultnote.htm) by author Iain M. Banks.
 
