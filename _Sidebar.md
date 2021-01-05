@@ -19,7 +19,7 @@
     * [Sexual Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Sexual-Paths)
     * [Ruling Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ruling-Paths)
     * [Research Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Research-Paths)
-  * [Faction Interaction](https://github.com/TachikomaBot/ProjectCosmos/wiki/Faction-Interaction)
+  * [Statecraft](https://github.com/TachikomaBot/ProjectCosmos/wiki/Statecraft)
     * [Trade](https://github.com/TachikomaBot/ProjectCosmos/wiki/Trade)
     * [War and Peace](https://github.com/TachikomaBot/ProjectCosmos/wiki/War-and-Peace)
     * [Relations](https://github.com/TachikomaBot/ProjectCosmos/wiki/Faction-Relations)
