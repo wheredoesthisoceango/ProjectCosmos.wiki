@@ -24,6 +24,7 @@
     * [Research Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Research-Paths)
       * [Orbital Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Research)
       * [District Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/District-Research)
+      * [Starship Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/Starship-Research)
   * [Statecraft](https://github.com/TachikomaBot/ProjectCosmos/wiki/Statecraft)
     * [Trade](https://github.com/TachikomaBot/ProjectCosmos/wiki/Trade)
     * [War and Peace](https://github.com/TachikomaBot/ProjectCosmos/wiki/War-and-Peace)
