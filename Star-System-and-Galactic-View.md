@@ -5,7 +5,7 @@
 * [Airheart Airplanes: The Turret, Frédéric Hein](https://www.artstation.com/artwork/laY4O)
 
 # Solar System View (for each system)
-![](https://oyster.ignimgs.com/mediawiki/apis.ign.com/mass-effect-4/9/94/PfeifferSystem.jpg?width=1280)
+![](https://images.gamewatcherstatic.com/image/file/0/85/73780/s3.jpg)
 
 Presents a view containing 3D models of ships, stations, suns, planets and their satellites
 
