@@ -13,7 +13,7 @@
       * [Construction and Repairs](https://github.com/TachikomaBot/ProjectCosmos/wiki/Construction-and-Repairs)
       * [Exploration](https://github.com/TachikomaBot/ProjectCosmos/wiki/Fleet-Exploration)
       * [Combat](https://github.com/TachikomaBot/ProjectCosmos/wiki/Fleet-Combat)
-    * [Character Interaction](https://github.com/TachikomaBot/ProjectCosmos/wiki/Character-Interaction)
+    * [Relationship Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Relationship-Management)
   * [Player Character and System Progression](https://github.com/TachikomaBot/ProjectCosmos/wiki/Player-Character-and-System-Progression)
     * [Experience Points](https://github.com/TachikomaBot/ProjectCosmos/wiki/Experience-Points)
     * [Sexual Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Sexual-Paths)
