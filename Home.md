@@ -1,6 +1,6 @@
 # Matter
 
-#### The Pitch - With Great Power Comes Great Pleasure
+## The Pitch
 Chased to the furthest reaches of known space you and your companions discover an ancient alien device with the potential to reshape the galaxy. Rebuild and repopulate an artificial construct of truly astronomical scale, construct an armada that can rule the heavens, and bed some beauties to boot! The power is there for the taking, and with great power comes great pleasure.
 
 ## Funding
