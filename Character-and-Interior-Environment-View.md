@@ -15,3 +15,6 @@ Sex scenes are interactive events involving 3D models, presented from several fi
 These scenes are available when the player has reached and activated certain abilities on the progression paths, or after having successfully romanced the relevant character. There are also special events that can occur which can lead to a sex scene.
 
 The player can always postpone a sex scene to a time of their choosing when the player is ready to play through it. In addition, no other game events will interrupt a sex scene - the outside galaxy is on pause.
+
+# Prototype
+All character designs and interior spaces in the prototype will be static 2D images.
