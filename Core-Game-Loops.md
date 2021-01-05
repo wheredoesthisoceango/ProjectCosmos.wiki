@@ -5,11 +5,11 @@ The player character primarily resides on the Central AI Hub that sits floating 
 # Orbital Management
 Orbital Management consists of developing the Orbital through the construction of Districts in a pattern that maximizes their base and adjacency value, and by the construction of additional Plates which in turn can support more Districts.
 
-# Fleet Management
-Fleet Management consists of creating and customizing starship templates, constructing ships from templates, repairing fleets, organizing ships into fleets, deploying fleets to distant star systems to accomplish various tasks and choosing how fleets should act when they encounter certain events.
-
 # Resource Management
 Resource Management consists of accumulating and spending resources such as the various forms of Matter to develop the Orbital, the Fleets and conduct Research. Other resources include the populace and AI cores, used for other purposes.
+
+# Fleet Management
+Fleet Management consists of creating and customizing starship templates, constructing ships from templates, repairing fleets, organizing ships into fleets, deploying fleets to distant star systems to accomplish various tasks and choosing how fleets should act when they encounter certain events.
 
 # Character Interaction
 Character Interaction consists of chatting with important characters that are present on the Central AI Hub, and sexual relations with them in your private quarters and elsewhere. 
