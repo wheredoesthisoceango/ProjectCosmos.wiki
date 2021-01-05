@@ -25,7 +25,7 @@ You and your companions, chased to the far ends of the galaxy and on your last l
 * Subverse (Visual design)
 * Stellaris (Game Mechanics and Visual Design)
 * Genshin Impact (Character Design)
-* Overwatch (Character Design)
+* Overwatch Rule 34 (Character Design)
 
 ### Novels 
 * The Culture (Setting and Story Concepts)
