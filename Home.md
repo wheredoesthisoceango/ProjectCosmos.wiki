@@ -4,7 +4,7 @@
 Chased to the furthest reaches of known space you and your companions discover an ancient alien device with the potential to reshape the galaxy, with you in command. The power is there for the taking if you can seize it, but more importantly, if you can handle it.
 
 ## Funding
-Use Patreon to develop a fanbase and source of income which will fund the creation of a vertical game slice. With that built, we can transition away from Patreon to Kickstarter, in order to generate the capital necessary to make the leap from the vertical slice to a full-fledged game.
+Use Patreon to develop a fanbase and source of income which will fund the creation of a vertical game slice. With that built, we can transition away from Patreon to Kickstarter, in order to generate the capital necessary to make the leap from the prototype to a full-fledged game.
 
 ### Why shift from Patreon to Kickstarter?
 
