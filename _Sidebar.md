@@ -1,4 +1,4 @@
-* [Main Page](https://github.com/TachikomaBot/ProjectCosmos/wiki/Matter)
+* [Home](https://github.com/TachikomaBot/ProjectCosmos/wiki)
 
 * [Game Systems](https://github.com/TachikomaBot/ProjectCosmos/wiki/Game-Systems)
   * [Time](https://github.com/TachikomaBot/ProjectCosmos/wiki/Time)
