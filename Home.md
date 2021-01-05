@@ -1,6 +1,6 @@
 # Matter
 
-## The Pitch - With Great Power Comes Great Pleasure
+#### The Pitch - With Great Power Comes Great Pleasure
 Chased to the furthest reaches of known space you and your companions discover an ancient alien device with the potential to reshape the galaxy, with you in command. The power is there for the taking if you can seize it, but more importantly, if you can handle it.
 
 ## Funding
@@ -8,6 +8,9 @@ Use Patreon to develop a fanbase and source of income which will fund the creati
 Why shift from Patreon to Kickstarter?
 
 It is a common perception in game funding communities that using Patreon tends to cause development to drag on for longer than necessary since devs are making money without having to release the full game. The Patreon will give us the time to build a passionate community, and confidence that a Kickstarter campaign will be successful.  Shifting from Patreon to Kickstarter once the vertical slice is complete and released is a signal to supporters of the game that we, the devs, are serious about delivering what we promise. 
+
+## Engine
+Built with Unity Engine, in C#.
 
 ## Plot Synopsis
 You and your companions, chased to the far ends of the galaxy and on your last legs, stumble upon an ancient artifact. It is an artificial wormhole that allows for the exploration of a dwarf galaxy that is unexplored. You must rebuild the Orbital station that manages the artificial wormhole to keep your control over it from galactic factions that would try to take it from you. As you go about building and managing the orbital, exploring new lands, and engaging in space battles, you will develop your character, their governing style, and their relationships with other characters, sexual or otherwise.
