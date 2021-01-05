@@ -1,0 +1,1 @@
+This system governs sexual relations between the player character and other characters on the Central AI Hub, determining on what terms sexual relations are available, and what sex acts can be performed.
