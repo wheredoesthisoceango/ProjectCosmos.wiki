@@ -3,7 +3,7 @@ District management consists of placing Districts on a Plate to maximize each Di
 # Adjacency Effects
 An adjacency bonus enhances or diminishes the primary output of the Districts that are adjacent to it. Whenever a District is built on the map, it affects the tiles and Districts adjacent to it, and is affected by the adjacent tiles and Districts, in that order. Some District effects extend beyond direct adjacency, such as power generated from Power Generation Districts.
 
-For example, if a Park District were placed next to a Residential District, the Residential District would gain more housing. If an Entertainment District were also adjacent to the newly placed Park District, it would provide more entertainment. If a Sanitation District were placed adjacent to a Residential District, it would generate a negative adjacency, reducing the housing.
+For example, if a Park District were placed next to a Residential District, the Residential District would gain more housing. If an Entertainment District were also adjacent to the newly placed Park District, it would provide more entertainment. If a Sanitation District were placed adjacent to a Residential District, it would generate a negative adjacency, reducing housing.
 
 # Standard Districts 
 
