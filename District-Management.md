@@ -2,6 +2,11 @@ District management consists of placing Districts on a Plate to maximize each Di
 
 Districts that require labourers to function can only draw general labour from residents living on the same Plate, while specialized labour can be drawn from any Plate on the Orbital. Districts can gain positive or negative modifiers depending on other districts that are adjacent to them.
 
+# Adjacency Effects
+An adjacency bonus enhances the primary output of a District. For example, if placing a Park District next to a Residential District, the Park District would gain a flat additional bonus that enhances its primary output which is generating appeal.
+
+# Standard Districts 
+
 ## Residential District
 * Receive Satisfaction bonus for adjacent appealing terrain
 
