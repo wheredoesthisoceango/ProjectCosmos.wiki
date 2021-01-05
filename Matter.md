@@ -1,4 +1,4 @@
-# With Great Power Comes Great Pleasure
+### With Great Power Comes Great Pleasure
 
 ## The Pitch
 Chased to the furthest reaches of known space you and your companions discover an ancient alien device with the potential to reshape the galaxy, with you in command. The power is there for the taking if you can seize it, but more importantly, if you can handle it.
