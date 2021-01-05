@@ -5,27 +5,7 @@ What the name says, people need a place to live. A sum of all available housing 
 Represented as a ratio of occupied to unoccupied units where the numerator is a non-negative integer, and the denominator is an integer greater than zero.
 
 ## Population
-The total number of people living on the station. Can be broken down along work specialization. 
-
-### General Labour
-Employed in all Districts. 
-
-Represented as a simple non-negative integer.
-
-### SciTech Specialists
-Employed in Districts such as Medical services, Research or Industry. 
-
-Represented as a simple non-negative integer.
-
-### Combat Specialists
-Employed in Districts such as Security or in the Fleet. 
-
-Represented as a simple non-negative integer.
-
-### Artisan Specialists
-Employed in Districts such as Commercial or Entertainment. 
-
-Represented as a simple non-negative integer.
+The total number of people living and working on the station.
 
 ## Raw Matter
 Raw matter is collected from secure, claimed systems and warped to the Orbital. From there it is guided onto a path into the Orbital sub-structure where it can be processed by Industrial facilities. This occurs without player control, and acts as a passive ‘income’ the player generates by claiming and securing systems. Each system has a limited quantity of collectable raw matter. Certain playstyles can extract more from a system (max extraction vs conservationist)
