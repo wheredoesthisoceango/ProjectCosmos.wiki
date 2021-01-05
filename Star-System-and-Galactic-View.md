@@ -4,9 +4,8 @@
 * [Homeworld Stylized Fighter, Jukka Lehto](https://www.artstation.com/artwork/bdQqr)
 * [Airheart Airplanes: The Turret, Frédéric Hein](https://www.artstation.com/artwork/laY4O)
 
-# Exterior View spaces (3D Isometric)
-## Solar System View (for each system)
-Depicts 3D models of ships, stations, suns, planets and their satellites
+# Solar System View (for each system)
+Presents a view containing 3D models of ships, stations, suns, planets and their satellites
 
 ## Scaling
 
@@ -15,3 +14,16 @@ Presents a looping animated 3D model of a galaxy, with highlighted stars represe
 
 # Dwarf Galaxy View
 Presents a looping animated 3D model of a galaxy, with highlighted stars representing accessible systems
+
+# Orbital City View
+Presents an isometric view of a single Orbital plate, with 3D models representing the environment on the plate, such as Districts and natural features (rivers, trees, mountains).
+
+## Lenses
+Different colours that overlay the isometric view to provide District system information.
+
+# Prototype
+The two galaxy views will be static 2D images. 
+
+The Solar System view will contain VERY low poly untextured static objects.
+
+The Plate will be represented as a 2D rectangular board made up of hexagon tiles, terrain and features will be represented as 2D icons that overlay the hexagon they are on.
