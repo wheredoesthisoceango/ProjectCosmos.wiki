@@ -1,7 +1,7 @@
 # Matter
 
 ## The Pitch
-Chased to the furthest reaches of known space you and your companions discover an ancient alien device with the potential to reshape the galaxy. Rebuild and repopulate an artificial construct of truly astronomical scale, construct an armada that can rule the heavens, and bed some beauties to boot! The power is there for the taking, and **with great power comes great pleasure**.
+Chased to the furthest reaches of known space you and your companions discover an ancient alien device with the potential to reshape the galaxy. Rebuild and repopulate a colossal artificial installation, construct an unbeatable armada to destroy your enemies, and bed some beauties to boot! The power is there for the taking, and _with great power comes great pleasure_.
 
 ## Funding
 Use Patreon to develop a fanbase and source of income which will fund the creation of a vertical game slice. With that built, we can transition away from Patreon to Kickstarter, in order to generate the capital necessary to make the leap from the prototype to a full-fledged game.
