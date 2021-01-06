@@ -10,7 +10,7 @@ Start on Patreon to develop a fanbase and source of income which can fund a deta
 
 It is a common perception in game funding communities that using Patreon tends to cause development to drag on for longer than necessary since devs are making money without having to release the full game. The Patreon will give us the time to build a passionate community, and confidence that a Kickstarter campaign will be successful. Shifting from Patreon to Kickstarter once the vertical slice is complete and released is a signal to supporters of the game that we, the devs, are serious about development and finishing what we started.
 
-## Why make a complex game with adult sexual aspects?
+## Why make this game with adult features?
 
 The short answer? Because I think there exists an unfilled niche in the current market of games for high-quality, complex and entertaining games that also have detailed sex systems. Both types of games exist apart from each other, but there haven't been any notable games that attempt to do both (except possibly Subverse, a game yet to be released). Many AAA games feature sexually explicit imagery and content but fail to acknowledge player agency in such worlds to engage in the same sexual content that is all around them in the game world (cough cough Cyberpunk 2077). This game is an attempt to bridge the gap - to provide engaging gameplay and complex systems to explore and master that build towards short but pleasurable sexual experiences before returning to the core game systems.
 
