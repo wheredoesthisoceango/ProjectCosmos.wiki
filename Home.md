@@ -32,8 +32,8 @@ You and your companions, chased to the far ends of the galaxy and on your last l
 ### Novels 
 * The Culture (Setting and Story Concepts)
 
-## Prototype
-The prototype is a vertical slice of the game that features small, representative portions of the core gameplay systems. Alterations necessary for the vertical slice will be noted in each relevant section.
+## Gameplay Prototype
+The gameplay prototype is a vertical slice of the game that features small, representative portions of the core gameplay systems using very simple art. Alterations necessary for the vertical slice will be noted in each relevant section.
 
 The vertical slice will consist of the game’s prologue and first act, finding, activating and taking control of the artifact. 
 
