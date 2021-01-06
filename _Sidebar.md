@@ -39,6 +39,6 @@
   * [Sound and Music Design](https://github.com/TachikomaBot/ProjectCosmos/wiki/Sound-and-Music-Design)
 
 * [Story and Setting](https://github.com/TachikomaBot/ProjectCosmos/wiki/Story-and-Setting)
-  * [Factions](https://github.com/TachikomaBot/ProjectCosmos/wiki/Factions)
+  * [Galactic Powers](https://github.com/TachikomaBot/ProjectCosmos/wiki/Galactic-Powers)
   * [Characters](https://github.com/TachikomaBot/ProjectCosmos/wiki/Characters)
   * [Plot](https://github.com/TachikomaBot/ProjectCosmos/wiki/Plot)
