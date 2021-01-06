@@ -1,6 +1,21 @@
 # Centralized Powers
+Only young races (space faring for less than a thousand years) actively participate in Galactic politics, power struggles. The Elder races are left alone, or else.
+
+XXX (Militaristic, Expansionist)
+
+XXX (Capitalist, Expansionist)
+
+XXX (Nomadic, Extremely long lived)
+
+XXX (Scientific, Isolationist)
+
+XXX (Peaceful Biological Hivemind)
+
+XXX (Aggressive Techno-luddites)
 
 # Decentralized
 ## Pirates
 
-## Rogue Drone Swarms
+## Hegemonizing Swarms
+
+## Remnants
