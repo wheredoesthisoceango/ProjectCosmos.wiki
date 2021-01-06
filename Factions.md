@@ -3,7 +3,7 @@ Only young races (space faring for less than a thousand years) actively particip
 
 XXX (Militaristic, Expansionist)
 
-XXX (Capitalist, Expansionist)
+XXX (Hyper-capitalist, Expansionist)
 
 XXX (Nomadic, Extremely long lived)
 
@@ -12,6 +12,12 @@ XXX (Scientific, Isolationist)
 XXX (Peaceful Biological Hivemind)
 
 XXX (Aggressive Techno-luddites)
+
+XXX (Theocratic, Isolationist)
+
+XXX (Monarchic, Hedonists)
+
+XXX (Xenophile, Explorers)
 
 # Decentralized
 ## Pirates
