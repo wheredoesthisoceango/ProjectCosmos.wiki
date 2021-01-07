@@ -41,5 +41,5 @@
 
 * [Story and Setting](https://github.com/TachikomaBot/ProjectCosmos/wiki/Story-and-Setting)
   * [Galactic Powers](https://github.com/TachikomaBot/ProjectCosmos/wiki/Galactic-Powers)
-  * [Chief Officers](https://github.com/TachikomaBot/ProjectCosmos/wiki/Officers)
+  * [Chief Officers](https://github.com/TachikomaBot/ProjectCosmos/wiki/Chief-Officers)
   * [Plot](https://github.com/TachikomaBot/ProjectCosmos/wiki/Plot)
