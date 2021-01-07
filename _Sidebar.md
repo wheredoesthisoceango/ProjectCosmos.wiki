@@ -26,7 +26,7 @@
       * [Infiltrator](https://github.com/TachikomaBot/ProjectCosmos/wiki/Infiltrator)
       * [Conqueror](https://github.com/TachikomaBot/ProjectCosmos/wiki/Conqueror)
       * [Operator](https://github.com/TachikomaBot/ProjectCosmos/wiki/Operator)
-    * [Research Trees](https://github.com/TachikomaBot/ProjectCosmos/wiki/Research-Paths)
+    * [Research Trees](https://github.com/TachikomaBot/ProjectCosmos/wiki/Research-Trees)
       * [Orbital Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Research)
       * [District Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/District-Research)
       * [Naval Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/Naval-Research)
