@@ -22,6 +22,7 @@
     * [Sexual Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Sexual-Paths)
     * [Ruling Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ruling-Paths)
       * [Raider](https://github.com/TachikomaBot/ProjectCosmos/wiki/Raider)
+      * [Infiltrator](https://github.com/TachikomaBot/ProjectCosmos/wiki/Infiltrator)
     * [Research Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Research-Paths)
       * [Orbital Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Research)
       * [District Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/District-Research)
