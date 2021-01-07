@@ -9,7 +9,7 @@ Armor mitigates certain forms of damage
 Weapons determine direct damage, and rate of fire and range (these two values are inversely linked)
 
 # Sensors 
-Sensors determine crit chance and the range at which details of an enemy fleet can be known. They can also give some information about adjacent star systems.
+Sensors determine crit chance and the range at which details of an enemy ship can be detected. They can also give some information about adjacent star systems.
 
 # Ship Class
 By default, the player will only have access to build smaller ship classes (such as the corvette and destroyer). Research is required to unlock larger ship classes (such as the Capital ship).
