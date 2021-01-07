@@ -17,7 +17,7 @@ By default, the player will only have access to build smaller ship classes (such
 Some systems such as Fields or Weapons scale with ship class, but other scale inversely such as Engines and antimatter consumption.
 
 # Engines
-Determine initiative in starting combat and flanking in combat
+Determine initiative in starting combat and flanking in combat. 
 
 # Power Generation
 Determines the range of ships before needing refuelling and can be used in combat to boost the effectiveness of certain other systems
