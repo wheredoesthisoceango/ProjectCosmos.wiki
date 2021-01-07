@@ -24,8 +24,20 @@ When a battle group is about to fire on an opposing battle group, a check is mad
 When a ship is fired upon, there are three checks to mitigate the incoming damage. In order, Distributed Compute determines how much damage gets evaded. Then Fields absorb whatever damage remains. If the fields are down, then armor absorbs whatever damage remains. If both fields and armor cannot absorb any more damage, and damage from the attack still remains, the ship is destroyed.
 
 # Active Player Abilities
-## Targeted Fire (Fleetwide ability)
-* Cooldown: X seconds
-* Duration: X seconds
-* Cost: X Fleet antimatter
-* An alternate fire mode that the player can activate, applying to a single fleet. Battle groups in a fleet will target the weakest ship to fire upon. If all ships have the same defensive value, then a single random target will be chosen.
+## Concentrated Fire (Fleetwide ability)
+* Cooldown: X seconds (low)
+* Duration: X seconds (medium)
+* Cost: X Fleet antimatter (low)
+* Battle groups in a fleet will all target the same random ship to fire upon. 
+
+## Target Wounded (Fleetwide ability)
+* Cooldown: X seconds (medium)
+* Duration: X seconds (low)
+* Cost: X Fleet antimatter (medium)
+* Battle groups in a fleet will target the weakest ship to fire upon. If all ships have the same defensive value, then a single random target will be chosen.
+
+## Suicide Run (Fleetwide ability)
+* Cooldown: X seconds (N/A)
+* Duration: X seconds (N/A)
+* Cost: X Fleet antimatter (N/A)
+* All ships in the fleet will initiate ramming maneuvers and self-destruct their engine cores on impact with enemy ships.
