@@ -57,5 +57,9 @@ Research active and passive abilities that apply to ship components.
 * Fuel efficiency - Ship requires less Antimatter to run
 
 ## Distributed Compute
+* Increased chance to evade attack
+* Increased weapon accuracy
 
 ## Centralized Compute
+* Increased offensive electronic warfare 
+* Increased defensive electronic warfare 
