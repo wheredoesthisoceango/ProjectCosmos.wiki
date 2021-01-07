@@ -12,7 +12,7 @@ It is a common perception in game funding communities that using Patreon tends t
 
 ## Why make this game with adult features?
 
-The short answer? Because I think there exists an unfilled niche in the current market of games for high-quality, complex and entertaining games that also have detailed sex systems. Both types of games exist apart from each other, but there haven't been any notable games that attempt to do both (except possibly Subverse, a game yet to be released). Many AAA games feature sexually explicit imagery and content but fail to acknowledge player agency in such worlds to engage in the same sexual content that is all around them in the game world (cough cough Cyberpunk 2077). This game is an attempt to bridge the gap - to provide engaging gameplay and complex systems to explore and master that build towards short but pleasurable sexual experiences before returning to the core game systems.
+The short answer? Because I think there exists an unfilled niche in the current market of games for high-quality, complex and entertaining games that also have detailed sex systems. Both types of games exist apart from each other, but there haven't been any notable games that attempt to do both (except possibly Subverse, a game yet to be released). Many AAA games heavily feature sexually explicit imagery and content but fail to let the player engage in that sexualized world through gameplay (cough cough Cyberpunk 2077). This game is an attempt to bridge the gap - to provide engaging gameplay and complex systems to explore and master that build towards short but pleasurable sexual experiences before returning to the core game systems.
 
 ## Development Tools
 ### Engine
