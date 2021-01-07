@@ -3,11 +3,11 @@ Research fleet-wide active and passive abilities.
 
 # Ship Class Template Research
 Research the following to unlock them as contructable templates
-## Heavy Corvette
+## Heavy Frigate
 ## Heavy Destroyer 
 ## Heavy Cruiser
 ## Battleship
-## Capital Ship
+## Dreadnought
 
 # Ship Component Research
 Research active and passive abilities that apply to ship components.
