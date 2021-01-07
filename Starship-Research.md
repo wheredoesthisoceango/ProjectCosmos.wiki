@@ -1,9 +1,10 @@
 # Fields 
-Fields mitigate certain forms of damage
+Fields mitigate damage
+
 Fields can also be tuned to operate as a cloaking device
 
 # Armor 
-Armor mitigates certain forms of damage
+Armor mitigates damage
 
 # Weapons 
 Weapons determine direct damage, rate of fire and range (these two values are inversely linked)
