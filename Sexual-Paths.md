@@ -40,8 +40,6 @@ Define your character’s sexual and romantic development as the game progresses
 * **Suit Up** (req. Lockdown, can use elaborate bondage gear like harness, ceiling mount)
 * **Femdom** (req. Dom or Sub)?
 * **Drug enhancement**
-* **Humiliation** (req. Dom or Sub)
-* **Pegging**?
 
 # Tier 4
 * **Bukkake**? (req. Orgy)
@@ -51,7 +49,6 @@ Define your character’s sexual and romantic development as the game progresses
 * **Shiny and Chrome** (req. Toy Box, player character if male can get cybernetic cock)
 * **Rough sex** (req. CQC, ex. Rough handling, longer choking, harder spanking)?
 * **Exhibitionism** (req. Dom or Sub)
-* **Humiliation** (req. Dom or Sub)
 
 # Tier 5
 * **Genetic Engineered Furry** (ears, tail)
