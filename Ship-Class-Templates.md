@@ -5,8 +5,6 @@ Customize basic ship class templates according to a variety of factors such as r
 
 # Corvette
 **Purpose**: Fast, effective against piracy
-## Light
-## Heavy
 
 # Frigate
 **Purpose**: Effective against Remnant
