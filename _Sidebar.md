@@ -23,6 +23,7 @@
     * [Ruling Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ruling-Paths)
       * [Raider](https://github.com/TachikomaBot/ProjectCosmos/wiki/Raider)
       * [Infiltrator](https://github.com/TachikomaBot/ProjectCosmos/wiki/Infiltrator)
+      * [Conqueror](https://github.com/TachikomaBot/ProjectCosmos/wiki/Conqueror)
     * [Research Paths](https://github.com/TachikomaBot/ProjectCosmos/wiki/Research-Paths)
       * [Orbital Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Research)
       * [District Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/District-Research)
