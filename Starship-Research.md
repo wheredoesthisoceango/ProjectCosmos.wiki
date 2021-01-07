@@ -6,7 +6,7 @@ Fields can also be tuned to operate as a cloaking device
 Armor mitigates certain forms of damage
 
 # Weapons 
-Weapons determine direct damage, and rate of fire and range (these two values are inversely linked)
+Weapons determine direct damage, rate of fire and range (these two values are inversely linked)
 
 # Sensors 
 Sensors determine crit chance and the range at which details of an enemy ship can be detected. They can also give some information about adjacent star systems.
