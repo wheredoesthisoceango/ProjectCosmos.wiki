@@ -43,4 +43,4 @@
   * [Species of the Galaxy](https://github.com/TachikomaBot/ProjectCosmos/wiki/Species-of-the-Galaxy)
   * [Galactic Powers](https://github.com/TachikomaBot/ProjectCosmos/wiki/Galactic-Powers)
   * [Chief Officers](https://github.com/TachikomaBot/ProjectCosmos/wiki/Chief-Officers)
-  * [Plot](https://github.com/TachikomaBot/ProjectCosmos/wiki/Plot)
+  * [Story Acts](https://github.com/TachikomaBot/ProjectCosmos/wiki/Story-Acts)
