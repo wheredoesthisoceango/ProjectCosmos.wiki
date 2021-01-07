@@ -14,6 +14,8 @@ Sensors determine crit chance and the range at which details of an enemy ship ca
 # Ship Class
 By default, the player will only have access to build smaller ship classes (such as the corvette and destroyer). Research is required to unlock larger ship classes (such as the Capital ship).
 
+Some systems such as Fields or Weapons scale with ship class, but other scale inversely such as Engines and antimatter consumption in combat.
+
 # Engines
 Determine initiative in starting combat and flanking in combat
 
