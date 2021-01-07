@@ -16,7 +16,11 @@ The short answer? Because I think there exists an unfilled niche in the current 
 
 ## Development Tools
 ### Engine
-Built with Unity Engine, in C#.
+Built with Unreal Engine 4?
+
+## Target Release Platform(s)
+PC
+Mobile???
 
 ## Plot Synopsis
 You and your companions, chased to the far ends of the galaxy and on your last legs, stumble upon an ancient artifact. It is an artificial wormhole that allows for the exploration of a dwarf galaxy that is unexplored. You must rebuild the Orbital station that manages the artificial wormhole to keep your control over it from galactic factions that would try to take it from you. As you go about building and managing the orbital, exploring new lands, and engaging in space battles, you will develop your character, their governing style, and their relationships with other characters, sexual or otherwise.
