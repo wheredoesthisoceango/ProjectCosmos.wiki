@@ -40,5 +40,5 @@
 
 * [Story and Setting](https://github.com/TachikomaBot/ProjectCosmos/wiki/Story-and-Setting)
   * [Galactic Powers](https://github.com/TachikomaBot/ProjectCosmos/wiki/Galactic-Powers)
-  * [Characters](https://github.com/TachikomaBot/ProjectCosmos/wiki/Characters)
+  * [Division Heads](https://github.com/TachikomaBot/ProjectCosmos/wiki/Division-Heads)
   * [Plot](https://github.com/TachikomaBot/ProjectCosmos/wiki/Plot)
