@@ -1,5 +1,5 @@
 # Role of Officers
-Officers are individuals that personify certain game systems, such as resource management or fleet management. They exist to guide the player in the early game and offer advice throughout. As the game progresses, they provide opportunities for the player to converse with, each with their own storyline. They also exist as part of the sex system, some without any prompting required, others through romance.
+Officers are individuals that personify certain game systems, such as resource management or fleet management. They exist to guide the player in the early game and offer advice throughout. As the game progresses, the player can also converse with them to progress their individual storylines - where each storyline relates to their role and the reason why they came to the Orbital and work with your character. They also exist as part of the sex system, some without any prompting required, others through romance. All of the officers are attracted to one of the four playstyles, but none will react negatively to a playstyle that is not their preference.
 
 ## The Diplomat
 **Title**: Chief Diplomatic Officer
