@@ -17,7 +17,7 @@ Sensors determine crit chance and the range at which details of an enemy ship ca
 ## Engines
 Determine initiative in starting combat and flanking in combat. 
 
-## Power Generation
+## Power Core
 Determines the range of ships before needing refuelling and can be used in combat to boost the effectiveness of certain other systems
 
 ## Distributed Compute
