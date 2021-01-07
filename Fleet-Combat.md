@@ -1,27 +1,26 @@
 As each ship is grouped into battle groups according to effective weapons range, which is linked to fire rate, the following combat systems will describe how battle fleets shoot as a group as opposed to each ship firing on its own. 
 
+All shots fired by ships are applied immediately, like a hitscan system.
+
 # Initiation
 To engage in space combat, fleets must be in the same system. There will always be a single rally point in each system that all fleets will travel to at their max speed. This spot can be considered the battlefield.
 
-Before combat, each fleet is decomposed into battle groups that are ordered by effective weapons range.
+Before combat, each fleet is decomposed into battle groups that are ordered by **effective weapons range**.
 
-Before any shot is fired, at least one battle group must detect another with their sensors. To initiate combat, a battle group must have at least one enemy ship within sensor range, and effective weapons range. When a battle group has an enemy ship(s) in weapons range, it will open fire on that ship(s).
+Before any shot is fired, at least one battle group must detect another with their **sensors**. To initiate combat, a battle group must have at least one enemy ship within **sensor** range, and **effective weapons range**. When a battle group has an enemy ship(s) in **effective weapons range**, it will open fire on that ship(s).
 
-If both fleets enter each other’s effective weapons range simultaneously, then the battle group that fires first is determined according to weapon fire rate or RNG.
+If both fleets enter each other’s **effective weapons range** simultaneously, then the battle group that fires first is determined according to **weapon fire rate** or RNG.
 
 Once a battle group has engaged in combat, its movement will slow down while continuing towards the central rally point if there is at least one enemy ship to fire upon. Otherwise, it will continue at full speed towards the rally point.
 
 # Targeting
-By default, each ship in a battle group will select a random target that is in range to fire upon. 
-
-# Flanking
-When a battle group is about to fire on an opposing battle group, a check is made to determine flanking. Flanking occurs when the average Engine value of the group to fire is sufficiently higher than the battle group being fired upon. Flanking acts as a multiplier of base damage, multiplying base damage by some floating-point value determined by a flanking formula. If a shot is fired from a battle group that is flanking, it cannot be evaded.
+By default, each ship in a battle group will select a random target that is in **effective weapons range** to fire upon. 
 
 # Attacking
-
+When ships in a battle group fires a shot, there are four checks to determine the magnitude of the shot. In order of application, the **Weapons** system determines the base damage of the shot. Next, **Distributed Compute** determines how accurate the shot it, where the base damage is multiplied by the accuracy (clamped between 0 and 1 inclusive). **Sensors** then determine whether the shot is a critical shot, which multiplies the accuracy modified damage by some multiplier. Finally, flanking occurs when the average **Engine** value of the group to fire is sufficiently higher than the group being fired upon. Flanking acts as a multiplier of base damage, multiplying base damage by some value. If a shot is fired from a battle group that is flanking, its damage cannot be evaded. 
 
 # Defending
-When a ship is fired upon, there are three checks to mitigate the incoming damage. In order, Distributed Compute determines how much damage gets evaded. Then Fields absorb whatever damage remains. If the fields are down, then armor absorbs whatever damage remains. If both fields and armor cannot absorb any more damage, and damage from the attack still remains, the ship is destroyed.
+When a ship is fired upon, there are three checks to mitigate the incoming damage. In order of application, **Distributed Compute** determines how much damage gets evaded. Then **Fields** absorb whatever damage remains. If the fields are down, then **Armor** absorbs whatever damage remains. If both **Fields** and **Armor** cannot absorb any more damage, and damage from the attack still remains, the ship is destroyed.
 
 # Active Player Abilities
 ## Concentrated Fire (Fleetwide ability)
