@@ -12,7 +12,7 @@ Weapons determine direct damage, and rate of fire and range (these two values ar
 Sensors determine crit chance and the range at which details of an enemy fleet can be known. They can also give some information about adjacent star systems.
 
 # Ship Class
-Ship class determines how big the other systems can get, some systems scale inversely with scale
+By default, the player will only have access to build smaller ship classes. Research is required to unlock larger ship classes.
 
 # Engines
 Determine initiative in starting combat and flanking in combat
