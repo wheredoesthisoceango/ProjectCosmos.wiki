@@ -40,6 +40,7 @@
   * [Sound and Music Design](https://github.com/TachikomaBot/ProjectCosmos/wiki/Sound-and-Music-Design)
 
 * [Story and Setting](https://github.com/TachikomaBot/ProjectCosmos/wiki/Story-and-Setting)
+  * [Species of the Galaxy](https://github.com/TachikomaBot/ProjectCosmos/wiki/Species-of-the-Galaxy)
   * [Galactic Powers](https://github.com/TachikomaBot/ProjectCosmos/wiki/Galactic-Powers)
   * [Chief Officers](https://github.com/TachikomaBot/ProjectCosmos/wiki/Chief-Officers)
   * [Plot](https://github.com/TachikomaBot/ProjectCosmos/wiki/Plot)
