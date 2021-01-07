@@ -1,4 +1,4 @@
-Customize basic ship templates according to a variety of factors such as resource cost, time to construct, and intended purpose. 
+Customize basic ship class templates according to a variety of factors such as resource cost, time to construct, and intended purpose. 
 
 # Corvette
 ## Light
