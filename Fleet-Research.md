@@ -13,8 +13,13 @@ Research the following to unlock them as contructable templates
 Research active and passive abilities that apply to ship components.
 
 ## Fields 
+* Increased amount shielded
+* Energy efficient (reduce power consumption)
+* Redundancy (if shields drop below 10%, gain a temporary boost?)
+* Stealth (tune fields to hide ship from sensors - req Infiltrator?)
 
 ## Armor 
+* Increased amount of armor
 
 ## Weapons 
 
