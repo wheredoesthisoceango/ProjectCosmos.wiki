@@ -3,31 +3,57 @@ Research fleet-wide active and passive abilities.
 
 # Ship Class Template Research
 Research the following to unlock them as contructable templates
-## Heavy Frigate
-## Heavy Destroyer 
-## Heavy Cruiser
-## Battleship
-## Dreadnought
+* Heavy Frigate
+* Heavy Destroyer 
+* Heavy Cruiser
+* Battleship
+* Dreadnought
+
+## Streamlined Production
+Reduce production cost to build a ship
 
 # Ship Component Research
 Research active and passive abilities that apply to ship components.
 
-## Fields 
+## Field Generator
 * Increased amount shielded
-* Energy efficient (reduce power consumption)
+* Energy efficient (gain more shielding from each unit of energy)
 * Redundancy (if shields drop below 10%, gain a temporary boost?)
 * Stealth (tune fields to hide ship from sensors - req Infiltrator?)
 
-## Armor 
+## Armor Plating
 * Increased amount of armor
+* Energy efficient (gain more armor from each unit of energy)
+* Redundancy (if shields drop below 10%, gain a temporary boost?)
+* Stealth (armor shape reduces range at which sensors can detect ship - req Infiltrator?)
 
-## Weapons 
+## Weapon Platform
+* Increased damage
+* Increased Range and Rate of Fire
+* Energy efficient (gain more weapons power from each unit of energy)
+* Opening shot - first shot does more damage
+* Kill shot - more damage done to ships below X% defense
 
-## Sensors
+## Sensor System
+* Increased detection range
+* Increased crit chance
+* Increased crit damage?
+* Increased adjacent system info range
+* Increased adjacent system info detail
+* Detect cloaked - Better chance to detect cloaked vessels
 
-## Engines
+## Engine Propulsion
+* Increased thrust in combat
+* Faster system travel
+* Energy efficient - more thrust gained per unit of energy 
+* Increased flank chance
+* Increased flank damage
 
-## Power Generation
+## Power Generator
+* Miniaturization - Small sized generators can produce more power
+* Advanced couplers - Medium sized generators can produce more power
+* Scaling laws - Large sized generators can produce more power
+* Fuel efficiency - Ship requires less Antimatter to run
 
 ## Distributed Compute
 
