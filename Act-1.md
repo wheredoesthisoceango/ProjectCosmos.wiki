@@ -25,6 +25,6 @@ So far so good, you and the crew remark as you prepare to make the last jump to 
 ## Game and Art Direction
 Zoom in from the galaxy view to the solar system view. Upon making the final jump into the system, engage in combat and defeat the Remnant - this acts as an introduction to the fleet combat system. As with most fleet combat, the system will run without player intervention - while combat goes on dialogue between the characters will play. The player will have to use an active ability near the end. Once the combat has ended, the ship progresses to the Orbital and Artificial wormhole, as more dialogue plays. This leads to boarding the Orbital Central Hub to learn more.
 
-# Scene 4 - **A Sharp Right Turn**
+# Scene 4 - **Wait, I Think There's More Road**
 ## Story Direction
 ## Game and Art Direction
