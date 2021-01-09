@@ -49,3 +49,4 @@
   * [Galactic Powers](https://github.com/TachikomaBot/ProjectCosmos/wiki/Galactic-Powers)
   * [Orbital Staff](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Staff)
   * [Story Acts](https://github.com/TachikomaBot/ProjectCosmos/wiki/Story-Acts)
+    * [Act 1](https://github.com/TachikomaBot/ProjectCosmos/wiki/Act-1)
