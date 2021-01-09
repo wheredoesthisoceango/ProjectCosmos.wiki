@@ -1,7 +1,7 @@
 The ancient artifact you stumble upon and reactivate - an artificial wormhole - will lead to a dwarf galaxy just beyond one of the outer rims of the galaxy. While many attempts have been made to explore it in the past, all have been rebuffed by a field that seems to encompass it whole. As the one to reactivate it, you have full control over it, and the Orbital habitat that serves as its control station. 
 
 # Scene 1 - **Out of the Frying Pan, into the Fire**
-## Dialogue Direction
+## Story Direction
 The crew of the corvette Cutting Edge have just evaded another close call, one in a series, by the skin of their teeth. Their ship is on the edge after numerous scraps with only whatever repairs could be done onboard. And now, fuel reserves are getting low. To cap it all off, the bounty on their heads just rose once again - they are now the biggest targets in the galaxy there's nowhere left to hide. Unless...
 
 ## Game and Art Direction
@@ -12,3 +12,19 @@ The sheet presents a 2D HQ render of the character, their name and nickname, the
 After the bounty character sheets are displayed, the all future dialogue will feature both NPC and player character art when they are talking.
 
 # Scene 2 - **Running on Empty**
+## Story Direction
+The captain and crew only have one option to escape their pursuers. You must navigate through an expanse of space known only as The Cauldron. So named because the very fabric of space is like the surface of a bubbling cauldron, where each bubble is a pocket of unstable space that tears apart any matter inside it. Caused by the misfiring of an ancient artifact centuries ago, it has only just begun to reduce to a simmer. No one sane, or with any other option would make their way through it - but you don't. 
+
+## Game and Art Direction
+From the solar system view, zoom out to the galaxy view centered on the region of space known as the Cauldron. The player only has enough fuel to jump into a system inside The Cauldron. From there, they can proceed through a few paths that all lead towards the system containing the Artificial Wormhole and Orbital. Every path is safe, with each path featuring a different unique event (introducing the events system). As the player travels towards the final system, some dialogue occurs.
+
+# Scene 3 - **End of the Road**
+## Story Direction
+So far so good, you and the crew remark as you prepare to make the last jump to what appears to be a safe system that will allow you to repair and scavenge fuel. Maybe the Cauldron isn't quite as dangerous as its reputation? Cue jumping into a system infested by remnant. Fight them off first, then stop to gawk at the treasure that waits just beyond.
+
+## Game and Art Direction
+Upon making the final jump into the system, engage in combat and defeat the Remnant - this acts as an introduction to the fleet combat system. As with most fleet combat, the system will run without player intervention - while combat goes on dialogue between the characters will play. The player will have to use an active ability near the end. Once the combat has ended, the ship progresses to the Orbital and Artificial wormhole, as more dialogue plays. This leads to boarding the Orbital Central Hub to learn more.
+
+# Scene 4 - **A Sharp Right Turn**
+## Story Direction
+## Game and Art Direction
