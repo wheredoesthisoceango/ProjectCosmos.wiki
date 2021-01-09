@@ -23,7 +23,7 @@ From the solar system view, zoom out to the galaxy view centered on the region o
 So far so good, you and the crew remark as you prepare to make the last jump to what appears to be a safe system that will allow you to repair and scavenge fuel. Maybe the Cauldron isn't quite as dangerous as its reputation? Cue jumping into a system infested by remnant. Fight them off first, then stop to gawk at the treasure that waits just beyond.
 
 ## Game and Art Direction
-Upon making the final jump into the system, engage in combat and defeat the Remnant - this acts as an introduction to the fleet combat system. As with most fleet combat, the system will run without player intervention - while combat goes on dialogue between the characters will play. The player will have to use an active ability near the end. Once the combat has ended, the ship progresses to the Orbital and Artificial wormhole, as more dialogue plays. This leads to boarding the Orbital Central Hub to learn more.
+Zoom in from the galaxy view to the solar system view. Upon making the final jump into the system, engage in combat and defeat the Remnant - this acts as an introduction to the fleet combat system. As with most fleet combat, the system will run without player intervention - while combat goes on dialogue between the characters will play. The player will have to use an active ability near the end. Once the combat has ended, the ship progresses to the Orbital and Artificial wormhole, as more dialogue plays. This leads to boarding the Orbital Central Hub to learn more.
 
 # Scene 4 - **A Sharp Right Turn**
 ## Story Direction
