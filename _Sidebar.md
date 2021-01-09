@@ -47,5 +47,5 @@
 * [Story and Setting](https://github.com/TachikomaBot/ProjectCosmos/wiki/Story-and-Setting)
   * [Species of the Galaxy](https://github.com/TachikomaBot/ProjectCosmos/wiki/Species-of-the-Galaxy)
   * [Galactic Powers](https://github.com/TachikomaBot/ProjectCosmos/wiki/Galactic-Powers)
-  * [Chief Officers](https://github.com/TachikomaBot/ProjectCosmos/wiki/Chief-Officers)
+  * [Orbital Staff](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Staff)
   * [Story Acts](https://github.com/TachikomaBot/ProjectCosmos/wiki/Story-Acts)
