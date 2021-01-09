@@ -6,7 +6,7 @@ The game begins with 1 active Plate, but more can be built and added to the Orbi
 
 ![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/fdedbd0d-a698-4b53-af5d-26c4046fa564/d8qmbqk-bfd34104-80c1-430b-a8d5-e9490505ee09.png/v1/fill/w_1024,h_632,q_80,strp/ark_of_a_world_by_snowfall_the_cat_d8qmbqk-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3siaGVpZ2h0IjoiPD02MzIiLCJwYXRoIjoiXC9mXC9mZGVkYmQwZC1hNjk4LTRiNTMtYWY1ZC0yNmM0MDQ2ZmE1NjRcL2Q4cW1icWstYmZkMzQxMDQtODBjMS00MzBiLWE4ZDUtZTk0OTA1MDVlZTA5LnBuZyIsIndpZHRoIjoiPD0xMDI0In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.p4nIrCX0ATl5Ccm8bko5uuPY7mpSpedvM5PN85jocR4)
 
-Shamelessly stolen from [A FEW NOTES ON THE CULTURE](http://www.vavatch.co.uk/books/banks/cultnote.htm) by author Iain M. Banks.
+The below description is shamelessly stolen from [A FEW NOTES ON THE CULTURE](http://www.vavatch.co.uk/books/banks/cultnote.htm) by author Iain M. Banks. It very likely has WAY too much detail, but I put it in just in case. Most of it won't be necessary, and the depiction in game will be different in many ways.
 
 > Perhaps the easiest way to envisage an Orbital is to compare it to the idea that inspired it (this sounds better than saying; Here's where I stole it from). If you know what a Ringworld is - invented by Larry Niven; a segment of a Dyson Sphere - then just discard the shadow-squares, shrink the whole thing till it's about three million kilometres across, and place in orbit around a suitable star, tilted just off the ecliptic; spin it to produce one gravity and that gives you an automatic 24-hour day-night cycle (roughly; the Culture's day is actually a bit longer). An elliptical orbit provides seasons.
 
