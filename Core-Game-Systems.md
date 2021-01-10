@@ -2,6 +2,9 @@ There are four primary systems that the player will transition between that make
 
 The player character primarily resides on the Central AI Hub that sits floating at the center of the Orbital. From there, they have control over all the primary and peripheral systems which are accessible on terminals located in different rooms on the Central AI hub. Most other important story characters reside there as well, assisting the player character.
 
+# Game Flow
+
+
 # Orbital Management
 Orbital Management consists of developing the Orbital through the construction of Districts in a pattern that maximizes their base and adjacency value, and by the construction of additional Plates which in turn can support more Districts.
 
