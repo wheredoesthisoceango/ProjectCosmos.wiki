@@ -2,6 +2,7 @@
 
 * [Game Design](https://github.com/TachikomaBot/ProjectCosmos/wiki/Game-Design)
   * [Time](https://github.com/TachikomaBot/ProjectCosmos/wiki/Time)
+  * [Player Motivation and Difficulty](https://github.com/TachikomaBot/ProjectCosmos/wiki/Player-Motivation-and-Difficulty)
   * [Core Gameplay Systems](https://github.com/TachikomaBot/ProjectCosmos/wiki/Core-Gameplay-Systems)
     * [Orbital Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Management)
       * [Plate Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Plate-Management)
