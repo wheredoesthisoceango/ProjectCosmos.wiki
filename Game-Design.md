@@ -15,7 +15,7 @@ The player must build and control multiple fleets of ships to explore the main G
 ## Relationship Management
 Governs the interaction between the player and important NPCs under the player character's command.
 
-# Player Progression
+# Progression Systems
 
 ## Experience Points
 Experience points are earned through space combat and completing city building milestones. Exp points increase the player character’s level, and alternating every 5 levels, the player will earn a perk point that can be invested in the Sexual Perk tree or the Ruling Perk Path. For example, at level 5 the player earns a Ruling Perk path, and at level 10 the player earns a sexual perk, which alternates on and on as the player continues to level their character.
