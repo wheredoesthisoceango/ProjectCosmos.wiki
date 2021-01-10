@@ -1,3 +1,5 @@
-Player Character Progression consists of developing the player character through four play styles that influence how they run the Orbital and the Fleet, and how the player character develops in their sexual relations with other characters. 
+## Player Character Progression
+Consists of developing the player character through four play styles that influence how they run the Orbital and the Fleet, and how the player character develops in their sexual relations with other characters. 
 
-System Progression consists of research into the various systems that underpin the Orbital and the Fleet, to improve existing passive and active abilities, or gain new ones.
+## System Progression
+Consists of research into the various systems that underpin the Orbital and the Fleet, to improve existing passive and active abilities, or gain new ones.
