@@ -2,7 +2,7 @@
 
 * [Game Design](https://github.com/TachikomaBot/ProjectCosmos/wiki/Game-Design)
   * [Time](https://github.com/TachikomaBot/ProjectCosmos/wiki/Time)
-  * [Core Game Loops](https://github.com/TachikomaBot/ProjectCosmos/wiki/Core-Game-Loops)
+  * [Core Game Systems](https://github.com/TachikomaBot/ProjectCosmos/wiki/Core-Game-Systems)
     * [Orbital Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Management)
       * [Plate Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Plate-Management)
       * [Population Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Population-Management)
