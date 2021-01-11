@@ -11,6 +11,15 @@
 * Upgrade to reduce required workers to function
 * Research ability to specialize in providing more appeal, or % bonus to efficiency of adjacent districts
 
+# Entertainment
+* Upgrades range of effectiveness
+* Upgrades quantity of entertainment provided
+* Upgrade to reduce required workers to function
+* Research ability to specialize in low or high brow entertainment ???
+* Research ability to broadcast propaganda - requires Infiltrator? (increase % bonus to immigration)
+* Research network hub ability, providing access to the Galactic Internet (% bonus to Player Exp gain)
+* Upgrade network hub bandwidth capacity (increase % bonus to Player Exp gain)
+
 # Commercial
 * Upgrades range of effectiveness
 * Upgrades quantity of finished goods provided
@@ -19,15 +28,6 @@
 * Research Galactic Consumer market ability (provides % bonus to Smatter generation)
 * Research Galactic Stock market ability (provides % bonus to Raw Matter generation)
 * Research Galactic Black market ability - Requires Operator ability (provides % bonus to Ematter generation)
-
-# Red Light
-* Upgrades range of effectiveness
-* Upgrades quantity of adult goods and services provided
-* Upgrade to reduce required workers to function
-* Research robo-brothel ability (increased adjacency bonus)
-* Research holo-dancers ability (increased adjacency bonus)
-* Research xeno-escorts ability (increased adjacency bonus)
-* Research personalized sex fantasy generator ability (increased adjacency bonus)
 
 # Power Generation
 * Upgrade range of effectiveness
@@ -71,15 +71,6 @@
 * Research ability to convert some pollution back into Raw Matter (provides % bonus to Raw Matter generation)
 * Research ability to scrub air pollution (provides increased appeal to adjacent tiles)
 * Research ability to filter water pollution - requires placement adjacent to water source? (provides increased appeal to adjacent water tiles)
-
-# Entertainment
-* Upgrades range of effectiveness
-* Upgrades quantity of entertainment provided
-* Upgrade to reduce required workers to function
-* Research ability to specialize in low or high brow entertainment ???
-* Research ability to broadcast propaganda - requires Infiltrator? (increase % bonus to immigration)
-* Research network hub ability, providing access to the Galactic Internet (% bonus to Player Exp gain)
-* Upgrade network hub bandwidth capacity (increase % bonus to Player Exp gain)
 
 # Security
 * Upgrade range of effectiveness
