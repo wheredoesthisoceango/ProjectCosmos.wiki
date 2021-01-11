@@ -1,7 +1,25 @@
 The ancient artifact you stumble upon and reactivate - an artificial wormhole - will lead to a dwarf galaxy just beyond one of the outer rims of the galaxy. While many attempts have been made to explore it in the past, all have been rebuffed by a field that seems to encompass it whole. As the one to reactivate it, you have full control over it, and the Orbital habitat that serves as its control station. 
 
 # Inciting Incident
+You and your crew of a dozen mercenaries fought in conflicts that flared up across the galaxy, usually between minor states squabbling over territory. Usually, you and your crew would at least break even on missions, earning enough for a few nights of drunken debauchery at brothels across the galaxy.
 
+But this time was different. The score was big, too big. It was obviously too good to be true, but you and your crewmates eyes were clouded by greed. And so you did the job, ignoring all the red flags in the process.
+
+## Raider
+Stormed a joint civilian scientific and military outpost on the border between two nations on the brink of war and slaugtered everyone.
+
+## Infiltrator
+Penetrated the heart of the X State capital and assassinated a cadre of high ranking officials.
+
+## Conqueror
+Destroyed a Cruiser under the command of a distinguished Admiral of the X State as it was engaged in military exercises on the border between X State and Y State.
+
+## Operator
+Broke into a hidden high security facility and escaped with advanced research and a prototype without being detected.
+
+Everything went to plan. But the plan didn't account for what came next. While laying low after the job was done, you and your crew were ambushed by an elite force. Caught unprepared, half of your crew died in this initial attack. Three more succumbed to their wounds on your ship, fleeing the scene. 
+
+Now fugitives, only four of the original crew remain, on the run but with nowhere left to go.
 
 # Scene 1 - **Out of the Frying Pan, into the Fire**
 ## Story Direction
