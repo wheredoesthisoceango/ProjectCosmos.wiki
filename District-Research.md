@@ -1,28 +1,37 @@
 # Residential
 * Upgrade to house more people per Residential District
-* Upgrade to enable housing for Aliens (provides % modifier to immigration)
+* Upgrade to enable housing for Aliens (provides % bonus to immigration)
 * Upgrade to enable domesticated robotics - Requires Infiltrator ability? (provides Satisfaction)
 * Upgrade to enable domesticated slavery - Requires Raider ability (provides Satisfaction)
 * Upgrade to reduce pollution generated
 
 # Park
 * Upgrades range of effectiveness
-* Upgrades quantity of appeal provided
+* Upgrades quantity of appeal provided (appealing tiles provide satisfaction to residents)
 * Upgrade to reduce required workers to function
 * Research ability to specialize in providing more appeal, or % bonus to efficiency of adjacent districts
 
 # Entertainment
 * Upgrades range of effectiveness
-* Upgrades quantity of entertainment provided
+* Upgrades quantity of entertainment units provided (each resident requires X units of entertainment to be satisfied)
 * Upgrade to reduce required workers to function
-* Research ability to specialize in low or high brow entertainment ???
-* Research ability to broadcast propaganda - requires Infiltrator? (increase % bonus to immigration)
+* Research ability to specialize in fine arts, cultural experiences, or immersive fantasy (provides % bonus satisfaction to low, med, high density residents respectively)
+* Research Multimodal sense stimulator building (provides % bonus to satisfaction)
+* Research Virtual Reality Hub node (provides % bonus to satisfaction)
+* Research Mega-stadiums facility (provides % bonus to satisfaction)
+
+# Network Hub
+* Upgrades range of effectiveness
+* Upgrades Orbital Intranet bandwidth and download speeds (provides % bonus to district efficiency)
+* Upgrade to reduce required workers to function
+* Research ability to specialize in uplink or downlink comms (uplink provides bonus rep to faction relations, downlink provides % bonus to district efficiency)
+* Research ability to broadcast subliminal messaging propaganda? - requires Infiltrator? (increase % bonus to immigration)
 * Research network hub ability, providing access to the Galactic Internet (% bonus to Player Exp gain)
-* Upgrade network hub bandwidth capacity (increase % bonus to Player Exp gain)
+* Research upgraded Galactic Internet bandwidth and download speeds (increase % bonus to Player Exp gain)
 
 # Commercial
 * Upgrades range of effectiveness
-* Upgrades quantity of finished goods provided
+* Upgrades quantity of finished goods provided (each resident requires X units to be satisfied)
 * Upgrade to reduce required workers to function
 * Research ability to specialize in providing basic goods or specialty goods at the cost of more energy
 * Research Galactic Consumer market ability (provides % bonus to Smatter generation)
@@ -46,10 +55,10 @@
 * Research ability to specialize in providing more Smatter, Ematter or Antimatter
 
 # Research
-* Upgrade research productivity
+* Upgrade research productivity (provides % bonus to research speed)
 * Upgrade to reduce required workers to function
 * Upgrade to reduce pollution generated
-* Upgrade to increase energy efficiency (reduces anti-matter consumed) 
+* Upgrade to increase energy efficiency (reduces antimatter consumed) 
 * Research ability to specialize in Fleet, Plate or Orbital research
 * Research ability to enable unethical research - Requires Raider ability? (bonus to research productivity, reduces satisfaction)
 
@@ -57,23 +66,23 @@
 * Upgrade range of effectiveness
 * Upgrade quantity of medical services provided
 * Upgrade to reduce required workers to function
-* Research ability to specialize in Residential or Industrial medical services (additional adjacency bonus for whichever selected)
+* Research ability to specialize in Residential or Industrial medical services (provides bonus satisfaction to Residents, provides % bonus efficiency to Industrial)
 * Research ability to treat aliens (% bonus to immigration)
 * Research ability to provide Cosmetic Genetic/Cybernetic Engineering (% bonus to immigration)
 * Research ability to provide Sex/Species Change (% bonus to immigration)
 
 # Sanitation
 * Upgrades range of effectiveness
-* Upgrade quantity of sanitation services provided
+* Upgrade quantity of sanitation services provided (Residents require X units of sanitation services to be satisfied)
 * Upgrade to reduce required workers to function
 * Upgrade the appeal of the district
-* Research ability to specialize in Residential, Industrial or Research sanitation services
+* Research ability to specialize in Residential, Industrial or Research sanitation services (provides bonus satisfaction to Residents, provides % bonus efficiency to Industrial or Research)
 * Research ability to convert some pollution back into Raw Matter (provides % bonus to Raw Matter generation)
 * Research ability to scrub air pollution (provides increased appeal to adjacent tiles)
 * Research ability to filter water pollution - requires placement adjacent to water source? (provides increased appeal to adjacent water tiles)
 
 # Security
 * Upgrade range of effectiveness
-* Upgrade quantity of security provided
+* Upgrade quantity of security provided (residents require X units of security to be satisfied)
 * Upgrade to reduce required workers to function
-* Research ability to specialize in Residential or Commercial security
+* Research ability to specialize in Residential or Commercial security (provides bonus satisfaction to residents, or % efficiency to Commercial)
