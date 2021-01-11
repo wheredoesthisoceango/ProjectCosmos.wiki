@@ -1,3 +1,4 @@
+# Summary
 The ancient artifact you stumble upon and reactivate - an artificial wormhole - will lead to a dwarf galaxy just beyond one of the outer rims of the galaxy. While many attempts have been made to explore it in the past, all have been rebuffed by a field that seems to encompass it whole. As the one to reactivate it, you have full control over it, and the Orbital habitat that serves as its control station. 
 
 # Inciting Incident
