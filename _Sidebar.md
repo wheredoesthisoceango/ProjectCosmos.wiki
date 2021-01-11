@@ -9,6 +9,7 @@
       * [Population Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Population-Management)
       * [District Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/District-Management)
     * [Resource Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Resource-Management)
+      * [Workforce](https://github.com/TachikomaBot/ProjectCosmos/wiki/Workforce-Management)
     * [Navy Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Navy-Management)
       * [Ship Class Templates](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Class-Templates)
       * [Ship Components](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Components)
