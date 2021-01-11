@@ -36,7 +36,7 @@
 
 * [Art Design](https://github.com/TachikomaBot/ProjectCosmos/wiki/Art-Design)
   * [Character and Interior Environment View](https://github.com/TachikomaBot/ProjectCosmos/wiki/Character-and-Interior-Environment-View)
-    * [Player Character Appearance](https://github.com/TachikomaBot/ProjectCosmos/wiki/Player-Character-Customization)
+    * [Player Character Customization](https://github.com/TachikomaBot/ProjectCosmos/wiki/Player-Character-Customization)
   * [Star System and Galactic View](https://github.com/TachikomaBot/ProjectCosmos/wiki/Star-System-and-Galactic-View)
   * [User Interface](https://github.com/TachikomaBot/ProjectCosmos/wiki/User-Interface)
   * [Sound and Music Design](https://github.com/TachikomaBot/ProjectCosmos/wiki/Sound-and-Music-Design)
