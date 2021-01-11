@@ -9,8 +9,6 @@
 
 Presents a view containing 3D models of ships, stations, suns, planets and their satellites
 
-## Scaling
-
 # Primary Galaxy View
 ![](https://steamuserimages-a.akamaihd.net/ugc/939446578506217272/25B963F6797437EF5302E1EBC9CC986B04DBC14A/)
 Presents a looping animated 3D model of a galaxy, with highlighted stars representing accessible systems
