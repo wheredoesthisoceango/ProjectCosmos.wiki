@@ -5,13 +5,13 @@ You and your crew of a dozen mercenaries fought in conflicts that flared up acro
 
 But this time was different. The score was big, too big. It was obviously too good to be true, but you and your crewmates eyes were clouded by greed. And so you did the job, ignoring all the red flags in the process.
 
-* **Raider **- Stormed a joint civilian scientific and military outpost on the border between two nations on the brink of war and slaugtered everyone.
+* **Raider** - Stormed a joint civilian scientific and military outpost on the border between two nations on the brink of war and slaugtered everyone.
 
 * **Infiltrator** - Penetrated the heart of the X State capital and assassinated a cadre of high ranking officials.
 
-* **Conqueror **- Destroyed a Cruiser under the command of a distinguished Admiral of the X State as it was engaged in military exercises on the border between X State and Y State.
+* **Conqueror** - Destroyed a Cruiser under the command of a distinguished Admiral of the X State as it was engaged in military exercises on the border between X State and Y State.
 
-* **Operator **- Broke into a hidden high security facility and escaped with advanced research and a prototype without being detected.
+* **Operator** - Broke into a hidden high security facility and escaped with advanced research and a prototype without being detected.
 
 Everything went to plan. But the plan didn't account for what came next. While laying low after the job was done, you and your crew were ambushed by an elite force. Caught unprepared, half of your crew died in this initial attack. Three more succumbed to their wounds on your ship, fleeing the scene. 
 
