@@ -11,46 +11,64 @@ Efficiency measures how effective a District is at providing whatever the distri
 # Standard Districts 
 
 ## Residential District
-* Receive Satisfaction bonus for adjacent appealing terrain
-* Can build as a single, double or triple combined district, reducing density with each additional combined unit
+* **Produces**: Housing
+* **Consumes**: Satisfaction
+* **Adjacency**: Appealing terrain
+* **Special**: Can build as a single, double or triple combined district, reducing density with each additional combined unit
 
 ## Park District
-* Receive adjacency bonus when next to Residential, Entertainment or Medical District
-* Provides appeal to satisfy Residents
+* **Produces**: Satisfaction
+* **Consumes**: Workers
+* **Adjacency**: Residential, Entertainment or Medical District
+* **Special**: None
 
 ## Entertainment District
-* Receive adjacency bonus when next to Commercial or Residential District
-* Provides entertainment services to satisfy Residents
+* **Produces**: Satisfaction
+* **Consumes**: Workers, Power
+* **Adjacency**: Commercial, Park or Residential District
+* **Special**: None
 
 ## Commercial District
-* Receive adjacency bonus when next to Residential, Transit or Industrial District
-* Provides goods to satisfy Residents
+* **Produces**: Consumer Products
+* **Consumes**: Workers, Power, Smatter, Ematter
+* **Adjacency**: Residential, Transit or Industrial District
+* **Special**: None
 
 ## Matter Refinery District
-* Receive adjacency bonus when next to Commercial, Power Generation, Sanitation District
-* Lower the appeal of surrounding area
-* Refines Raw Matter into Smatter, Ematter and Antimatter
+* **Produces**: Smatter, Ematter, Antimatter
+* **Consumes**: Workers, Power, Raw Matter
+* **Adjacency**: Commercial, Power Generation, Sanitation District
+* **Special**: Lower appeal of adjacent tiles
 
 ## Power Generation District
-* Receive adjacency bonus when next to Commercial, Matter Refinery, Sanitation District
-* Lower the appeal of surrounding area
-* Provides power to Districts in surrounding area 
+* **Produces**: Power
+* **Consumes**: Workers, Antimatter, Raw Matter
+* **Adjacency**: Commercial, Matter Refinery, Sanitation District
+* **Special**: Lower appeal of adjacent tiles
 
 ## Research District
-* Receive adjacency bonus when next to Commercial, Medical or Industrial District
-* Contributes to Research, increasing speed at which new abilities are researched
+* **Produces**: Research
+* **Consumes**: Workers, Power, Smatter, Ematter
+* **Adjacency**: Commercial, Medical or Industrial District
+* **Special**: None
 
 ## Medical District
-* Receive adjacency bonus when next to Residential, Research or Industrial District
-* Provides medical services to satisfy Residents
+* **Produces**: Medical services
+* **Consumes**: Workers, Power
+* **Adjacency**: Residential, Research or Industrial District
+* **Special**: None
 
 ## Sanitation District
-* Receive adjacency bonus when next to Residential, Medical or Industrial District
-* Provides sanitation services to satisfy Residents
+* **Produces**: Sanitation services
+* **Consumes**: Workers, Power
+* **Adjacency**: Residential, Medical or Industrial District
+* **Special**: Lower appeal of adjacent tiles
 
 ## Security District
-* Receive adjacency bonus when next to Commercial or Residential District
-* Provides security services to satisfy Residents
+* **Produces**: Security services
+* **Consumes**: Workers, Power
+* **Adjacency**: Residential, Commercial or Entertainment District
+* **Special**: None
 
 # Unique Districts
 Provide Plate-wide or Orbital-wide satisfaction. Limit one per Plate or Orbital, depending on the unique District.
