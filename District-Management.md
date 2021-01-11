@@ -98,7 +98,19 @@ Must be built adjacent to an Entertainment District. Requires X hexagons of avai
 Must be built adjacent to a Sea? Requires X hexagons of available space.
 
 ## Casino District?
-Must be built adjacent to a Red Light District. Requires X hexagons of available space.
+Must be built adjacent to an Entertainment District. Requires X hexagons of available space.
+
+## Slave Pens
+Requires Raider Ruler Path Tier 3 unlocked. Requires X hexagons of available space.
+
+## Robot Gigafactory
+Requires Infiltrator Ruler Path Tier 3 unlocked. Requires X hexagons of available space.
+
+## Diplomatic Quarter
+Requires Operator Ruler Path Tier 3 unlocked. Requires X hexagons of available space.
+
+## Military Ward
+Requires Conqueror Ruler Path Tier 3 unlocked. Requires X hexagons of available space.
 
 ## Transit District
 Each Plate has a few pre-determined transit hubs.
