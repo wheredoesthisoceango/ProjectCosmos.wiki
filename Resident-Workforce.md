@@ -1,4 +1,4 @@
-## Resident Classes
+## Classes
 
 # Immigrant Citizen
 * Benefit: Immigrants naturally flock to the Orbital due to the ancient artifact and the opportunities it opens up.
