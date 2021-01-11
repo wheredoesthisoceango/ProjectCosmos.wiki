@@ -1,7 +1,7 @@
 # Matter
 
 ## The Pitch
-Chased to the furthest reaches of known space you and your companions discover an ancient alien device with the potential to reshape the galaxy. Rebuild and repopulate a colossal artificial installation, construct an unbeatable armada to destroy your enemies, and bed some beauties to boot! The power is there for the taking, and _with great power comes great pleasure_.
+Chased to the furthest reaches of known space you and your companions discover an ancient alien device with the potential to reshape the galaxy. Rebuild and repopulate a colossal artificial installation, construct an unbeatable armada to destroy your enemies, experience a new galaxy full of strange life and unravel a galactic mystery that threatens it all.
 
 ## Development Tools
 ### Engine
@@ -12,7 +12,7 @@ Built with Unity
 * Mobile???
 
 ## Plot Synopsis
-You and your companions, chased to the far ends of the galaxy and on your last legs, stumble upon an ancient artifact. It is an artificial wormhole that allows for the exploration of a dwarf galaxy that is unexplored. You must rebuild the Orbital station that manages the artificial wormhole to keep your control over it from galactic factions that would try to take it from you. As you go about building and managing the orbital, exploring new lands, and engaging in space battles, you will develop your character, their governing style, and their relationships with other characters, sexual or otherwise.
+You and your companions, chased to the far ends of the galaxy and on your last legs, stumble upon an ancient artifact. It is an artificial wormhole that allows for the exploration of a dwarf galaxy that is unexplored. You must rebuild the Orbital station that manages the artificial wormhole to keep your control over it from galactic factions that would try to take it from you. As you go about building and managing the orbital, exploring new lands, and engaging in space battles, you will develop your character, their ruling style, and their relationship with their crew.
 
 ## Inspirations
 ### Games
@@ -20,10 +20,9 @@ You and your companions, chased to the far ends of the galaxy and on your last l
 * Frostpunk (Game Mechanics)
 * Civilization (Game Mechanics)
 * Cities: Skylines (Game Mechanics)
-* Subverse (Visual design)
 * Stellaris (Game Mechanics and Visual Design)
 * Genshin Impact (Character Design)
-* Overwatch Rule 34 (Character Design)
+* Overwatch (Character Design)
 * Persona 4/5 (Dialogue System)
 
 ### Novels 
