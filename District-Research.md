@@ -33,7 +33,7 @@
 * Upgrades range of effectiveness
 * Upgrades quantity of finished goods provided (each resident requires X units to be satisfied)
 * Upgrade to reduce required workers to function
-* Research ability to specialize in providing basic goods or specialty goods at the cost of more energy
+* Research ability to specialize in producing consumer or industrial goods (bonus satisfaction, or % bonus efficiency to industrial)
 * Research Galactic Consumer market ability (provides % bonus to Smatter generation)
 * Research Galactic Stock market ability (provides % bonus to Raw Matter generation)
 * Research Galactic Black market ability - Requires Operator ability (provides % bonus to Ematter generation)
