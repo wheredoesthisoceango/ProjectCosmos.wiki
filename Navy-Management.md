@@ -8,3 +8,6 @@ The navy can support a limited number of fleets, and each fleet can support a li
 
 # Fleet Fuel
 Each fleet unit is loaded with a certain amount of antimatter fuel that is consumed to travel between star systems and use active abilities in combat. A fleet always needs enough fuel to be able to return back to the Orbital, or it will be lost to the player. The game will warn the player if they will use the necessary fuel to return to the station, but will led them override the warning.
+
+# Shipyard
+Add a fleet to the shipyard construction queue to either construct all the ships in it, to construct ships that are missing, or to repair that fleet. A shipyard can only support the work of one fleet at a time.
