@@ -1,5 +1,5 @@
 # Summary
-On the run, you and what remains of your crew navigate The Cauldron. Inside, you stumble upon and reactivate and ancient artifact - an artificial wormhole - that leads to a dwarf galaxy just beyond one of the outer rims of the galaxy. While many attempts have been made to explore it in the past, all have been repelled by a field that encompasses it whole. As the one to reactivate the artifact, you have full control over it, and the Orbital habitat that is linked to it and serves as a control center. 
+On the run, you and what remains of your crew navigate The Cauldron. Inside, you stumble upon and reactivate and ancient artifact - an artificial wormhole - that leads to a dwarf galaxy just beyond one of the outer rims of the galaxy. While many attempts have been made to explore it in the past, all have been repelled by a field that encompasses it whole. As the one to reactivate the artifact, you have full control over it, and the Orbital habitat that is linked to it. 
 
 # Inciting Incident
 You and your crew of a dozen mercenaries fought in conflicts that flared up across the galaxy, usually between minor states squabbling over territory. Usually, you and your crew would at least break even on missions, earning enough for a few nights of drunken debauchery at brothels across the galaxy.
