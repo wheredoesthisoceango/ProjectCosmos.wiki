@@ -15,13 +15,13 @@ For example, if a Park District were placed next to a Residential District, the 
 * Receive adjacency bonus when next to Residential, Entertainment or Medical District
 * Provides appeal to satisfy Residents
 
+## Entertainment District
+* Receive adjacency bonus when next to Commercial or Residential District
+* Provides entertainment services to satisfy Residents
+
 ## Commercial District
 * Receive adjacency bonus when next to Residential, Transit or Industrial District
 * Provides goods to satisfy Residents
-
-## Red Light District
-* Receive adjacency bonus when next to Residential, Commercial or Entertainment District
-* Provides sexual goods and services to satisfy Residents
 
 ## Matter Refinery District
 * Receive adjacency bonus when next to Commercial, Power Generation, Sanitation District
@@ -44,10 +44,6 @@ For example, if a Park District were placed next to a Residential District, the 
 ## Sanitation District
 * Receive adjacency bonus when next to Residential, Medical or Industrial District
 * Provides sanitation services to satisfy Residents
-
-## Entertainment District
-* Receive adjacency bonus when next to Commercial or Residential District
-* Provides entertainment services to satisfy Residents
 
 ## Security District
 * Receive adjacency bonus when next to Commercial or Residential District
