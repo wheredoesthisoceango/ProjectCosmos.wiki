@@ -6,3 +6,6 @@ A plate is represented as a series of hexagonal tiles, where each tile represent
 
 # Scale
 One unit of distance on the Plate in game is equivalent to X kilometers.
+
+# Lens System
+Lenses provide different colored views of districts, highlighting important information.
