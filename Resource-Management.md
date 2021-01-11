@@ -9,11 +9,6 @@ The total number of people living and working on the station.
 
 Represented as a non-negative integer.
 
-### Unemployed
-The fraction of the population living on the Orbital that do not have any work opportunities.
-
-Represented as a ratio of employed to unemployed people where the numerator is a non-negative integer, and the denominator is an integer greater than zero.
-
 ## Raw Matter
 Raw matter is collected from secure, claimed systems and warped to the Orbital. From there it is guided onto a path into the Orbital sub-structure where it can be processed by Matter Refinery Districts, which are constructed by the player on Plates. Each solar system has a limited quantity of collectable raw matter. Certain playstyles can extract more from a system (exploitation vs conservation)
 
