@@ -8,7 +8,6 @@ Enables the use of SexTech by the player character and other inhabitants on the 
 # Robotics
 * Combat droids
 * Cleaning droids
-* Sexbots
 
 # Genetic Engineering
 * Basic and improved biological strength, speed, durability, physical senses
@@ -19,7 +18,6 @@ Enables the use of SexTech by the player character and other inhabitants on the 
 
 # Gear and Apparel
 * Basic and improved personal armor, fields
-* Unique bondage apparel?
 
 # Weapons
 * Small arms
@@ -31,7 +29,6 @@ Enables the use of SexTech by the player character and other inhabitants on the 
 * Quick Hacks?
 * Auto-Lockpick?
 * IR / Night vision?
-* Sex Toys?
 
 # Meds and Stims
 * Healing meds
