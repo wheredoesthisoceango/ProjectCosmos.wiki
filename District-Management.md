@@ -28,6 +28,12 @@ Efficiency measures how effective a District is at providing whatever the distri
 * **Adjacency**: Commercial, Park or Residential District
 * **Special**: None
 
+## Network Hub District
+* **Produces**: Efficiency and Player Exp
+* **Consumes**: Workers, Power
+* **Adjacency**: Residential, Commercial or Research District
+* **Special**: None
+
 ## Commercial District
 * **Produces**: Consumer Products
 * **Consumes**: Workers, Power, Smatter, Ematter
