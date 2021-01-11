@@ -12,7 +12,7 @@ Efficiency measures how effective a District is at providing whatever the distri
 
 ## Residential District
 * **Produces**: Housing
-* **Consumes**: Satisfaction
+* **Consumes**: Units of the following; entertainment, consumer goods, tile appeal, medical, security and sanitation services
 * **Adjacency**: Appealing terrain
 * **Special**: Can build as a single, double or triple combined district, reducing density with each additional combined unit
 
