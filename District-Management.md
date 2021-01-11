@@ -9,7 +9,7 @@ For example, if a Park District were placed next to a Residential District, the 
 
 ## Residential District
 * Receive Satisfaction bonus for adjacent appealing terrain
-* Can set residence limit at 25%, 50%, 75% of max occupancy to manage density
+* Can build as a single, double or triple combined district, reducing density with each additional combined unit
 
 ## Park District
 * Receive adjacency bonus when next to Residential, Entertainment or Medical District
