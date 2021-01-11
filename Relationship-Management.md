@@ -3,6 +3,3 @@ The Dialogue System governs conversations between the Player character and other
 
 # Romance System
 Some characters can be romanced if the player has the Romantic Sexual Perk. Romance can involve going on a date with a character to special venues on the Orbital and possibly elsewhere.
-
-# Sex System
-Most characters are available to have sex with, depending on the Sexual Perks the player has activated. Some characters have easy to satisfy Perk requirements, while others require acquiring Sexual Perks from deeper along the Sexual Path.
