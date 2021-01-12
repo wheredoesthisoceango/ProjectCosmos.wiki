@@ -35,8 +35,8 @@
 * Upgrade to reduce required workers to function
 * Research ability to specialize in producing consumer or industrial goods (bonus satisfaction, or % bonus efficiency to industrial)
 * Research Galactic Consumer market ability (provides % bonus to Smatter generation)
+* Research Galactic Banking sector ability (provides % bonus to Antimatter generation)
 * Research Galactic Stock market ability (provides % bonus to Raw Matter generation)
-* Research Galactic Black market ability - Requires Operator ability (provides % bonus to Ematter generation)
 
 # Power Generation
 * Upgrade range of effectiveness
