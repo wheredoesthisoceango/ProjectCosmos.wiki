@@ -41,7 +41,7 @@
   * [User Interface](https://github.com/TachikomaBot/ProjectCosmos/wiki/User-Interface)
   * [Sound and Music Design](https://github.com/TachikomaBot/ProjectCosmos/wiki/Sound-and-Music-Design)
 
-* [Story and Setting](https://github.com/TachikomaBot/ProjectCosmos/wiki/Story-and-Setting)
+* [Story, Setting and Themes](https://github.com/TachikomaBot/ProjectCosmos/wiki/Story,-Setting-and-Themes)
   * [Species of the Galaxy](https://github.com/TachikomaBot/ProjectCosmos/wiki/Species-of-the-Galaxy)
   * [Galactic Powers](https://github.com/TachikomaBot/ProjectCosmos/wiki/Galactic-Powers)
   * [Orbital Staff](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Staff)
