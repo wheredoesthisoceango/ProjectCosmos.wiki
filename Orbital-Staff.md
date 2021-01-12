@@ -1,5 +1,5 @@
 # Role of Officers
-Officers are individuals that personify certain game systems, such as resource management or fleet management. They exist to guide the player in the early game and offer advice throughout. As the game progresses, the player can also converse with them to progress their individual storylines - where each storyline relates to their role and the reason why they came to the Orbital and work with your character. They also exist as part of the sex system, some without any prompting required, others through romance. All of the officers are attracted to one of the four playstyles, but none will react negatively to a playstyle that is not their preference.
+Officers are individuals that personify certain game systems, such as resource management or fleet management. They exist to guide the player in the early game and offer advice throughout. As the game progresses, the player can also converse with them to progress their individual storylines, and potentially romance them. Each character likes one playstyle, and dislikes another and will remark on some decisions the player makes.
 
 ## The Engineer
 * **Title**: Chief Engineering Officer
@@ -7,7 +7,7 @@ Officers are individuals that personify certain game systems, such as resource m
 * **Species**: Human
 * **Sex/Gender**: F/F
 * **Preferred Player Ruling Style**: Operator
-* **Personality**: Bubbly, enthusiastic, naive. Gets swept up in the moment. Submissive.
+* **Personality**: Bubbly, enthusiastic, naive. Gets swept up in the moment.
 
 ## The Doctor
 * **Title**: Chief Medical Officer
