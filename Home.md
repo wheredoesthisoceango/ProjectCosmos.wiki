@@ -1,7 +1,9 @@
 # Matter
 
 ## The Pitch
-Chased to the furthest reaches of known space you and your companions discover an ancient alien device with the potential to reshape the galaxy. Rebuild and repopulate a colossal artificial installation, construct an unbeatable armada to destroy your enemies, experience a new galaxy full of strange life and unravel a galactic mystery that threatens it all.
+Start with one part of Mass Effect epic space opera filled with new aliens, new worlds and a crew to call friends. Then, mix in one part of Stellaris' space fleet combat and exploration, with events that tell of many small stories, and one large mystery to unravel. Finally, add one part of Civilization 6 hex tile city builder by placing districts to rebuild a colossal artificial space station.
+
+Chased to the furthest reaches of known space you and your crew discover an ancient alien device with the potential to reshape the galaxy. Rebuild and repopulate a colossal artificial installation, construct an unbeatable armada to crush your enemies, experience a new galaxy full of strange life and unravel a galactic mystery that threatens it all.
 
 ## Development Tools
 ### Engine
