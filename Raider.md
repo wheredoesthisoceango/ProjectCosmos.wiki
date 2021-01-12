@@ -10,12 +10,27 @@
 
 # Abilities
 ## Tier 1
-**On Unlocking Tier**:
+**Passive Ability**:
+**Active Ability 1**:
+**Active Ability 2**:
+**Active Ability 3**:
 ## Tier 2
-**On Unlocking Tier**:
+**Passive Ability**:
+**Active Ability 1**:
+**Active Ability 2**:
+**Active Ability 3**:
 ## Tier 3
-**On Unlocking Tier**: Enables the ability to build the Slave Pen District.
+**Passive Ability**: Enables the ability to build the Slave Pen District.
+**Active Ability 1**:
+**Active Ability 2**:
+**Active Ability 3**:
 ## Tier 4
-**On Unlocking Tier**:
+**Passive Ability**:
+**Active Ability 1**:
+**Active Ability 2**:
+**Active Ability 3**:
 ## Tier 5
-**On Unlocking Tier**:
+**Passive Ability**:
+**Active Ability 1**:
+**Active Ability 2**:
+**Active Ability 3**:
