@@ -2,8 +2,7 @@
 Research fleet-wide active and passive abilities.
 
 # Ship Class Template Research
-## Class Template Unlock
-Research the following to unlock them as contructable templates
+Research the following to unlock them as customizable and constructable templates
 * Heavy Frigate
 * Heavy Destroyer 
 * Heavy Cruiser
