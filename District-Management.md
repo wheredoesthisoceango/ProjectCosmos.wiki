@@ -109,10 +109,10 @@ Must be built adjacent to an Entertainment District. Requires X hexagons of avai
 ## Slave Pens
 Requires Raider Ruler Path Tier 3 unlocked. Requires X hexagons of available space.
 
-## Robot Gigafactory
+## Orbital Intelligence
 Requires Infiltrator Ruler Path Tier 3 unlocked. Requires X hexagons of available space.
 
-## Diplomatic Quarter
+## Black Market
 Requires Operator Ruler Path Tier 3 unlocked. Requires X hexagons of available space.
 
 ## Military Ward
