@@ -9,7 +9,27 @@
 
 # Abilities
 ## Tier 1
+* **Passive Ability**:
+* **Active Ability 1**:
+* **Active Ability 2**:
+* **Active Ability 3**:
 ## Tier 2
+* **Passive Ability**:
+* **Active Ability 1**:
+* **Active Ability 2**:
+* **Active Ability 3**:
 ## Tier 3
+* **Passive Ability**: Enables ability to build Black Market District
+* **Active Ability 1**:
+* **Active Ability 2**:
+* **Active Ability 3**:
 ## Tier 4
+* **Passive Ability**:
+* **Active Ability 1**:
+* **Active Ability 2**:
+* **Active Ability 3**:
 ## Tier 5
+* **Passive Ability**:
+* **Active Ability 1**:
+* **Active Ability 2**:
+* **Active Ability 3**:
