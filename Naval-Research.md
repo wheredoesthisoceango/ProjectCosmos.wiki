@@ -10,9 +10,6 @@ Research the following to unlock them as contructable templates
 * Battleship
 * Dreadnought
 
-## Streamlined Production
-Reduce production cost to build a ship
-
 # Ship Component Research
 Research active and passive abilities that apply to ship components.
 
