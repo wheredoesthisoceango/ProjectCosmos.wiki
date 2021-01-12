@@ -1,7 +1,5 @@
 Provides combat gear to operatives in the field that enable unique solutions to Exploration Events.
 
-Enables the use of SexTech by the player character and other inhabitants on the Orbital.
-
 # Cybernetics
 * Cybernetic networking (see, hear, feel, experience another)
 
