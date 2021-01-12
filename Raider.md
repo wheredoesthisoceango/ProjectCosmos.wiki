@@ -10,7 +10,12 @@
 
 # Abilities
 ## Tier 1
+**On Unlocking Tier**:
 ## Tier 2
+**On Unlocking Tier**:
 ## Tier 3
+**On Unlocking Tier**: Enables the ability to build the Slave Pen District.
 ## Tier 4
+**On Unlocking Tier**:
 ## Tier 5
+**On Unlocking Tier**:
