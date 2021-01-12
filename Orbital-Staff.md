@@ -1,5 +1,5 @@
 # Role of Officers
-Officers are individuals that personify certain game systems, such as resource management or fleet management. They exist to guide the player in the early game and offer advice throughout. As the game progresses, the player can also converse with them to progress their individual storylines, and potentially romance them. Each character likes one playstyle, and dislikes another and will remark on some decisions the player makes.
+Officers are individuals that personify certain game systems, such as resource management or fleet management. They exist to guide the player in the early game and offer advice. As the game progresses, the player can also talk with them to learn more about them and they will share more about their personal storyline. Some crew members will also be romanceable. Each character likes one playstyle, and dislikes another and will remark on some decisions the player makes.
 
 ## The Engineer
 * **Title**: Chief Engineering Officer
