@@ -1,8 +1,8 @@
 # Residential
-* Upgrade to house more people per Residential District
+* Upgrade to house more people in single/double/triple combined unit Districts
 * Upgrade to enable housing for Aliens (provides % bonus to immigration)
-* Upgrade to enable domesticated robotics - Requires Infiltrator ability? (provides Satisfaction)
-* Upgrade to enable domesticated slavery - Requires Raider ability (provides Satisfaction)
+* Upgrade to reduce dissatisfaction from single unit Residential Districts
+* Upgrade to reduce required entertainment, consumer goods, tile appeal, medical, security and sanitation services to be satisfied
 * Upgrade to reduce pollution generated
 
 # Park
@@ -25,7 +25,6 @@
 * Upgrades Orbital Intranet bandwidth and download speeds (provides % bonus to district efficiency)
 * Upgrade to reduce required workers to function
 * Research ability to specialize in uplink or downlink comms (uplink provides bonus rep to faction relations, downlink provides % bonus to district efficiency)
-* Research ability to broadcast subliminal messaging propaganda? - requires Infiltrator? (increase % bonus to immigration)
 * Research network hub ability, providing access to the Galactic Internet (% bonus to Player Exp gain)
 * Research upgraded Galactic Internet bandwidth and download speeds (increase % bonus to Player Exp gain)
 
