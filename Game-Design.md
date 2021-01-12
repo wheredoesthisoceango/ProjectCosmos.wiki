@@ -18,17 +18,10 @@ Governs the interaction between the player and important NPCs under the player c
 # Progression Systems
 
 ## Experience Points
-Experience points are earned through space combat and completing city building milestones. Exp points increase the player character’s level, and alternating every 5 levels, the player will earn a perk point that can be invested in the Sexual Perk tree or the Ruling Perk Path. For example, at level 5 the player earns a Ruling Perk path, and at level 10 the player earns a sexual perk, which alternates on and on as the player continues to level their character.
-
-## Sexual Paths
-Define your character’s sexual and romantic development as the game progresses. Unlock fetishes that will determine who you can bed, and what you can do in bed. Below is an example of the fully developed perks system. New perks are acquired as the player character levels up, which is tied to progression through the other game systems such as exploration, city building and fleet combat.
+Experience points are earned through space combat and completing city building milestones.
 
 ## Ruling Paths
 Invest your character’s progression into four play styles that will define how you wield power to run and develop your station and holdings, explore the galaxy and how your fleet engages in space combat.
 
-It is possible to invest all points into one path or to spread points out into multiple paths. The cost to invest in a path is inverse to the amount of progression already made along that path. For example, if the player has invested points into the Operator path, then it would cost fewer points to progress along that path than it would to invest a different path.
-
-Each path has abilities that provide functional effects that assist in developing and managing your Orbital, fleet, and faction relations.
-
 ## Research Paths
-Research technologies that will enable you to develop and specialize your city, enhance your fleets and troops, and pursue (or subdue) a variety of intimate pleasures for your enjoyment. Every tool has more than one use, how (and on who) you use it is your choice.
+Research technologies that will enable you to develop and specialize your city, enhance your fleets and troops.
