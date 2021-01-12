@@ -64,12 +64,12 @@
 
 # Medical
 * Upgrade range of effectiveness
-* Upgrade quantity of medical services provided
+* Upgrade quantity of medical services provided (Residents require X units of medical services to be satisfied)
 * Upgrade to reduce required workers to function
 * Research ability to specialize in Residential or Industrial medical services (provides bonus satisfaction to Residents, provides % bonus efficiency to Industrial)
-* Research ability to treat aliens (% bonus to immigration)
-* Research ability to provide Cosmetic Genetic/Cybernetic Engineering (% bonus to immigration)
-* Research ability to provide Sex/Species Change (% bonus to immigration)
+* Research ability to treat aliens with expanded systems (% bonus to immigration)
+* Research cosmetic and functional genetic engineering (unlock new crew dialogue and exploration event opportunities)
+* Research cosmetic and functional cybernetic upgrades (unlock new crew dialogue and exploration event opportunities)
 
 # Sanitation
 * Upgrades range of effectiveness
@@ -77,12 +77,15 @@
 * Upgrade to reduce required workers to function
 * Upgrade the appeal of the district
 * Research ability to specialize in Residential, Industrial or Research sanitation services (provides bonus satisfaction to Residents, provides % bonus efficiency to Industrial or Research)
-* Research ability to convert some pollution back into Raw Matter (provides % bonus to Raw Matter generation)
-* Research ability to scrub air pollution (provides increased appeal to adjacent tiles)
-* Research ability to filter water pollution - requires placement adjacent to water source? (provides increased appeal to adjacent water tiles)
+* Research extractors that can convert some pollution into Raw Matter (provides % bonus to Raw Matter generation)
+* Research air scrubbers to reduce pollution (reduces pollution in surrounding area)
+* Research water filters to reduce pollution - requires placement adjacent to water source? (reduces pollution in surrounding water tiles)
 
 # Security
 * Upgrade range of effectiveness
 * Upgrade quantity of security provided (residents require X units of security to be satisfied)
 * Upgrade to reduce required workers to function
 * Research ability to specialize in Residential or Commercial security (provides bonus satisfaction to residents, or % efficiency to Commercial)
+* Research surveillance
+* Research advanced personal weapons
+* Research advanced personal armor
