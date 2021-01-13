@@ -14,67 +14,67 @@ Efficiency measures how effective a District is. A district is 0% efficient when
 * **Produces**: Housing
 * **Consumes**: Units of the following; entertainment, consumer goods, tile appeal, medical, security and sanitation services
 * **Adjacency**: Appealing terrain
-* **Special**: Can build as a single, double or triple combined district, reducing density with each additional combined unit
+* **Specialization**: Low, medium or high density zoning (high default) 
 
 ## Park District
 * **Produces**: Satisfaction
 * **Consumes**: Workers
 * **Adjacency**: Residential, Entertainment or Medical District
-* **Special**: None
+* **Specialization**: 
 
 ## Entertainment District
 * **Produces**: Satisfaction
 * **Consumes**: Workers, Power
 * **Adjacency**: Commercial, Park or Residential District
-* **Special**: None
+* **Specialization**:  Fine arts, cultural experiences, or immersive fantasy
 
 ## Network Hub District
 * **Produces**: Efficiency and Player Exp
 * **Consumes**: Workers, Power
 * **Adjacency**: Residential, Commercial or Research District
-* **Special**: None
+* **Specialization**: Uplink or downlink comms
 
 ## Commercial District
 * **Produces**: Consumer Products
 * **Consumes**: Workers, Power, Smatter, Ematter
 * **Adjacency**: Residential, Transit or Industrial District
-* **Special**: None
+* **Specialization**: Consumer or industrial goods
 
 ## Matter Refinery District
 * **Produces**: Smatter, Ematter, Antimatter
 * **Consumes**: Workers, Power, Raw Matter
 * **Adjacency**: Commercial, Power Generation, Sanitation District
-* **Special**: Lower appeal of adjacent tiles
+* **Specialization**: Produce more Smatter, Ematter or Antimatter
 
 ## Power Generation District
 * **Produces**: Power
 * **Consumes**: Workers, Antimatter, Raw Matter
 * **Adjacency**: Commercial, Matter Refinery, Sanitation District
-* **Special**: Lower appeal of adjacent tiles
+* **Specialization**: Range, or Higher capacity
 
 ## Research District
 * **Produces**: Research
 * **Consumes**: Workers, Power, Smatter, Ematter
 * **Adjacency**: Commercial, Medical or Industrial District
-* **Special**: None
+* **Specialization**: Fleet, Plate or Orbital research
 
 ## Medical District
 * **Produces**: Medical services
 * **Consumes**: Workers, Power
 * **Adjacency**: Residential, Research or Industrial District
-* **Special**: None
+* **Specialization**: Residential or Industrial medical services
 
 ## Sanitation District
 * **Produces**: Sanitation services
 * **Consumes**: Workers, Power
 * **Adjacency**: Residential, Medical or Industrial District
-* **Special**: Lower appeal of adjacent tiles
+* **Specialization**: Residential, Industrial or Research sanitation services
 
 ## Security District
 * **Produces**: Security services
 * **Consumes**: Workers, Power
 * **Adjacency**: Residential, Commercial or Entertainment District
-* **Special**: None
+* **Specialization**: Residential or Commercial security 
 
 # Unique Districts
 Provide Plate-wide or Orbital-wide satisfaction. Limit one per Plate or Orbital, depending on the unique District.
@@ -106,7 +106,7 @@ Must be built adjacent to a Sea? Requires X hexagons of available space.
 ## Casino District?
 Must be built adjacent to an Entertainment District. Requires X hexagons of available space.
 
-## Slave Pens
+## Slave Quarter
 Requires Raider Ruler Path Tier 3 unlocked. Requires X hexagons of available space.
 
 ## Orbital Intelligence
