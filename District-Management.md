@@ -15,66 +15,77 @@ Efficiency measures how effective a District is. A district is 0% efficient when
 * **Consumes**: Units of the following; entertainment, consumer goods, tile appeal, medical, security and sanitation services
 * **Adjacency**: Appealing terrain
 * **Specialization**: Low, medium or high density zoning
+* **Effect Range**: N/A
 
 ## Park District
-* **Produces**: Satisfaction
+* **Produces**: Appeal and Immigration
 * **Consumes**: Workers
 * **Adjacency**: Residential, Entertainment or Medical District
 * **Specialization**: Bonus appeal, or % bonus adjacent district efficiency
+* **Effect Range**: 1
 
 ## Entertainment District
 * **Produces**: Satisfaction
 * **Consumes**: Workers, Power
 * **Adjacency**: Commercial, Park or Residential District
 * **Specialization**:  Fine arts, cultural experiences, or immersive fantasy
+* **Effect Range**: 2
 
 ## Network Hub District
 * **Produces**: Efficiency and Player Exp
 * **Consumes**: Workers, Power
 * **Adjacency**: Residential, Commercial or Research District
 * **Specialization**: Uplink or downlink comms
+* **Effect Range**: 2
 
 ## Commercial District
 * **Produces**: Consumer Products
 * **Consumes**: Workers, Power, Smatter, Ematter
 * **Adjacency**: Residential, Transit or Industrial District
 * **Specialization**: Consumer or industrial goods
+* **Effect Range**: 2
 
 ## Matter Refinery District
 * **Produces**: Smatter, Ematter, Antimatter
 * **Consumes**: Workers, Power, Raw Matter
 * **Adjacency**: Commercial, Power Generation, Sanitation District
 * **Specialization**: Produce more Smatter, Ematter or Antimatter
+* **Effect Range**: 2 (Lowered Appeal)
 
 ## Power Generation District
 * **Produces**: Power
 * **Consumes**: Workers, Antimatter, Raw Matter
 * **Adjacency**: Commercial, Matter Refinery, Sanitation District
 * **Specialization**: Range, or Higher capacity
+* **Effect Range**: 2 (Lowered Appeal), 4 (Power)
 
 ## Research District
 * **Produces**: Research
 * **Consumes**: Workers, Power, Smatter, Ematter
 * **Adjacency**: Commercial, Medical or Industrial District
 * **Specialization**: Fleet, Plate or Orbital research
+* **Effect Range**: N/A
 
 ## Medical District
 * **Produces**: Medical services
 * **Consumes**: Workers, Power
 * **Adjacency**: Residential, Research or Industrial District
 * **Specialization**: Residential or Industrial medical services
+* **Effect Range**: 2
 
 ## Sanitation District
 * **Produces**: Sanitation services
 * **Consumes**: Workers, Power
 * **Adjacency**: Residential, Medical or Industrial District
 * **Specialization**: Residential, Industrial or Research sanitation services
+* **Effect Range**: 2
 
 ## Security District
 * **Produces**: Security services
 * **Consumes**: Workers, Power
 * **Adjacency**: Residential, Commercial or Entertainment District
 * **Specialization**: Residential or Commercial security 
+* **Effect Range**: 2
 
 # Unique Districts
 Provide Plate-wide or Orbital-wide satisfaction. Limit one per Plate or Orbital, depending on the unique District.
