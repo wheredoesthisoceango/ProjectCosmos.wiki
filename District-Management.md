@@ -20,7 +20,7 @@ Efficiency measures how effective a District is. A district is 0% efficient when
 * **Produces**: Satisfaction
 * **Consumes**: Workers
 * **Adjacency**: Residential, Entertainment or Medical District
-* **Specialization**: 
+* **Specialization**: Bonus appeal, or % bonus adjacent district efficiency
 
 ## Entertainment District
 * **Produces**: Satisfaction
