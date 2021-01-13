@@ -4,6 +4,7 @@
 * Upgrade to reduce dissatisfaction from single unit Residential Districts
 * Upgrade to reduce required entertainment, consumer goods, tile appeal, medical, security and sanitation services to be satisfied
 * Upgrade to reduce pollution generated
+* Research ability to specialize in zoning medium and low density housing
 
 # Park
 * Upgrades range of effectiveness
