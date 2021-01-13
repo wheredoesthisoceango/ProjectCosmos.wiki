@@ -6,7 +6,7 @@ An adjacency bonus enhances or diminishes the primary output of the Districts th
 For example, if a Park District were placed next to a Residential District, the Residential District would gain more housing. If an Entertainment District were also adjacent to the newly placed Park District, it would provide more entertainment. If a Sanitation District were placed adjacent to a Residential District, it would generate a negative adjacency, reducing housing.
 
 # Efficiency
-Efficiency measures how effective a District is. A district is 0% efficient when it produces nothing, and 100% efficient when it is able to produce all of its intended effects. Districts can go beyond 100% efficiency, and produce even more of their intended output. Efficiency can decrease below 100% for a number of reasons such as insufficient workers, certain worker classes being less efficient, insufficient matter (raw, smart, exotic or anti), insufficient power or insufficient finished goods.
+Efficiency measures how effective a District is. A district is 0% efficient when it produces nothing, and 100% efficient when it is able to produce all of its intended effects. Districts can go beyond 100% efficiency, and produce even more of their intended output. Efficiency can decrease below 100% for a number of reasons such as insufficient workers, certain worker classes being less efficient, insufficient matter (raw, smart, exotic or anti), insufficient power or insufficient finished goods. Efficiency is capped at 150%.
 
 # Standard Districts 
 
