@@ -1,16 +1,46 @@
 # Classes
 
-## Immigrant Citizen
-* **Benefit**: Immigrants naturally flock to the Orbital due to the ancient artifact and the opportunities it opens up.
-* **Cost**: Requires districts and abilities to keep satisfied
-* **Available To**: All Ruler Styles
+## Regular Pop
+### Associated District
+* Residential District
+### Benefit
+* People from across the galaxy will flock to the Orbital on their own
+* Can work on any Plate of the Orbital
+### Cost
+Requires districts that generate services to keep satisfied
+
+## Clone
+### Associated District
+* Clone Complex
+* Residential District
+### Benefit
+* Can work on any Plate of the Orbital
+### Cost
+* Must be grown at Clone Complex (requires resources and time)
+* Requires districts that generate services to keep satisfied
 
 ## Robot
-* **Benefit**: Robots do not require consumer goods, they do not require services that generate satisfaction, and work regardless of satisfaction
-* **Cost**: Require resources to manufacture, and the Robotics Gigafactory District unlocked and built
-* **Available To**: Infiltrator?
+### Associated District
+* Robotics Complex
+### Benefit
+* Do not require consumer goods
+* Do not consume services that generate satisfaction
+* Work regardless of satisfaction
+### Cost
+* Must be constructed at Robotics Complex(requires resources and time)
+* Can only work on the same Plate as the Robotics Complex they are tied to
+* X% less efficient than a regular pop
 
-## Indentured Servitude
-* **Benefit**: Slaves consume fewer consumer goods, do not consume services that generate satisfaction, and work regardless of satisfaction
-* **Cost**: Hated by most other factions and incurs a heavy negative % immigration modifier.
-* **Available To**: Raider, the Slave Auction Unique District unlocked and built
+## Slave
+### Associated District
+* Slave Quarter - Requires Tier 3 Raider
+### Benefit
+* Consume X% fewer consumer goods
+* Do not consume services that generate satisfaction
+* Work regardless of satisfaction
+### Cost
+* Must be purchased through Slave Pens (requires resources), captured in combat, or from exploration events
+* Can only work on the same Plate as the Slave Quarter they are tied to
+* Incurs a heavy negative X% immigration modifier
+* X% less efficient than a regular pop
+* Hated by most other factions 
