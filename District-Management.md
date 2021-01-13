@@ -14,7 +14,7 @@ Efficiency measures how effective a District is. A district is 0% efficient when
 * **Produces**: Housing
 * **Consumes**: Units of the following; entertainment, consumer goods, tile appeal, medical, security and sanitation services
 * **Adjacency**: Appealing terrain
-* **Specialization**: Low, medium or high density zoning (high default) 
+* **Specialization**: Low, medium or high density zoning
 
 ## Park District
 * **Produces**: Satisfaction
