@@ -4,13 +4,14 @@
 * Upgrade to reduce dissatisfaction from single unit Residential Districts
 * Upgrade to reduce required entertainment, consumer goods, tile appeal, medical, security and sanitation services to be satisfied
 * Upgrade to reduce pollution generated
-* Research ability to specialize in zoning medium and low density housing
+* Research ability to specialize in zoning medium and high density housing
 
 # Park
-* Upgrades range of effectiveness
-* Upgrades quantity of appeal provided (appealing tiles provide satisfaction to residents)
+* Upgrade amount of appeal generated (appealing tiles provide satisfaction to residents)
 * Upgrade to reduce required workers to function
 * Research ability to specialize in providing more appeal, or % bonus to efficiency of adjacent districts
+* Research park festival facilities (provides % bonus to immigration)
+* Research artificially crafted natural alien landscapes (provides % bonus to immigration)
 
 # Entertainment
 * Upgrades range of effectiveness
@@ -22,8 +23,7 @@
 * Research Mega-stadiums facility (provides % bonus to satisfaction)
 
 # Network Hub
-* Upgrades range of effectiveness
-* Upgrades Orbital Intranet bandwidth and download speeds (provides % bonus to district efficiency)
+* Upgrades Orbital Intranet bandwidth and speed (provides % bonus to district efficiency)
 * Upgrade to reduce required workers to function
 * Research ability to specialize in uplink or downlink comms (uplink provides bonus rep to faction relations, downlink provides % bonus to district efficiency)
 * Research network hub ability, providing access to the Galactic Internet (% bonus to Player Exp gain)
