@@ -29,6 +29,7 @@
       * [Orbital Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Research)
       * [District Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/District-Research)
       * [Naval Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/Naval-Research)
+  * [Artifacts and Stellar Tech](https://github.com/TachikomaBot/ProjectCosmos/wiki/Artifacts-and-Stellar-Tech)
   * [Statecraft](https://github.com/TachikomaBot/ProjectCosmos/wiki/Statecraft)
     * [Trade](https://github.com/TachikomaBot/ProjectCosmos/wiki/Trade)
     * [War and Peace](https://github.com/TachikomaBot/ProjectCosmos/wiki/War-and-Peace)
