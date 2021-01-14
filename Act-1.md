@@ -25,9 +25,9 @@ The crew of the corvette Cutting Edge have just evaded another close call, one i
 ## Game and Art Direction
 The conversation that takes place happens as the camera tracks the ship from the outside, leaving some debris field behind, clearly limping through some system towards the edge. This conversation only takes place with the dialog box, no characters are shown to either side when they speak. When the news arrives of the raised bounties, a character sheet is presented in the center of the screen for each character on the ship, overlaid on top of the ship and solar system view (which are paused). 
 
-The sheet presents a 2D HQ render of the character, their name and nickname, the crimes they are accused of, and other miscellaneous info. The 3 NPC sheets are shown first, and the player's comes last - with a grey outline for the character image. The player can then select a male or female character, enter the character name, and select which of 4 crimes they have committed (according to the 4 playstyles).
+The sheet presents a 2D HQ render of the character, their name and nickname, the crimes they are accused of, and other miscellaneous info. The 3 NPC sheets are shown first, and the player's comes last - with a grey outline for the character image. The player can then select a male or female character, enter the character name, and select which of 4 crimes they have committed (according to the 4 playstyles). After the bounty character sheets are displayed, all future dialogue will feature both NPC and player character art when they are talking.
 
-After the bounty character sheets are displayed, the all future dialogue will feature both NPC and player character art when they are talking.
+After the player has confirmed their character customization selections, the game unpauses, and the ship should soon reach the edge of the system and warp away.
 
 # Scene 2 - **Running on Empty**
 ## Story Direction
