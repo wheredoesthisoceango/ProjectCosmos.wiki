@@ -13,7 +13,10 @@ Not is all lost for Hyperspace however! After approximately 1 million years with
 ## Solution to the Fermi Paradox PART 2
 You might still be wondering how fractured hyperspace could be an answer to the Fermi Paradox. After all, even with sub-light space travel at a fraction of the speed of light, it would only take a few ten thousand years for just one single ship to travel to every star system in the galaxy, let alone fleets of them. Surely the various weakened spacefaring nations would in time learn how to travel the stars at sub-light speed, if not to re-establish their great star empires, at least to check in on the neighbours?
 
-
+Possible Reasons:
+* The Curators - An ancient group that regularly culls the galaxy of advanced civs after the fracture to keep the galaxy from getting stale and overrun by a few species. This leaves room for younger races to mature on their own and develop new unique cultures.
+* The Harvesters - A race of aliens that emerge cyclically with the fracture to kill advanced civs and harvest their resources before returning to hibernation
+* The Swarm - When hyperspace fractures, it causes harm to some alien faction living there and they take their retribution out on the advanced civs in regular space. The Swarm can only exist in real space for a short time, which is why they simply lash out at advanced civs. But each time they make an incursion into real space, they have learnt how to stay longer, and now they may have the time to sterilize the galaxy once and for all.
 
 # Themes
 
