@@ -8,6 +8,3 @@ Research relating to Plate Districts.
 
 # [Starship Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/Starship-Research)
 Research relating to Starship components.
-
-# [Individual Enhancement Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/Individual-Enhancement-Research)
-Research relating to enhancing individual abilities for combat and pleasure.
