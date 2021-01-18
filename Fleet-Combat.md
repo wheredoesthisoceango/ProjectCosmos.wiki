@@ -15,11 +15,11 @@ If both fleets enter each other’s **effective weapons range** simultaneously, 
 
 Once a battle group has engaged in combat, its movement will slow down while continuing towards the central rally point if there is at least one enemy ship to fire upon. Otherwise, it will continue at full speed towards the rally point.
 
-# Targeting
-When a battle group fires a volley, it first checks for battle groups in range to be the target and selects one. A shot is then fired from each ship in the firing battle group at a random ship in the battle group being fired upon. The damage from the shot is then processed by the ship that was fired upon.
-
 # Attacking
 When ships in a battle group fires a shot, there are four checks to determine the magnitude of the shot. In order of application, the **Weapons** system determines the base damage of the shot. Next, **Distributed Compute** determines how accurate the shot it, where the base damage is multiplied by the accuracy (clamped between 0 and 1 inclusive). **Sensors** then determine whether the shot is a critical shot, which multiplies the accuracy modified damage by some multiplier. Finally, flanking occurs when the average **Engine** value of the group to fire is sufficiently higher than the group being fired upon. Flanking acts as a multiplier of base damage, multiplying base damage by some value. If a shot is fired from a battle group that is flanking, its damage cannot be evaded. 
+
+# Targeting
+When a battle group fires a volley, it first checks for battle groups in range to be the target and selects one. A shot is then fired from each ship in the firing battle group at a random ship in the battle group being fired upon. The damage from the shot is then processed by the ship that was fired upon.
 
 # Defending
 When a ship is fired upon, there are three checks to mitigate the incoming damage. In order of application, **Distributed Compute** determines how much damage gets evaded. Then **Fields** absorb whatever damage remains. If the fields are down, then **Armor** absorbs whatever damage remains. If both **Fields** and **Armor** cannot absorb any more damage, and damage from the attack still remains, the ship is destroyed.
