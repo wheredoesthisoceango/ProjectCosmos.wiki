@@ -49,7 +49,7 @@ When a ship is fired upon, there are three checks to mitigate the incoming damag
 * Cooldown: X seconds
 * Duration: X seconds
 * Cost: X Fleet antimatter
-* Power is routed to Field systems, increasing their effectiveness
+* Power is routed to Fields, increasing their effectiveness
 
 ## Overcharge Weapons (Fleetwide ability)
 * Cooldown: X seconds
@@ -67,4 +67,4 @@ When a ship is fired upon, there are three checks to mitigate the incoming damag
 * Cooldown: X seconds
 * Duration: X seconds
 * Cost: X Fleet antimatter
-* Power is routed to Sensor systems, increasing their effectiveness
+* Power is routed to Engines, increasing their effectiveness
