@@ -44,3 +44,27 @@ When a ship is fired upon, there are three checks to mitigate the incoming damag
 * Duration: X seconds (N/A)
 * Cost: X Fleet antimatter (N/A)
 * All ships in the fleet will initiate ramming maneuvers and self-destruct their engine cores on impact with enemy ships.
+
+## Overcharge Fields (Fleetwide ability)
+* Cooldown: X seconds
+* Duration: X seconds
+* Cost: X Fleet antimatter
+* Power is routed to Field systems, increasing their effectiveness
+
+## Overcharge Weapons (Fleetwide ability)
+* Cooldown: X seconds
+* Duration: X seconds
+* Cost: X Fleet antimatter
+* Power is routed to Weapons systems, increasing their effectiveness
+
+## Overcharge Sensors (Fleetwide ability?)
+* Cooldown: X seconds
+* Duration: X seconds
+* Cost: X Fleet antimatter
+* Power is routed to Sensor systems, increasing their effectiveness
+
+## Overcharge Engines (Fleetwide ability?)
+* Cooldown: X seconds
+* Duration: X seconds
+* Cost: X Fleet antimatter
+* Power is routed to Sensor systems, increasing their effectiveness
