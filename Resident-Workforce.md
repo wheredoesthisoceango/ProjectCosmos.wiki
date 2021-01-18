@@ -39,7 +39,7 @@ Default starting pop on the first Plate of the Orbital when the game starts. Req
 
 ## Slave Pop
 ### Niche
-Only available to Raider playstyle, unlocking slavery will reduce the rate of immigration so that the player will have to rely on slaves, clones and robotics for most work. More efficient than robots, but less efficient than free organic pop - but their efficiency can be raised through ruler style abilities.
+Only available to Raider playstyle, unlocking slavery will reduce the rate of immigration so the player will have to rely on slaves, clones and robotics for their workforce. More efficient than robots, but less efficient than free organic pop - but their efficiency can be raised through ruler style abilities.
 ### Associated District
 * Slave Quarter - Requires Tier 3 Raider
 ### Benefit
