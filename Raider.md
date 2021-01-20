@@ -1,12 +1,21 @@
 # Style
 
-**Fleet Management** – Swarm – They can’t hit all of us - Bonus to engines, flanking, boarding
+**Gameplay Management** 
 
-**Diplomacy** – Rude, arrogant
+Build large fleets that are mostly composed of smaller craft, relying on speed and numbers to overwhelm enemies. Mostly ignore Diplomacy, which can leave the player open to being considered unwelcome in most of the galaxy. Unlock the Slave Pen District at Tier 3, which enables the purchasing of slaves to be used as workers on the Orbital, in place of immigrants.
 
-**Orbital Management** – Sprawling, chaotic, dirty
+**Fleet Management**
 
-**Gameplay Management** - Can use slavery in place of attracting immigration to build up your Orbital, and ignore the need to satisfy residents. Blaze across systems taking anything that isn't nailed down with a very strong offensive fleet bonus. Weak at defending systems, requiring fleets to always be on the move recapturing them. Favours large fleets filled with small, fast ships. Poor diplomatic options, hated by most other factions.
+Swarm – They can’t hit all of us - Bonus to engines, flanking, boarding
+
+**Diplomacy**
+
+Unlock Taunt and Insult dialogue options. Very low opinion from other Galactic Factions. 
+
+**Orbital Management**
+
+Sprawling, chaotic, dirty
+
 
 # Abilities
 ## Tier 1
