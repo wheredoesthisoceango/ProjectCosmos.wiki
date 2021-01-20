@@ -14,7 +14,7 @@ Unlock Taunt and Insult dialogue options. Very low opinion from other Galactic F
 
 **Orbital Management**
 
-Bonus to Commerce and Matter Refinery Districts.
+Unique bonuses to various districts, that tends toward a sprawling style (cheaper district cost, but each district has lower output).
 
 
 # Abilities
