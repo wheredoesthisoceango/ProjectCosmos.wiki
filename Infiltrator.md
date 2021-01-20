@@ -1,11 +1,20 @@
 # Style
-**Fleet Management** – Stealth – Omae wa mou shindeiru - Bonus to cloaking, ranged, hacking
+**Gameplay**
 
-**Diplomatic** – Calculating, seducing
+Build small but advanced fleets of ships that rely on stealth and electronic warfare beat enemies. Use Diplomacy to mislead enemy factions to keep their attention away from you, or to seduce some to your side as allies. Unlock the Orbital Intelligence unique at Tier 3 to manipulate and control your subjects and your enemies.
 
-**Orbital Management** – Minimalist, efficient, spartan
+**Fleet Combat**
 
-**Gameplay Management** - Can use robots to augment a normal workforce, and so requires less investment in systems that generate Satisfaction. Slowly expand your control over systems, and keep them with strong defensive fleet bonus. A bonus to high tech, but smaller, fleets. Decent diplomatic options with certain factions (high-tech, reserved, easy to influence), poor options with others.
+Stealth – Omae wa mou shindeiru - Bonus to cloaking, ranged, hacking
+
+**Diplomacy**
+
+Access to Deceptive and Seductive dialogue options. Medium opinion from other galactic factions.
+
+**Orbital Management**
+
+Bonus to research, network districts.
+
 
 # Abilities
 ## Tier 1
