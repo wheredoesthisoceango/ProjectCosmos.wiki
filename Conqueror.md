@@ -1,12 +1,20 @@
 # Style
 
-**Fleet Management** – Overwhelm – Bigger is better - Bonus to armour, fields, weapons
+**Fleet Management**
+**Gameplay**
+Build large fleets that favour larger ships once they are unlocked. Use Diplomacy to gain temporary allies, join with others to start a war, or to secure peace. Unlock the Military Ward district at Tier 3 which enhances your fleet combat capabilities.
 
-**Diplomacy** – Formal, charismatic
+**Fleet Combat**
 
-**Orbital Management** – Simple but spacious, grand
+Overwhelm – Bigger is better - Bonus to armour, fields, weapons
 
-**Gameplay** - Bonus to fleet combat,experience gained from fleet combat and require fewer fleet staff. Expand quickly and hold your ground, with decent defensive and offensive fleet bonuses. Favours large fleets with large ships. Decent diplomatic options with certain factions (militaristic, expansionist, attracted to strong man style), poor options with others.
+**Diplomacy**
+
+Access to Charismatic and Aggressive dialogue options.
+
+**Orbital Management**
+
+Bonus to Matter Refinery and Power Generation Districts.
 
 # Abilities
 ## Tier 1
