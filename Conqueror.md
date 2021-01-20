@@ -14,7 +14,7 @@ Access to Charismatic and Aggressive dialogue options.
 
 **Orbital Management**
 
-Bonus to Matter Refinery and Power Generation Districts.
+Bonus to Security and Power Generation Districts.
 
 # Abilities
 ## Tier 1
