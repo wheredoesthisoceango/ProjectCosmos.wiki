@@ -14,7 +14,7 @@ Access to Charismatic and Aggressive dialogue options.
 
 **Orbital Management**
 
-Bonus to Security and Power Generation Districts.
+Unique bonuses to various districts, favours industry.
 
 # Abilities
 ## Tier 1
