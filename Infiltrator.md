@@ -13,7 +13,7 @@ Access to Deceptive and Seductive dialogue options. Medium opinion from other ga
 
 **Orbital Management**
 
-Bonus to research, network districts.
+Unique bonuses to various districts, that tends toward a minimalist style - higher district construction cost, but the district produces more.
 
 
 # Abilities
