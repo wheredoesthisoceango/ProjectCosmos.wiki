@@ -14,7 +14,7 @@ Unlock Taunt and Insult dialogue options. Very low opinion from other Galactic F
 
 **Orbital Management**
 
-Sprawling, chaotic, dirty
+Bonus to Commerce and Matter Refinery Districts.
 
 
 # Abilities
