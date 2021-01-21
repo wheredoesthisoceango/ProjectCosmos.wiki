@@ -9,7 +9,7 @@ Stealth – Omae wa mou shindeiru - Bonus to cloaking, ranged, hacking
 
 **Diplomacy**
 
-Access to Deceptive and Seductive dialogue options. Medium opinion from other galactic factions.
+Access to Deceptive and Seductive dialogue options. Somewhat favourable opinion from other galactic factions.
 
 **Orbital Management**
 
