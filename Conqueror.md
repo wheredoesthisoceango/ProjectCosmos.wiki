@@ -2,6 +2,7 @@
 
 **Fleet Management**
 **Gameplay**
+
 Build large fleets that favour larger ships once they are unlocked. Use Diplomacy to gain temporary allies, join with others to start a war, or to secure peace. Unlock the Military Ward district at Tier 3 which enhances your fleet combat capabilities.
 
 **Fleet Combat**
