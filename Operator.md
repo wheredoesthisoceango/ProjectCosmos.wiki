@@ -1,11 +1,19 @@
 # Style
-**Fleet Management** – Precision – Gotta go fast - Bonus to exploration, sensor range, crit chance
+**Gameplay style**
 
-**Diplomacy** – Smooth, charming
+Generate more Satisfaction from any district or ability that generates Satisfaction. Explore both Galaxies at warp speed with a bonus to speed and sensing. Favours smaller fleets made up of smaller ships armed with precise weaponry. Gain access to unique diplomatic options that make you popular with almost every faction.
 
-**Orbital Management** – Intricate, detailed, beautiful
+**Fleet Management**
 
-**Gameplay style** - Generate more Satisfaction from any district or ability that generates Satisfaction. Explore both Galaxies at warp speed with a bonus to speed and sensing. Favours smaller fleets made up of smaller ships armed with precise weaponry. Gain access to unique diplomatic options that make you popular with almost every faction.
+Precision – Gotta go fast - Bonus to exploration, sensor range, crit chance
+
+**Diplomacy**
+
+Gain access to Charming and Flirtatious dialogue options.
+
+**Orbital Management**
+
+Unique bonuses to various districts, tends toward a decentralized district pattern - bonus to certain adjacency pattern.
 
 # Abilities
 ## Tier 1
