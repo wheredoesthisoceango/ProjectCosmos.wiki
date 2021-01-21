@@ -14,7 +14,7 @@ Access to Charismatic and Aggressive dialogue options.
 
 **Orbital Management**
 
-Unique bonuses to various districts, that tends toward an ordered style - additional bonus to adjacency.
+Unique bonuses to various districts, that tends toward a centralized pattern - bonus to certain adjacency pattern.
 
 # Abilities
 ## Tier 1
