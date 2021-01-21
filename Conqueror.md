@@ -11,7 +11,7 @@ Overwhelm – Bigger is better - Bonus to armour, fields, weapons
 
 **Diplomacy**
 
-Access to Charismatic and Aggressive dialogue options.
+Access to Charismatic and Aggressive dialogue options. Somewhat favourable opinion from other galactic factions.
 
 **Orbital Management**
 
