@@ -10,7 +10,7 @@ Swarm – They can’t hit all of us - Bonus to engines, flanking, boarding
 
 **Diplomacy**
 
-Unlock Taunt and Insult dialogue options. Very low opinion from other Galactic Factions. 
+Unlock Taunt and Insult dialogue options. Unfavourable opinion from other galactic factions.
 
 **Orbital Management**
 
