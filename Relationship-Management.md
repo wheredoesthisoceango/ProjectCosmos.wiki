@@ -1,5 +1,5 @@
 # Dialogue System
-The Dialogue System governs conversations between the Player character and other characters on the Central AI Hub. The player can encounter opportunities to engage in conversation when they switch focus between managing the Orbital, the Fleet and their progression through Ruler, Research and Sexual paths. Characters will inhabit spaces around the central AI hub where they will be easily accessible to the player and will have some indication that there is new conversation content available when the player passes by them.
+The Dialogue System governs conversations between the Player character and other characters on the Central AI Hub. The player can encounter opportunities to engage in conversation when they switch focus between managing the Orbital, the Fleet and their progression through Ruler and Research paths. Characters will inhabit spaces around the central AI hub where they will be easily accessible to the player and will have some indication that there is new conversation content available when the player passes by them.
 
 # Romance System
 Some characters can be romanced, through dialogue on the Central Station and potentially going on a date with the character to special venues on the Orbital and possibly elsewhere.
