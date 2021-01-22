@@ -1,6 +1,6 @@
 # Classes
 
-## Citizen Pop
+## Immigrants
 ### Niche
 Always available, will come to the Orbital of their own accord (though the rate can be adjusted according to ruling style), and is fully capable. Does need some districts built to satisfy their needs, but those districts often have other useful benefits.
 ### Associated District
