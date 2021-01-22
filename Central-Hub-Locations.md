@@ -4,6 +4,7 @@ The player's companions work in spaces on the Central Hub Station that are relev
 Companion characters have primary locations they will usually be found in, but as the game and story progress, they will show up in different rooms as part of predefined set-piece conversations among each other between different groups of companions.
 
 ## Command and Control
+One room with a section split off for Comms.
 ### Command Interface
 A room that contains the command interface where the player can manage fleet and orbital game systems.
 #### Fleet
@@ -19,15 +20,17 @@ A room that contains the command interface where the player can manage fleet and
 - Select and specialize districts
 
 ### Holoroom
-For Diplo communications and special mission briefings
+For Diplo communications and special mission briefings. Can often find The Diplomat here.
 
 ## Orbital Operations
 ### AI Core
-Manage research on the Orbital systems here, with assistance from The AI.
+Manage research on the Orbital systems here, with assistance from The AI. Can often find The AI here.
 
 ## Naval Operations
+One room split into subsections. Can often find The Admiral here.
+
 ### Fleet Ability Research
-Research active and passive fleet abilities here
+Research active and passive fleet abilities here.
 
 ### Ship Component Research
 Research ship component upgrades here
@@ -39,51 +42,27 @@ Research new ship classes here
 Customize ship component loadout and ship power distribution here
 
 ## District Operations
+One room split into subsections.
+### Commerce
+Commerce, Network Hub districts - The Suit's domain
+### Industry
+Refiner, Generator, Reclamation districts - The Engineer's domain
+### Satisfaction
+Entertainment, Park districts - The Entertainer's domain
+### Emergency Services
+Security, Medical districts - The Doctor's domain
+### Residence
+Residential districts - Anyone
+### Special
+Unique districts - Anyone
 
 ## Ruler Progression
 ### Lounge
-
+Companions can often be found here relaxing and chatting with each other
 ### Personal Quarters
+Reflect on the character's progression after leveling up, progressing along the Ruler Paths. Can potentially bring a romantic partner here.
 
 
-
-
-
-## Command and Control
-* Character(s) Primary Residence: None
-* Purpose: Can access interfaces to control fleet actions (explore galaxy, combat), and city building
-
-## Communications
-* Character(s) Primary Residence: Diplomat
-* Purpose: For special 3D holographic events such as diplomacy, or to display some sort of story mission holo briefing
-
-## The Lounge
-* Character(s) Primary Residence: None
-* Purpose: Companions often come here to relax, mingle and chat
-
-## AI Core
-* Character(s) Located Here: The AI
-* Purpose: Research into Orbital systems
-
-## Research
-* Character(s) Located Here:
-* Purpose: 
-
-## Navy
-* Character(s) Located Here: 
-* Purpose: Research ship component upgrades and unlock ship classes
-
-## Satisfaction
-* Character(s) Located Here:
-* Purpose: Research into park and entertainment districts
-
-## Commerce
-* Character(s) Located Here:
-* Purpose: Research into commerce and network districts
-
-## Industry
-* Character(s) Located Here:
-* Purpose: Research power generation and matter refinement districts
 
 ## Resident Care
 * Character(s) Located Here:
