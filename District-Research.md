@@ -2,7 +2,7 @@
 * Upgrade to house more people in single/double/triple combined unit Districts
 * Upgrade to enable housing for Aliens (provides % bonus to immigration)
 * Upgrade to reduce dissatisfaction from single unit Residential Districts
-* Upgrade to reduce required entertainment, consumer goods, tile appeal, medical, security and sanitation services to be satisfied
+* Upgrade to reduce required entertainment, consumer goods, tile appeal, medical, security and reclamation services to be satisfied
 * Upgrade to reduce pollution generated
 * Research ability to specialize in zoning medium and high density housing
 
@@ -71,12 +71,12 @@
 * Research cosmetic and functional genetic engineering (unlock new crew dialogue and exploration event opportunities)
 * Research cosmetic and functional cybernetic upgrades (unlock new crew dialogue and exploration event opportunities)
 
-# Sanitation
+# Reclamation 
 * Upgrades range of effectiveness
-* Upgrade quantity of sanitation services provided (Residents require X units of sanitation services to be satisfied)
+* Upgrade quantity of reclamation services provided (Residents require X units of reclamation  services to be satisfied)
 * Upgrade to reduce required workers to function
 * Upgrade the appeal of the district
-* Research ability to specialize in Residential, Industrial or Research sanitation services (provides bonus satisfaction to Residents, provides % bonus efficiency to Industrial or Research)
+* Research ability to specialize in Residential, Industrial or Research reclamation services (provides bonus satisfaction to Residents, provides % bonus efficiency to Industrial or Research)
 * Research extractors that can convert some pollution into Raw Matter (provides % bonus to Raw Matter generation)
 * Research air scrubbers to reduce pollution (reduces pollution in surrounding area)
 * Research water filters to reduce pollution - requires placement adjacent to water source? (reduces pollution in surrounding water tiles)
