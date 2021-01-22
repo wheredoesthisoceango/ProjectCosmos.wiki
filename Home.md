@@ -18,30 +18,20 @@ You and your companions, chased to the far ends of the galaxy and on your last l
 
 ## Inspirations
 ### Games
-* Halo (Halo ring, ship, Cortana visual design)
+* Halo (Halo ring, ships, Cortana character design)
 * Frostpunk (Game Mechanics)
 * Civilization (Game Mechanics)
 * Cities: Skylines (Game Mechanics)
 * Stellaris (Game Mechanics and Visual Design)
 * Genshin Impact (Character Design)
 * Overwatch (Character Design)
-* Persona 4/5 (Dialogue System)
+* Persona 4/5 (Character Design and Dialogue System)
 
 ### Novels 
 * The Culture (Setting and Story Concepts)
+* Blindsight??? (Aliens and Themes)
 
-## Gameplay Prototype
-The gameplay prototype is a vertical slice of the game that features small, representative portions of the core gameplay systems using very simple art. Alterations necessary for the vertical slice will be noted in each relevant section.
+## Minimal Viable Product - Prototype
+Contains this game's holy trinity in a limited scope, with simple, cheap or free assets. Build a fleet to explore the galaxy and engage in combat, securing raw matter. Develop an Orbital Plate with districts, refining raw matter into useful matter that can be feed back into the Plate or your fleet. Use raw and refined resources to research technologies that support your Fleet and your Orbital, and level up character through the four ruling playstyles. 
 
-The vertical slice will consist of the game’s prologue and first act, finding, activating and taking control of the artifact. 
-
-This will first involve a tutorial of the fleet combat system, which will require taking over the Solar system the artifact is in. The player then plays through a tutorial that introduces them to the basic city building mechanics, the research trees and the character progression paths. 
-
-The player will finally be given a simple goal consisting of getting the first Plate on the Orbital up and running by building Districts and accumulating a sufficient quantity of resources, income flow, and fleet power. 
-
-## Potential Funding Model
-Start on Patreon to develop a fanbase and source of income which can fund a detailed prototype that features all core gameplay systems and looks good. With that built, we can transition away from Patreon to Kickstarter, in order to generate the capital necessary to make the leap from the prototype to a full-fledged game.
-
-## Why shift from Patreon to Kickstarter?
-
-It is a common perception in game funding communities that using Patreon tends to cause development to drag on for longer than necessary since devs are making money without having to release the full game. The Patreon will give us the time to build a passionate community, and confidence that a Kickstarter campaign will be successful. Shifting from Patreon to Kickstarter once the vertical slice is complete and released is a signal to supporters of the game that we, the devs, are serious about development and finishing what we started.
+Only two permanently hostile factions, the Pirate and Remnant. Limited character and research progression. Only basic districts and ships templates.
