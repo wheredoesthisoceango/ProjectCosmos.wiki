@@ -43,8 +43,9 @@
   * [Sound and Music Design](https://github.com/TachikomaBot/ProjectCosmos/wiki/Sound-and-Music-Design)
 
 * [Story, Setting and Themes](https://github.com/TachikomaBot/ProjectCosmos/wiki/Story,-Setting-and-Themes)
+  * [Player Companions and Staff](https://github.com/TachikomaBot/ProjectCosmos/wiki/Player-Companions-and-Staff)
+  * [Central Hub Locations](https://github.com/TachikomaBot/ProjectCosmos/wiki/Central-Hub-Locations)
   * [Species of the Galaxy](https://github.com/TachikomaBot/ProjectCosmos/wiki/Species-of-the-Galaxy)
   * [Galactic Powers](https://github.com/TachikomaBot/ProjectCosmos/wiki/Galactic-Powers)
-  * [Player Companions and Staff](https://github.com/TachikomaBot/ProjectCosmos/wiki/Player-Companions-and-Staff)
   * [Story Acts](https://github.com/TachikomaBot/ProjectCosmos/wiki/Story-Acts)
     * [Act 1](https://github.com/TachikomaBot/ProjectCosmos/wiki/Act-1)
