@@ -15,7 +15,7 @@ Officers are individuals that personify certain game systems, such as resource m
 * **Species**: Human
 * **Sex/Gender**: F/F
 * **Preferred Player Ruling Style**: Infiltrator
-* **Personality**: Cold, clinical, acts more mature and in control while in public. Actually a mess in private, and also submissive.
+* **Personality**: Cold, clinical, acts more mature and in control while in public.
 
 ## The Scientist
 * **Title**: Chief Science Officer
@@ -23,7 +23,7 @@ Officers are individuals that personify certain game systems, such as resource m
 * **Species**: Human
 * **Sex/Gender**: F/F
 * **Preferred Player Ruling Style**: Raider
-* **Personality**: Sarcastic, pessimistic, obsessive over her work, demanding of attention. Takes control in bed, but will submit with the right approach.
+* **Personality**: Sarcastic, pessimistic, obsessive over her work, demanding of attention.
 
 ## The AI
 * **Title**: The AI
@@ -31,7 +31,7 @@ Officers are individuals that personify certain game systems, such as resource m
 * **Species**: AI Construct
 * **Sex/Gender**: None/F
 * **Preferred Player Ruling Style**: Conqueror
-* **Personality**: Curious, non-judgemental, open to new experiences, coy and capable. Can do anything on her own, but enjoys company all the same. Open to anything in bed.
+* **Personality**: Curious, non-judgemental, open to new experiences, coy and capable. Can do anything on her own, but enjoys company all the same.
 
 ## The Diplomat
 * **Title**: Chief Diplomatic Officer
