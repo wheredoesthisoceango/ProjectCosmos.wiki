@@ -2,7 +2,7 @@ Customize basic ship class templates according to a play style and purpose. A te
 
 For example, the Scout by default before research has a power generator capable of generating X units energy. Those units can be distributed between the systems of Fields, Armor, Weapons, Sensors, Engines, Distributed Compute and Centralized Compute. The more units a system is given, the more effective it will be.
 
-A ship class template requires all of its systems powered to be useable.
+By default, each system consumes one unit of power.
 
 # Scout
 **Purpose**: Scouting
