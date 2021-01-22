@@ -1,4 +1,4 @@
-Customize basic ship class templates according to a play style and purpose. A template is used for all ships of that class across all fleets. A ship class is customized by determining how many units of energy from the power core are used for each ship system.
+Customize basic ship class templates according to a play style and purpose. A class template applies to all ships of that class. A ship class is customized by determining how many units of energy from the power core are used for each ship system.
 
 For example, the Scout by default before research has a power generator capable of generating X units energy. Those units can be distributed between the components of Fields, Armor, Weapons, Sensors, Engines, Distributed Compute and Centralized Compute. The more units a component is given, the more effective it will be.
 
