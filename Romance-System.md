@@ -1,1 +1,1 @@
-Some of the characters on the Central AI hub are open to being romanced by the player character, this system governs that relationship.
+Some of the characters on the Central hub are can be romanced by the player character, this system governs that relationship.
