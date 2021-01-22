@@ -3,7 +3,7 @@ District management consists of placing Districts on a Plate to maximize each Di
 # Adjacency Effects
 An adjacency bonus enhances or diminishes the primary output of the Districts that are adjacent to it. Whenever a District is built on the map, it affects the tiles and Districts adjacent to it, and is affected by the adjacent tiles and Districts, in that order. Some District effects extend beyond direct adjacency, such as power generated from Power Generation Districts.
 
-For example, if a Park District were placed next to a Residential District, the Residential District would gain more housing. If an Entertainment District were also adjacent to the newly placed Park District, it would provide more entertainment. If a Sanitation District were placed adjacent to a Residential District, it would generate a negative adjacency, reducing housing.
+For example, if a Park District were placed next to a Residential District, the Residential District would gain more housing. If an Entertainment District were also adjacent to the newly placed Park District, it would provide more entertainment. If a Reclamation District were placed adjacent to a Residential District, it would generate a negative adjacency, reducing housing.
 
 # Efficiency
 Efficiency measures how effective a District is. A district is 0% efficient when it produces nothing, and 100% efficient when it is able to produce all of its intended effects. Districts can go beyond 100% efficiency, and produce even more of their intended output. Efficiency can decrease below 100% for a number of reasons such as insufficient workers, certain worker classes being less efficient, insufficient matter (raw, smart, exotic or anti), insufficient power or insufficient finished goods. Efficiency is capped at 150%.
@@ -12,7 +12,7 @@ Efficiency measures how effective a District is. A district is 0% efficient when
 
 ## Residential District
 * **Produces**: Housing
-* **Consumes**: Units of the following; entertainment, consumer goods, tile appeal, medical, security and sanitation services
+* **Consumes**: Units of the following; entertainment, consumer goods, tile appeal, medical, security and reclamation services
 * **Adjacency**: Appealing terrain
 * **Specialization**: Low, medium or high density zoning
 * **Effect Range**: N/A
@@ -48,14 +48,14 @@ Efficiency measures how effective a District is. A district is 0% efficient when
 ## Matter Refinery District
 * **Produces**: Smatter, Ematter, Antimatter
 * **Consumes**: Workers, Power, Raw Matter
-* **Adjacency**: Commercial, Power Generation, Sanitation District
+* **Adjacency**: Commercial, Power Generation, Reclamation  District
 * **Specialization**: Produce more Smatter, Ematter or Antimatter
 * **Effect Range**: 2 (Lowered Appeal)
 
 ## Power Generation District
 * **Produces**: Power
 * **Consumes**: Workers, Antimatter, Raw Matter
-* **Adjacency**: Commercial, Matter Refinery, Sanitation District
+* **Adjacency**: Commercial, Matter Refinery, Reclamation District
 * **Specialization**: Range, or Higher capacity
 * **Effect Range**: 2 (Lowered Appeal), 4 (Power)
 
@@ -73,11 +73,11 @@ Efficiency measures how effective a District is. A district is 0% efficient when
 * **Specialization**: Residential or Industrial medical services
 * **Effect Range**: 2
 
-## Sanitation District
-* **Produces**: Sanitation services
+## Reclamation District
+* **Produces**: Reclamation services
 * **Consumes**: Workers, Power
 * **Adjacency**: Residential, Medical or Industrial District
-* **Specialization**: Residential, Industrial or Research sanitation services
+* **Specialization**: Residential, Industrial or Research reclamation services
 * **Effect Range**: 2
 
 ## Security District
