@@ -5,10 +5,10 @@ Research occurs through the accumulation of research points until enough have be
 By default, research is conducted by the AI that runs the station, providing very minimal research points per unit of time. Research districts can be built that generate more research points, and these districts can also be specialized to produce more of one of the three types of research points.
 
 # [Orbital Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Research)
-Active and passive abilities that can be acquired with sufficient Orbital Research Points.
+Active and passive abilities that can be acquired with sufficient Orbital Research Points. (Ring icon?)
 
 # [District Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/District-Research)
-Active and passive abilities that can be acquired with sufficient District Research Points.
+Active and passive abilities that can be acquired with sufficient District Research Points. (Hex icon?)
 
 # [Naval Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/Naval-Research)
-Active and passive abilities that can be acquired with sufficient Naval Research Points.
+Active and passive abilities that can be acquired with sufficient Naval Research Points. (Starfleet badge-like icon?)
