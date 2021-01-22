@@ -61,21 +61,3 @@ Unique districts - Anyone
 Companions can often be found here relaxing and chatting with each other
 ### Personal Quarters
 Reflect on the character's progression after leveling up, progressing along the Ruler Paths. Can potentially bring a romantic partner here.
-
-
-
-## Resident Care
-* Character(s) Located Here:
-* Purpose: Research into housing and medical districts
-
-## Like a Boiler room?
-* Character(s) Located Here:
-* Purpose: Research into sanitation and security districts
-
-## Special room?
-* Character(s) Located Here:
-* Purpose: Unlock unique districts
-
-## Captain's/Ruler's Quarters
-* Character(s) Located Here: You and maybe your romance option?
-* Purpose: Ruler progression
