@@ -1,5 +1,12 @@
 # Fleet Research
 Research fleet-wide active and passive abilities.
+## Active Ability
+
+## Passive Ability
+* Opening shot - first shot does more damage
+* Kill shot - more damage done to ships below X% defense
+* Fuel efficiency - Ships require less Antimatter to run
+* Faster system travel
 
 # Ship Research
 ## Ship Class Template Research
@@ -29,8 +36,6 @@ Research active and passive abilities that apply to ship components.
 * Increased damage
 * Increased Range and Rate of Fire
 * Energy efficient (gain more weapons power from each unit of energy)
-* Opening shot - first shot does more damage
-* Kill shot - more damage done to ships below X% defense
 
 ### Sensor System
 * Increased detection range
@@ -42,7 +47,6 @@ Research active and passive abilities that apply to ship components.
 
 ### Engine Propulsion
 * Increased thrust in combat
-* Faster system travel
 * Energy efficient - more thrust gained per unit of energy 
 * Increased flank chance
 * Increased flank damage
@@ -51,7 +55,6 @@ Research active and passive abilities that apply to ship components.
 * Miniaturization - Small sized generators can produce more power
 * Advanced couplers - Medium sized generators can produce more power
 * Scaling laws - Large sized generators can produce more power
-* Fuel efficiency - Ship requires less Antimatter to run
 
 ### Distributed Compute
 * Increased chance to evade attack
