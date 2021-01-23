@@ -7,6 +7,7 @@ Research fleet-wide active and passive abilities.
 * Kill shot - more damage done to ships below X% defense
 * Fuel efficiency - Ships require less Antimatter to run
 * Faster system travel
+* Raise the cap on number of ship templates that can be added to the fleet
 
 # Ship Research
 ## Ship Class Template Research
