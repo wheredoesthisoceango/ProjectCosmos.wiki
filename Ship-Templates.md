@@ -1,5 +1,7 @@
 A ship template determines the components and distribution of power for all ships constructed from that template. The player can add ship templates to a Fleet Unit, then construct the ships in that Fleet Unit. For example, the player could add 5 scout templates to a fleet unit, then construct/repair/upgrade the ships, through the fleet unit, at a shipyard.
 
+Some components are not available for certain Templates, depending on the class of ship, or the ruling path the player progresses through. For example, only Infiltrators gain access to the Stealth Field and Armor subsystems. Corvettes and Scouts only have access to Laser weapon subsystems.
+
 # Starting Templates
 ## Scout
 * **Purpose**: Scouting
