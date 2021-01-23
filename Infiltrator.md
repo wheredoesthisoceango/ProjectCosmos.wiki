@@ -5,7 +5,7 @@ Build small but advanced fleets of ships that rely on stealth and electronic war
 
 **Fleet Combat**
 
-Stealth – Omae wa mou shindeiru - Bonus to cloaking, ranged, hacking
+Stealth – Omae wa mou shindeiru - Bonus to cloaking, ranged, hacking. Ability to convert remnant ships under player's control?
 
 **Diplomacy**
 
