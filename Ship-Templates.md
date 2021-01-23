@@ -15,7 +15,7 @@ A ship template determines the components and distribution of power for all ship
 ### Light
 ### Heavy
 
-# Research to unlock Templates
+# Research Locked Templates
 ## Destroyer
 * **Purpose**: Slow, but can easily deal with smaller ship classes (if few enough in number)
 * **Energy**: Each component requires X units of energy to function. Max X per component.
