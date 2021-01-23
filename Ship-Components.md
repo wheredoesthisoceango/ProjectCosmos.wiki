@@ -1,4 +1,4 @@
-Each ship template houses a power core that can generate a limited amount of energy in combat. Each component consumes that energy in combat. Components are therefore primarily limited by their power core. Larger ship classes can house larger power cores, allowing for larger components with greater base values.
+Each ship template houses a power core that can generate a limited amount of energy in combat. Each component consumes that energy in combat, with the performance of the component scales with power provided. Larger ship classes can house larger power cores, allowing for higher scaling components.
 
 ## Fields 
 Fields mitigate damage.
