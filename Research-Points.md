@@ -1,0 +1,5 @@
+Research occurs through the accumulation of research points until enough have been accumulated to complete the current research project. There are three different research points for each tree, **Orbital Research Points**, **District Research Points**, and **Naval Research Points**.
+
+By default, research is conducted by the AI that runs the station, providing very minimal research points per unit of time. Research districts can be built that generate more research points, and these districts can also be specialized to produce more of one of the three types of research points.
+
+A certain amount of each type of RP can be banked up once the current research project has been completed and no new project has yet been selected. Once a new research project is selected, the banked RPs are applied to the new project. This system also handles RP overflow, where the any excess RP used in completing the current research project is added to the banked points.
