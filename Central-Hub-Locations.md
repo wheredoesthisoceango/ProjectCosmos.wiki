@@ -3,6 +3,9 @@ The player's companions work in spaces on the Central Hub Station that are relev
 
 Companion characters have primary locations they will usually be found in, but as the game and story progress, they will show up in different rooms as part of predefined set-piece conversations among each other between different groups of companions.
 
+## Potential Hub Layout
+![](https://github.com/TachikomaBot/ProjectCosmos/blob/main/Documentation/Images/CentralHub.png)
+
 ## Command and Control
 One room with a section split off for Comms.
 ### Command Interface
