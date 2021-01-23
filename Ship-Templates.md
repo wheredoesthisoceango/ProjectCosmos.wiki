@@ -9,13 +9,13 @@ A ship template determines the components and distribution of power for all ship
 * **Purpose**: Fast, effective against piracy
 * **Energy**: Each component requires X units of energy to function. Max X per component.
 
-# Research to unlock Templates
 ## Frigate
 * **Purpose**: Effective against Remnant
 * **Energy**: Each component requires X units of energy to function. Max X per component.
 ### Light
 ### Heavy
 
+# Research to unlock Templates
 ## Destroyer
 * **Purpose**: Slow, but can easily deal with smaller ship classes (if few enough in number)
 * **Energy**: Each component requires X units of energy to function. Max X per component.
