@@ -2,6 +2,9 @@ A ship template determines the components and distribution of power for all ship
 
 Some components are not available for certain Templates, depending on the class of ship, or the ruling path the player progresses through. For example, only Infiltrators gain access to the Stealth Field and Armor subsystems. Corvettes and Scouts only have access to Laser weapon subsystems.
 
+# Number of Templates Per Class
+Each ship class can have at most 3 distinct templates, with customized power distributions distinguishing each template from each other. As the game begins, the player only has access to 1 of the 3 templates for customization, and must unlock the other 2 through research.
+
 # Maintenance
 Larger ship classes require more Antimatter fuel to travel and have higher costs to build, repair and upgrade. In addition for Infiltrators, certain large ship classes cannot use stealth components.
 
