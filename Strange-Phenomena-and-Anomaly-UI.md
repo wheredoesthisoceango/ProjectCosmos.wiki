@@ -1,0 +1,1 @@
+UI that presents an overview and details of all Strange Phenomena and Anomalies, discovered or not.
