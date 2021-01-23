@@ -12,17 +12,20 @@ Larger ship classes require more Antimatter fuel to travel and have higher costs
 Heavy ship classes cost more to construct, but their Railgun, Torpedo, Armor, Fields and Point Defense components follow better scaling curves. Light ship classes in addition to being cheaper to construct have better scaling curves for Lasers, Sensors and Engines. Both types for the same class field the same scale power core. For example, both light and heavy Frigates contain a power core capable of generating X energy.
 
 # Starting Templates
-## Scout
-* **Purpose**: Scouting
+## Gunship
+* **Purpose**: Fast, cheap, mostly only useful for early exploration. Later with upgrades and progression along the Raider Path can be useful in a swarm.
 * **Energy**: Each component requires X units of energy to function. Max X per component.
+* **Maintenance**: Cheap
 
 ## Corvette
-* **Purpose**: Fast, effective against piracy
+* **Purpose**: Fast, effective against most pirates. With upgrades and progression along Operator Path can be useful for finding and analyzing Strange Phenomena and Anomalies. 
 * **Energy**: Each component requires X units of energy to function. Max X per component.
+* **Maintenance**: Cheap
 
 ## Frigate (Light and Heavy)
-* **Purpose**: Effective against Remnant
+* **Purpose**: Effective against Remnant. Useful for non-Operators to find and analyze Strange Phenomena and Anomalies.
 * **Energy**: Each component requires X units of energy to function. Max X per component.
+* **Maintenance**: Moderate
 
 # Research Locked Templates
 ## Destroyer (Light and Heavy)
