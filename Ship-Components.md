@@ -2,11 +2,17 @@ Each ship template houses a power core that can generate a limited amount of ene
 
 ## Fields 
 Fields mitigate projectile damage.
-
-Fields can also be tuned to operate as a cloaking device.
+### Stealth Tuning
+Infiltrators can tune their fields for stealth at the expense of damage prevention. Providing more energy to this system raises the effectiveness of the cloak.
+### Damage Resistance Tuning
+Infiltrators can tune their fields for stealth at the expense of damage prevention. Providing more energy to this system raises Damage Resistance as a normal field operates.
 
 ## Armor 
 Armor mitigates laser damage.
+### Stealth Shape
+Infiltrators can reconfigure the shape of armor for stealth at the expense of damage prevention. Providing more energy to this system raises the effectiveness of stealth.
+### Damage Resistance Shape
+Infiltrators can reconfigure the shape of armor for stealth at the expense of damage prevention. Providing more energy to this system raises the Damage Resistance as normal armor operates.
 
 ## Point Defense
 PDs mitigate torpedo damage.
