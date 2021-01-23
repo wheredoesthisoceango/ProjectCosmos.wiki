@@ -21,6 +21,8 @@ Research the following to unlock them as constructable ships,
 ## Ship Component Research
 Research active and passive abilities that apply to ship components.
 
+Each Component has a 5 tier progression system, where the tier determines the base stat of the component. When a new tier is unlocked, it automatically replaces the current tier of component in the ship template. Newly constructed ships from the updated template will contain the new tier of component. However, a fleet with ships containing the old tier of component already built and in service need to be sent to a shipyard to be upgraded.
+
 ### Field Generator
 * Increased amount shielded
 * Energy efficient (gain more shielding from each unit of energy)
