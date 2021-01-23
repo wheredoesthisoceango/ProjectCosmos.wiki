@@ -2,7 +2,7 @@ As each ship is grouped into battle groups according to effective weapons range,
 
 All shots fired by ships are applied immediately, like a hitscan system.
 
-Fleet combat should mostly performed without the player requiring supervising it, at least when the player's fleet has a overwhelming fleet power advantage. Intervention by the player in fleet combat should only be necessary when two fleets are evenly matched, or the player's fleet is out-gunned in the automated system requiring the player to use abilities. The use of abilities should require the player to make a trade-off decision, expending antimatter to win the current fleet engagement.
+Fleet combat should mostly performed without the player requiring supervising it, at least when the player's fleet has a overwhelming fleet power advantage. Intervention by the player in fleet combat should only be necessary when two fleets are evenly matched, or the player's fleet is out-gunned in the automated system requiring the player to use abilities. The use of abilities should require the player to make a trade-off decision, spending antimatter to win the current fleet engagement instead of saving it for travel.
 
 # Initiation
 To engage in space combat, fleets must be in the same system. There will always be a single rally point in each system that all fleets will travel to at their max speed. This spot can be considered the battlefield.
