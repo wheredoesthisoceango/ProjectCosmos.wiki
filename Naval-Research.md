@@ -36,6 +36,11 @@ Each Component has a 5 tier progression system, where the tier determines the ba
 * Redundancy (if shields drop below 10%, gain a temporary boost?)
 * Stealth (armor shape reduces range at which sensors can detect ship - req Infiltrator?)
 
+### Point Defense
+* Increase damage to incoming torpedoes
+* Energy efficient (increase performance with more power)
+
+
 ### Weapon Platform
 * Increased damage
 * Increased Range and Rate of Fire
