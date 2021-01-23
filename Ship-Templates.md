@@ -1,6 +1,6 @@
 A ship template determines the components and distribution of power for all ships constructed from that template. The player can add ship templates to a Fleet Unit, then construct the ships in that Fleet Unit. For example, the player could add 5 scout templates to a fleet unit, then construct/repair/upgrade the ships, through the fleet unit, at a shipyard.
 
-# Templates
+# Default Templates
 ## Scout
 * **Purpose**: Scouting
 * **Energy**: Each component requires X units of energy to function. Max X per component.
@@ -9,6 +9,7 @@ A ship template determines the components and distribution of power for all ship
 * **Purpose**: Fast, effective against piracy
 * **Energy**: Each component requires X units of energy to function. Max X per component.
 
+# Research to unlock Templates
 ## Frigate
 * **Purpose**: Effective against Remnant
 * **Energy**: Each component requires X units of energy to function. Max X per component.
