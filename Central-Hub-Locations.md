@@ -8,23 +8,21 @@ One room with a section split off for Comms.
 ### Command Interface
 A room that contains the command interface where the player can manage fleet and orbital game systems.
 #### Fleet
-- Create empty fleet units
-- Assign ship templates to fleet units
-- Assign a fleet unit with unconstructed templates to the shipyard
-- Assign a fleet with damaged templates to the shipyard for repairs
-- Assign a fleet with obsolete components to the shipyard for upgrades
+- Create new fleet units and assign ship templates to new or existing fleets
+- Assign a Fleet Unit to the shipyard for construction/upgrade/repair of ships
 - Move fleets around the galaxy to explore and combat enemies
 
 #### Orbital
-- Build districts on Plates
+- Build districts on a Plate
 - Select and specialize districts
 
 ### Holoroom
-For Diplo communications and special mission briefings. Can often find The Diplomat here.
+For Diplo communications and special story mission briefings. Can often find The Diplomat here.
 
 ## Orbital Operations
+One room, somewhere at the heart of the Hub.
 ### AI Core
-Manage research on the Orbital systems here, with assistance from The AI. Can often find The AI here.
+Manage research on the Orbital systems here. Can often find The AI here.
 
 ## Naval Operations
 One room split into subsections. Can often find The Admiral here.
@@ -39,9 +37,9 @@ Research ship component upgrades here
 Research new ship classes here 
 
 ### Ship Customization
-Customize ship component loadout and ship power distribution here
+Customize ship templates by their power distribution here
 
-## District Operations
+## Plate Operations
 One room split into subsections.
 ### Commerce
 Commerce, Network Hub districts - The Suit's domain
