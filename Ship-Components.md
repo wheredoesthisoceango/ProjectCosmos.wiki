@@ -13,11 +13,11 @@ PDs mitigate torpedo damage.
 
 ## Weapons 
 Weapons determine direct damage, rate of fire and range (these two values are inversely linked). There are three different weapon types, listed below.
-### Railgun
+### Railgun (Subsystem)
 Effective against ships with weak Armor
-### Torpedos
+### Torpedos (Subsystem)
 Effective against ships with weak Point Defenses
-### Lasers
+### Lasers (Subsystem)
 Effective against ships with weak Fields
 
 ## Sensors 
