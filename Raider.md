@@ -6,7 +6,7 @@ Build large fleets that are mostly composed of smaller craft, relying on speed a
 
 **Fleet Management**
 
-Swarm – They can’t hit all of us - Bonus to engines, flanking, boarding
+Swarm – They can’t hit all of us - Bonus to engines, flanking, boarding. Ability to convert pirates ships under player's control?
 
 **Diplomacy**
 
