@@ -42,6 +42,12 @@
     * [Player Character Customization](https://github.com/TachikomaBot/ProjectCosmos/wiki/Player-Character-Customization)
   * [Star System and Galactic View](https://github.com/TachikomaBot/ProjectCosmos/wiki/Star-System-and-Galactic-View)
   * [User Interface](https://github.com/TachikomaBot/ProjectCosmos/wiki/User-Interface)
+    * [Space Strategy UI](https://github.com/TachikomaBot/ProjectCosmos/wiki/Space-Strategy-UI)
+    * [City Building UI](https://github.com/TachikomaBot/ProjectCosmos/wiki/City-Building-UI)
+    * [Strange Phenomena and Anomaly UI](https://github.com/TachikomaBot/ProjectCosmos/wiki/Strange-Phenomena-and-Anomaly-UI)
+    * [Research UI](https://github.com/TachikomaBot/ProjectCosmos/wiki/Research-UI)
+    * [Ship Customization UI](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Customization-UI)
+    * [Ruler Path UI](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ruler-Path-UI)
   * [Sound and Music Design](https://github.com/TachikomaBot/ProjectCosmos/wiki/Sound-and-Music-Design)
 
 * [Story, Setting and Themes](https://github.com/TachikomaBot/ProjectCosmos/wiki/Story,-Setting-and-Themes)
