@@ -2,6 +2,9 @@ A ship template determines the components and distribution of power for all ship
 
 Some components are not available for certain Templates, depending on the class of ship, or the ruling path the player progresses through. For example, only Infiltrators gain access to the Stealth Field and Armor subsystems. Corvettes and Scouts only have access to Laser weapon subsystems.
 
+# Maintenance
+Larger ship classes require more Antimatter fuel to travel and have higher costs to build, repair and upgrade. In addition for Infiltrators, certain large ship classes cannot use stealth components.
+
 # Light and Heavy Ship Types
 Heavy ship classes cost more to construct, but their Railgun, Torpedo, Armor, Fields and Point Defense components follow better scaling curves. Light ship classes in addition to being cheaper to construct have better scaling curves for Lasers, Sensors and Engines. Both types for the same class field the same scale power core. For example, both light and heavy Frigates contain a power core capable of generating X energy.
 
