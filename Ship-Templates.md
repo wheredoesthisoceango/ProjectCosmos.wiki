@@ -14,24 +14,18 @@ Heavy ship classes cost more to construct, but their Railgun, Torpedo, Armor, Fi
 * **Purpose**: Fast, effective against piracy
 * **Energy**: Each component requires X units of energy to function. Max X per component.
 
-## Frigate
+## Frigate (Light and Heavy)
 * **Purpose**: Effective against Remnant
 * **Energy**: Each component requires X units of energy to function. Max X per component.
-### Light
-### Heavy
 
 # Research Locked Templates
-## Destroyer
+## Destroyer (Light and Heavy)
 * **Purpose**: Slow, but can easily deal with smaller ship classes (if few enough in number)
 * **Energy**: Each component requires X units of energy to function. Max X per component.
-### Light
-### Heavy
 
-## Cruiser 
+## Cruiser (Light and Heavy)
 * **Purpose**: Slow, excellent defenses, decent offense. System size scaling takes off here.
 * **Energy**: Each component requires X units of energy to function. Max X per component.
-### Light
-### Heavy
 
 ## Battleship
 * **Purpose**: Very slow, overwhelming offense. Vulnerable to many small, fast moving targets.
