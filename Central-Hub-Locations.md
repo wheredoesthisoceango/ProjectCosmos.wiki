@@ -46,11 +46,9 @@ Commerce, Network Hub districts - The Suit's domain
 ### Industry
 Refiner, Generator, Reclamation districts - The Engineer's domain
 ### Satisfaction
-Entertainment, Park districts - The Entertainer's domain
+Residence, Entertainment, Park districts - The Entertainer's domain
 ### Emergency Services
 Security, Medical districts - The Doctor's domain
-### Residence
-Residential districts - Anyone
 ### Special
 Unique districts - Anyone
 
