@@ -1,1 +1,1 @@
-Keep the other organized Factions of the Galaxy in your favour, including through seduction, blackmail or sexual domination of faction leaders.
+Keep the other organized Factions of the Galaxy in your favour.
