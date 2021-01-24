@@ -2,15 +2,17 @@
 Resources are found in the dwarf galaxy, a untouched region of space that can only be accessed through the artificial wormhole. All the systems in the dwarf galaxy are obscured and undiscovered, the player must first travel there with a combat fleet and thoroughly explore each system before it is catalogued and its resources available for harvest. The dwarf galaxy does not have any interstellar civilizations as the Remnant prevent any civilizations in the Dwarf Galaxy from reaching out into the stars. 
 
 ## Raider
-- Can plunder trade systems in main galaxy to fuel expansion
-  - Plundered systems take time to regenerate their trade value, more defensive strength when regerated
+- Plunder trade systems in main galaxy to fuel expansion
+  - Plundered systems take time to regenerate their trade value, more defensive strength when regenerated
 ## Infiltrator
-- 
+- Invest resources from dwarf galaxy in main galaxy by fomenting rebellions and spreading disinformation
+  - While systems are in rebellion, systems are open to being exploited for resources
 ## Conqueror
 - Conquer neglected, resource poor systems in main galaxy, develop into vital trade hubs with resources from dwarf?
    - Because they were conquered, when the systems get rich neighbours get greedy and try to invade (you're not recognized as rightful owner?)
 ## Operator
-- Can invest resources from dwarf galaxy in main galaxy to enrich trade systems and then harvest them 
+- Invest resources from dwarf galaxy in main galaxy to enrich trade systems and then harvest them
+  - Once harvested, enriched systems take time to recovery from the rush
 
 # Resources
 ## Stable Matter -> Smart Matter or Complex Matter
