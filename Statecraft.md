@@ -1,7 +1,7 @@
 Engage with the Organized Factions of the Galaxy to form alliances, declare formal war and discuss trade opportunities.
 
 # Alliances
-Form alliance through the Operator Path to secure your place in the galaxy.
+Form alliances with neighbouring Galactic Powers through the Operator Path to secure your place in the galaxy.
 
 # Formal War
 Declare formal war through the Conqueror Path and take control over the space surrounding your Orbital to secure your place in the galaxy.
