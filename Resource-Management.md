@@ -4,6 +4,7 @@ Resources are found in the dwarf galaxy, a untouched region of space that can on
 ## Raider
 - Anarchy/Freedom -> Poor at harvesting? Need to plunder?
 - Can plunder trade systems in main galaxy to fuel expansion
+  - Plundered systems take time to regenerate their trade value, more defensive strength when regerated
 ## Infiltrator
 - Order -> Good at harvesting?
 - Infiltrate Remnant starbases and take them over, use them for harvesting systems?
