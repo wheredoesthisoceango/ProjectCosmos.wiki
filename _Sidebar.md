@@ -31,6 +31,7 @@
       * [Orbital Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Research)
       * [District Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/District-Research)
       * [Naval Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/Naval-Research)
+  * [Strange Phenomena and Anomalies](https://github.com/TachikomaBot/ProjectCosmos/wiki/Strange-Phenomena-and-Anomalies)
   * [Artifacts and Stellar Tech](https://github.com/TachikomaBot/ProjectCosmos/wiki/Artifacts-and-Stellar-Tech)
   * [Statecraft](https://github.com/TachikomaBot/ProjectCosmos/wiki/Statecraft)
 
