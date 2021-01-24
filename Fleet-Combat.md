@@ -1,7 +1,5 @@
 As each ship is grouped into battle groups according to effective weapons range, which is linked to fire rate, the following combat systems will describe how battle fleets shoot as a group as opposed to each ship firing on its own. 
 
-All shots fired by ships are applied immediately, like a hitscan system.
-
 Fleet combat should mostly performed without the player requiring supervising it, at least when the player's fleet has a overwhelming fleet power advantage. Intervention by the player in fleet combat should only be necessary when two fleets are evenly matched, or the player's fleet is out-gunned in the automated system requiring the player to use abilities. The use of abilities should require the player to make a trade-off decision, spending antimatter to win the current fleet engagement instead of saving it for travel.
 
 # Initiation
