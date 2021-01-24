@@ -3,15 +3,11 @@ As each ship is grouped into battle groups according to effective weapons range,
 Fleet combat should mostly performed without the player requiring supervising it, at least when the player's fleet has a overwhelming fleet power advantage. Intervention by the player in fleet combat should only be necessary when two fleets are evenly matched, or the player's fleet is out-gunned in the automated system requiring the player to use abilities. The use of abilities should require the player to make a trade-off decision, spending antimatter to win the current fleet engagement instead of saving it for travel.
 
 # Initiation
-To engage in space combat, fleets must be in the same system. There will always be a single rally point in each system that all fleets will travel to at their max speed. This spot can be considered the battlefield.
-
-Before combat, each fleet is decomposed into battle groups that are ordered by **effective weapons range**.
+To engage in space combat, fleets must be in the same system. Before combat, each fleet is decomposed into battle groups that are ordered by **effective weapons range**.
 
 Before any shot is fired, at least one battle group must detect another with their **sensors**. To initiate combat, a battle group must have at least one enemy ship within **sensor** range, and **effective weapons range**. When a battle group has an enemy ship(s) in **effective weapons range**, it will open fire on that ship(s).
 
-If both fleets enter each other’s **effective weapons range** simultaneously, then the battle group that fires first is determined according to **weapon fire rate** or RNG.
-
-Once a battle group has engaged in combat, its movement will slow down while continuing towards the central rally point if there is at least one enemy ship to fire upon. Otherwise, it will continue at full speed towards the rally point.
+Once a battle group has engaged in combat, its movement will slow down while continuing towards the enemy ship. If no more ships are detected, the fleet will move to some rally point in the system.
 
 # Attacking
 When ships in a battle group fires a shot, there are four checks to determine the magnitude of the shot. In order of application, the **Weapons** system determines the base damage of the shot. Next, **Distributed Compute** determines how accurate the shot it, where the base damage is multiplied by the accuracy (clamped between 0 and 1 inclusive). **Sensors** then determine whether the shot is a critical shot, which multiplies the accuracy modified damage by some multiplier. Finally, flanking occurs when the average **Engine** value of the group to fire is sufficiently higher than the group being fired upon. Flanking acts as a multiplier of base damage, multiplying base damage by some value. If a shot is fired from a battle group that is flanking, its damage cannot be evaded. 
