@@ -1,1 +1,0 @@
-Keep the other organized Factions of the Galaxy in your favour.
