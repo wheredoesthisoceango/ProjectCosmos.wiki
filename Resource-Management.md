@@ -2,17 +2,14 @@
 Resources are found in the dwarf galaxy, a untouched region of space that can only be accessed through the artificial wormhole. All the systems in the dwarf galaxy are obscured and undiscovered, the player must first travel there with a combat fleet and thoroughly explore each system before it is catalogued and its resources available for harvest. The dwarf galaxy does not have any interstellar civilizations as the Remnant prevent any civilizations in the Dwarf Galaxy from reaching out into the stars. 
 
 ## Raider
-- Anarchy/Freedom -> Poor at harvesting? Need to plunder?
 - Can plunder trade systems in main galaxy to fuel expansion
   - Plundered systems take time to regenerate their trade value, more defensive strength when regerated
 ## Infiltrator
-- Order -> Good at harvesting?
-- Infiltrate Remnant starbases and take them over, use them for harvesting systems?
+- 
 ## Conqueror
-- Order -> Good at harvesting?
-- Destroy Remnant starbases, replace with your own to harvest systems?
+- Conquer neglected, resource poor systems in main galaxy, develop into vital trade hubs with resources from dwarf?
+   - Because they were conquered, when the systems get rich neighbours get greedy and try to invade (you're not recognized as rightful owner?)
 ## Operator
-- Anarchy/Freedom -> Poor at harvesting? Need to trade?
 - Can invest resources from dwarf galaxy in main galaxy to enrich trade systems and then harvest them 
 
 # Resources
