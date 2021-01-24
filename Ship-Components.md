@@ -21,13 +21,16 @@ PDs mitigate torpedo damage.
 Weapons determine the magnitude of attack damage, rate of fire and effective range (these two values are inversely linked). 
 ### Railgun (Subsystem)
 * Medium cost
-* Effective against ships with weak Armor
+* Effective against ships with weak Fields
+* Fields are the primary defense against railguns shots
 ### Torpedos (Subsystem)
 * Highest cost
 * Effective against ships with weak Point Defenses
+* Point Defenses are the primary defense against Torpedos
 ### Lasers (Subsystem)
 * Lowest cost
-* Effective against ships with weak Fields
+* Effective against ships with weak Armor
+* Armor are the primary defense against Lasers
 
 ## Sensors 
 Sensors determine crit chance and cloaked fleets. They are also used to detect Strange Phenomena and Anomalies.
