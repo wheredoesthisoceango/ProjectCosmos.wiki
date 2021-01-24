@@ -1,6 +1,15 @@
 # Fleet Research
 Research fleet-wide active and passive abilities.
 ## Active Ability
+* Concentrate Fire
+* Target Wounded
+* Suicide Run
+* Overcharge Fields
+* Overcharge Lasers
+* Overcharge Railguns
+* Overcharge Torpedoes
+* Overcharge Sensors
+* Overcharge Engines
 
 ## Passive Ability
 * Opening shot - first shot does more damage
