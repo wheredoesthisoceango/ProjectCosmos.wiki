@@ -1,4 +1,4 @@
-Each ship template houses a power core that can generate a limited amount of energy in combat. Each component consumes that energy in combat, with the performance of the component scales with power provided. Larger ship classes can house larger power cores, allowing for higher scaling components.
+Each ship template houses a power core that can generate a limited amount of energy in combat. Each component consumes that energy in combat, with the performance of the component scaling with the units of power provided. Larger ship classes can house larger power cores, allowing for higher scaling components.
 
 ## Fields 
 Fields mitigate projectile damage.
@@ -18,13 +18,16 @@ Infiltrators can reconfigure the shape of armor for stealth at the expense of da
 PDs mitigate torpedo damage.
 
 ## Weapons 
-Weapons determine direct damage, rate of fire and range (these two values are inversely linked). There are three different weapon types, listed below.
+Weapons determine the magnitude of attack damage, rate of fire and effective range (these two values are inversely linked). 
 ### Railgun (Subsystem)
-Effective against ships with weak Armor
+* Medium cost
+* Effective against ships with weak Armor
 ### Torpedos (Subsystem)
-Effective against ships with weak Point Defenses
+* Highest cost
+* Effective against ships with weak Point Defenses
 ### Lasers (Subsystem)
-Effective against ships with weak Fields
+* Lowest cost
+* Effective against ships with weak Fields
 
 ## Sensors 
 Sensors determine crit chance and cloaked fleets. They are also used to detect Strange Phenomena and Anomalies.
