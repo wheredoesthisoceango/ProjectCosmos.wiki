@@ -33,9 +33,6 @@
       * [Naval Research](https://github.com/TachikomaBot/ProjectCosmos/wiki/Naval-Research)
   * [Artifacts and Stellar Tech](https://github.com/TachikomaBot/ProjectCosmos/wiki/Artifacts-and-Stellar-Tech)
   * [Statecraft](https://github.com/TachikomaBot/ProjectCosmos/wiki/Statecraft)
-    * [Trade](https://github.com/TachikomaBot/ProjectCosmos/wiki/Trade)
-    * [War and Peace](https://github.com/TachikomaBot/ProjectCosmos/wiki/War-and-Peace)
-    * [Diplomatic Relations](https://github.com/TachikomaBot/ProjectCosmos/wiki/Diplomatic-Relations)
 
 * [Art Design](https://github.com/TachikomaBot/ProjectCosmos/wiki/Art-Design)
   * [Character and Interior Environment View](https://github.com/TachikomaBot/ProjectCosmos/wiki/Character-and-Interior-Environment-View)
