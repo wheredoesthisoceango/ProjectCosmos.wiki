@@ -11,6 +11,7 @@
     * [Resource Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Resource-Management)
       * [Resident Workforce](https://github.com/TachikomaBot/ProjectCosmos/wiki/Resident-Workforce)
     * [Navy Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Navy-Management)
+      * [Fleet Combat](https://github.com/TachikomaBot/ProjectCosmos/wiki/Fleet-Combat)
       * [Ship Templates](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Templates)
       * [Ship Components](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Components)
       * [Ship Customization](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Customization)
