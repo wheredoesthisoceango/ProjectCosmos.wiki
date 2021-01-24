@@ -26,45 +26,45 @@ To show effect of the attack for the player, after calculations are complete a v
 # Defending
 When a ship is fired upon, there are three checks to mitigate the incoming damage. In order of application, **Distributed Compute** determines how much damage gets evaded. Then **Fields** absorb whatever damage remains. If the fields are down, then **Armor** absorbs whatever damage remains. If both **Fields** and **Armor** cannot absorb any more damage, and damage from the attack still remains, the ship is destroyed.
 
-# Active Player Abilities
+# Fleet Abilities
 ## Concentrated Fire (Fleetwide ability)
 * Cooldown: X seconds (low)
 * Duration: X seconds (medium)
-* Cost: X Fleet antimatter (low)
+* Cost: X antimatter (low)
 * Battle groups in a fleet will all target the same random ship to fire upon. 
 
 ## Target Wounded (Fleetwide ability)
 * Cooldown: X seconds (medium)
 * Duration: X seconds (low)
-* Cost: X Fleet antimatter (medium)
+* Cost: X antimatter (medium)
 * Battle groups in a fleet will target the weakest ship to fire upon. If all ships have the same defensive value, then a single random target will be chosen.
 
 ## Suicide Run (Fleetwide ability)
 * Cooldown: X seconds (N/A)
 * Duration: X seconds (N/A)
-* Cost: X Fleet antimatter (N/A)
+* Cost: X antimatter (N/A)
 * All ships in the fleet will initiate ramming maneuvers and self-destruct their engine cores on impact with enemy ships.
 
 ## Overcharge Fields (Fleetwide ability)
 * Cooldown: X seconds
 * Duration: X seconds
-* Cost: X Fleet antimatter
+* Cost: X antimatter
 * Power is routed to Fields, increasing their effectiveness
 
 ## Overcharge Weapons (Fleetwide ability)
 * Cooldown: X seconds
 * Duration: X seconds
-* Cost: X Fleet antimatter
+* Cost: X antimatter
 * Power is routed to Weapons systems, increasing their effectiveness
 
 ## Overcharge Sensors (Fleetwide ability?)
 * Cooldown: X seconds
 * Duration: X seconds
-* Cost: X Fleet antimatter
+* Cost: X antimatter
 * Power is routed to Sensor systems, increasing their effectiveness
 
 ## Overcharge Engines (Fleetwide ability?)
 * Cooldown: X seconds
 * Duration: X seconds
-* Cost: X Fleet antimatter
+* Cost: X antimatter
 * Power is routed to Engines, increasing their effectiveness
