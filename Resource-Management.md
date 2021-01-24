@@ -1,5 +1,9 @@
-# Resource Accumulation
-Resources are found in the dwarf galaxy, a untouched region of space that can only be accessed through the artificial wormhole. All the systems in the dwarf galaxy are obscured and undiscovered, the player must first travel there with a combat fleet and thoroughly explore each system before it is catalogued and its resources available for harvest. The dwarf galaxy does not have any interstellar civilizations as the Remnant prevent any civilizations in the Dwarf Galaxy from reaching out into the stars. 
+# Resource Extraction
+Resources are found in the dwarf galaxy, a untouched region of space that can only be accessed through the artificial wormhole. The dwarf galaxy does not have any interstellar civilizations as the Remnant prevent any civilizations in the Dwarf Galaxy from reaching out into the stars. All the systems in the dwarf galaxy are obscured and undiscovered, the player must first travel there with a combat fleet and thoroughly explore each system before it is catalogued and its resources available for harvest. 
+
+Due to the Remnants, extracting resources from the Dwarf galaxy is a difficult and risky operation that often ends up being disrupted. Until the source of the Remnant threat is found and dealt with, Remnant can be found across the Dwarf galaxy. When they come across the player's Resource Extraction operations, they destroy them, requiring the player to clear the Remnant threat in that system and re-establish their Resource Extraction Operation.
+
+Trade operations in the Main Galaxy by contrast are a much more secure path to resources, though it requires investment from the Dwarf galaxy to pay-off. 
 
 ## Raider
 - Plunder trade systems in main galaxy to fuel expansion
