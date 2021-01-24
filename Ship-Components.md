@@ -33,7 +33,7 @@ Weapons determine the magnitude of attack damage, rate of fire and effective ran
 Sensors determine crit chance and cloaked fleets. They are also used to detect Strange Phenomena and Anomalies.
 
 ## Engines
-Determine initiative in starting combat and flanking in combat. 
+Determine how fast ship in a fleet get into effective weapons range and flanking while in combat. 
 
 ## Power Core
 Determines the range of ships before needing refuelling and can be used in combat to boost the effectiveness of certain other systems.
