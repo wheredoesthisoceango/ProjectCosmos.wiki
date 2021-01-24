@@ -1,35 +1,30 @@
+# Resource Accumulation for each Ruler Path
+## Raider
+## Infiltrator
+## Conqueror
+## Operator
+
 # Resources
-## Housing
-The ratio of occupied to total housing across the Orbital.
+## Stable Matter -> Smart Matter or Complex Matter
+Stable matter is collected from star systems and warped to the Orbital. From there it is guided onto a path into the Orbital sub-structure where it can be processed by Refinery Districts into Smart or Complex Matter, which are constructed by the player on Plates. Stable matter is the most common form of matter.
 
-Represented as a fraction of occupied to total housing units where the numerator is a non-negative integer, and the denominator is an integer greater than zero.
+Smart Matter is used as the basic material for the construction of Orbital Districts and Plates. Complex Matter is used as the basic material for the construction of ships. Both Smart and Complex matter are used by Districts on the Orbital to produce goods and services.
 
-## Employment
-The ratio of unemployed to all workers across the Orbital.
+## Volatile Matter -> Antimatter
+Volatile Matter is collected from suitable gas giants and is processed on the Orbital in the Refinery District to produce Antimatter. Antimatter is a resource consumed to power Districts on the Orbital, and used as fuel for ships.
 
-Represented as a fraction of unemployed to all workers where the numerator is a non-negative integer, and the denominator is an integer greater than zero.
+## Unstable Matter
+Unstable Matter is a rare form of matter that is collected from Unstable Wormholes and is used in the construction of powerful ships and unique districts.
 
-## Raw Matter
-Raw matter is collected from secure, claimed systems and warped to the Orbital. From there it is guided onto a path into the Orbital sub-structure where it can be processed by Matter Refinery Districts, which are constructed by the player on Plates. Each star system has a limited quantity of collectable raw matter. Certain playstyles can extract more from a system (exploitation vs conservation)
+## Dark Matter
+Dark Matter is a rare form of matter that is collected from Dark Matter Nebulae and is used in the construction of powerful ships and unique districts.
 
-Represented as a fraction of stored vs available storage capacity where the numerator is a non-negative integer, and the denominator is an integer greater than zero.
+## Exotic Matter
+Exotic Matter is a rare form of matter that is collected from Evaporating Black Holes and is used in the construction of powerful ships and unique districts.
 
-## Smatter (Smart Matter)
-Smatter, or smart matter, is a form of all-purpose matter that when linked to an AI core with sufficient processing power can be used to construct whole Districts and other consumer goods used on the Orbital. 
+## Abstract Matter
+Abstract Matter is a rare form of matter that is collected from Collapsed stars and is used in the construction of powerful ships and unique districts.
 
-Represented as a fraction of stored vs available storage capacity where the numerator is a non-negative integer, and the denominator is an integer greater than zero.
-
-## Ematter (Exotic Matter)
-Ematter, or exotic matter, is a form of matter that is extremely hard to create but extremely valuable. It is used in the construction of a variety of advanced and complex technologies, performing critical roles. 
-
-Represented as a fraction of stored vs available storage capacity where the numerator is a non-negative integer, and the denominator is an integer greater than zero.
-
-## Antimatter
-Antimatter is used to generate power which is used by Power Generation Districts to generate energy used by all other Districts. It is also used as a fuel on fleet ships for the same purpose of energy generation. Antimatter is refined from raw material at Matter Refinery Districts.
-
-Represented as a fraction of stored vs available storage capacity where the numerator is a non-negative integer, and the denominator is an integer greater than zero.
-
-## AI Cores (Rare)
+# Rare Resources
+## AI Cores 
 Advanced AI have been outlawed across the galaxy due to the many various threats they pose and the disruption they can cause. The Orbital has a super core at its centre, constructed by the same race that made the artificial wormhole, and a regular core operating one plate on the Orbital ring. More can be found by exploring the Dwarf Galaxy through the wormhole, which can be used to add additional plates to the Orbital so that more buildings can be built.
-
-Represented as a non-negative integer.
