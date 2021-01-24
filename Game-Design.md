@@ -10,7 +10,7 @@ The Orbital is comprised of Plates which sit on top of the Orbital base structur
 There are a number of resources the player must effectively generate to expand the Orbital and their Fleets.
 
 ## Navy Management
-The player must build and control multiple fleets of ships to explore the main Galaxy and the dwarf Galaxy, to conquer and claim systems, and defend them.
+The player must build and control multiple fleets of ships to explore the main Galaxy and the dwarf Galaxy and to secure them to extract resources to extend their reach.
 
 ## Relationship Management
 Governs the interaction between the player and important NPCs under the player character's command.
