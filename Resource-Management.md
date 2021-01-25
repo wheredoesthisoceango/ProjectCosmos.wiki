@@ -19,16 +19,22 @@ Smart Matter is used as the basic material for the construction of Orbital Distr
 Volatile Matter is collected from suitable gas giants and is processed on the Orbital in the Refinery District to produce Antimatter. Antimatter is a resource consumed to power Districts on the Orbital, and used as fuel for ships.
 
 ## Unstable Matter
-Unstable Matter is a rare form of matter that is collected from Unstable Wormholes and is used in the construction of powerful ships and unique districts.
+Unstable Matter is a rare form of matter that is collected from Unstable Wormholes and is used in the construction of powerful ships, mid to late game research and unique districts.
 
 ## Dark Matter
-Dark Matter is a rare form of matter that is collected from Dark Matter Nebulae and is used in the construction of powerful ships and unique districts.
+Dark Matter is a rare form of matter that is collected from Dark Matter Nebulae and is used in the construction of powerful ships, mid to late game research and unique districts.
 
 ## Exotic Matter
-Exotic Matter is a rare form of matter that is collected from Evaporating Black Holes and is used in the construction of powerful ships and unique districts.
+Exotic Matter is a rare form of matter that is collected from Evaporating Black Holes and is used in the construction of powerful ships, mid to late game research and unique districts.
 
 ## Abstract Matter
-Abstract Matter is a rare form of matter that is collected from Collapsed stars and is used in the construction of powerful ships and unique districts.
+Abstract Matter is a rare form of matter that is collected from Collapsed stars and is used in the construction of powerful ships, mid to late game research and unique districts.
+
+## Interphasic Matter
+Interphasic Matter is a rare form of matter that is collected from Inter-dimensional rifts and is used in the construction of powerful ships, mid to late game research and unique districts.
+
+## Virtual Matter
+Virtual Matter is a rare form of matter that is collected from the Super Black Hole at the center of the main galaxy and is used in the construction of powerful ships, mid to late game research and unique districts.
 
 # Rare Resources
 ## AI Cores 
