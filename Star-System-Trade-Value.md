@@ -1,9 +1,9 @@
 This system governs how valuable a star system is, where value relates to the amount of resources the system posses. The system also governs how each of the four play styles interacts with trade value - to increase it and harvest it for resources.
 
 # Trade Value
-Just as the Orbital requires resources to function and develop, so to do the star systems of interstellar civilizations. Each system requires certain resources, and produces resources that other systems need. Without player intervention, this system should be more or less stable and results in very slight overall growth. 
+Just as the Orbital requires resources to function and grow, so to do the star systems of interstellar civilizations. Each system requires certain resources, and produces resources that other systems need. Without player intervention, this trading system should be more or less stable and result in slight growth in resources output, and trade value, for all systems involved. 
 
-The growth of systems is limited by a lack of resources - if the player were to find a new source of resources (such as a never before explored dwarf galaxy) and invest them into star systems through trade, those systems trade value would grow as they could produce more stuff. Growth in one star system could ripple through the galaxy, drawing more investment to the system that is growing in a virtuous cycle. 
+The growth of systems is limited by a lack of resources - if the player were to find a new source of resources (such as a never before explored dwarf galaxy) and invest them into star systems through trade, those systems trade value would grow as they could produce more stuff. Growth in one star system could ripple through the galaxy, drawing more investment to the initial system increasing its trade value and productivity in turn.
 
 ## Raider
 - Plunder trade systems in main galaxy to fuel expansion
