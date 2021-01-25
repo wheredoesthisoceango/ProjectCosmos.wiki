@@ -32,6 +32,6 @@ You and your companions, chased to the far ends of the galaxy and on your last l
 * Blindsight??? (Aliens and Themes)
 
 ## Minimal Viable Product - Prototype
-Contains this game's holy trinity in a limited scope, with simple, cheap or free assets. Starting with some resources and workers, build a fleet to explore the galaxy and engage in combat, securing more resources. Develop an Orbital Plate with districts, refining some of your raw resources so that they can be feed back into the Plate or your fleet. Use raw and refined resources to research technologies that support your Fleet and your Orbital, and level up character through the four ruling playstyles. 
+Contains this game's holy trinity in a limited scope, with simple, cheap or free assets. Starting with some resources and workers, build a fleet to explore the Main and Dwarf galaxies and engage in combat to secure more resources. Develop one Orbital Plate with districts, refining some of your raw resources that get fed back into the Plate or your fleet. Use raw and refined resources to research technologies that support your Fleet and your Orbital, and level up character through the four ruling playstyles. 
 
 Explorable space includes some limited portion of both the Main and Dwarf Galaxies. Only two permanently hostile factions, the Pirate and Remnant. Limited character and research progression. Only basic districts and ships templates.
