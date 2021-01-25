@@ -6,7 +6,7 @@ Always available, will come to the Orbital of their own accord (though the rate 
 ### Associated District
 * Residential District
 ### Benefit
-* Can work on any Plate of the Orbital
+* Can work on any Plate of the Orbital and on the Fleet
 ### Cost
 * Requires districts that generate services to keep satisfied
 
@@ -17,7 +17,7 @@ Costly and slow to grow, but are more loyal. Useful for play styles that don't a
 * Clone Complex
 * Residential District
 ### Benefit
-* Can work on any Plate of the Orbital
+* Can work on any Plate of the Orbital and on the Fleet
 * Requires fewer services to be satisfied
 ### Cost
 * Must be grown at Clone Complex (requires resources and time)
@@ -36,6 +36,7 @@ Default starting pop on the first Plate of the Orbital when the game starts. Req
 * Must be constructed at Robotics Complex (requires resources and time)
 * Can only work on the same Plate as the Robotics Complex they are tied to
 * X% less efficient than a regular pop
+* Cannot serve in the fleet
 
 ## Slave Pop
 ### Niche
@@ -51,4 +52,5 @@ Only available to Raider playstyle, unlocking slavery will reduce the rate of im
 * Can only work on the same Plate as the Slave Quarter they are tied to
 * Incurs a heavy negative X% immigration modifier
 * X% less efficient than a regular pop
+* Cannot serve in the fleet
 * Hated by most other factions 
