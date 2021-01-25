@@ -13,6 +13,11 @@ Built with Unity
 * PC
 * Mobile???
 
+## Minimal Viable Product - Prototype
+Contains this game's holy trinity in a limited scope, with simple, cheap or free assets. Starting with some resources and workers, build a fleet to explore the Main and Dwarf galaxies and engage in combat to secure more resources. Develop one Orbital Plate with districts, refining some of your raw resources that get fed back into the Plate or your fleet. Use raw and refined resources to research technologies that support your Fleet and your Orbital, and level up character through the four ruling playstyles. 
+
+Explorable space includes some limited portion of both the Main and Dwarf Galaxies. Only two permanently hostile factions, the Pirate and Remnant. Limited character and research progression. Only basic districts and ships templates.
+
 ## Plot Synopsis
 You and your companions, chased to the far ends of the galaxy and on your last legs, stumble upon an ancient artifact. It is an artificial wormhole that allows for the exploration of a dwarf galaxy that is unexplored. You must rebuild the Orbital station that manages the artificial wormhole to keep your control over it from galactic factions that would try to take it from you. As you go about building and managing the orbital, exploring new star systems and strange phenomena, and engaging in space battles, you will develop your character - how their fleet fights, how they rule the Orbital, and their relationships with the crew members.
 
@@ -30,8 +35,3 @@ You and your companions, chased to the far ends of the galaxy and on your last l
 ### Novels 
 * The Culture (Setting and Story Concepts)
 * Blindsight??? (Aliens and Themes)
-
-## Minimal Viable Product - Prototype
-Contains this game's holy trinity in a limited scope, with simple, cheap or free assets. Starting with some resources and workers, build a fleet to explore the Main and Dwarf galaxies and engage in combat to secure more resources. Develop one Orbital Plate with districts, refining some of your raw resources that get fed back into the Plate or your fleet. Use raw and refined resources to research technologies that support your Fleet and your Orbital, and level up character through the four ruling playstyles. 
-
-Explorable space includes some limited portion of both the Main and Dwarf Galaxies. Only two permanently hostile factions, the Pirate and Remnant. Limited character and research progression. Only basic districts and ships templates.
