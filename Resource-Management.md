@@ -5,7 +5,7 @@ Due to the Remnants, extracting resources from the Dwarf galaxy is a difficult a
 
 Trade operations in the Main Galaxy by contrast are a much more secure path to resources, though it requires investment from the Dwarf galaxy to pay-off. 
 
-See [Star System Trade Value]() to learn more about the system and how Ruler play styles interact with it.
+See [Star System Trade Value](https://github.com/TachikomaBot/ProjectCosmos/wiki/Star-System-Trade-Value) to learn more about the system and how Ruler play styles interact with it.
 
 # Resources
 ## Stable Matter -> Smart Matter or Complex Matter
