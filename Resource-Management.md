@@ -5,18 +5,7 @@ Due to the Remnants, extracting resources from the Dwarf galaxy is a difficult a
 
 Trade operations in the Main Galaxy by contrast are a much more secure path to resources, though it requires investment from the Dwarf galaxy to pay-off. 
 
-## Raider
-- Plunder trade systems in main galaxy to fuel expansion
-  - Plundered systems take time to regenerate their trade value, more defensive strength when regenerated
-## Infiltrator
-- Invest resources from dwarf galaxy in main galaxy by fomenting rebellions and spreading disinformation
-  - While systems are in rebellion, systems are open to being exploited for resources
-## Conqueror
-- Conquer neglected, resource poor systems in main galaxy, develop into vital trade hubs with resources from dwarf?
-   - Because they were conquered, when the systems get rich neighbours get greedy and try to invade (you're not recognized as rightful owner?)
-## Operator
-- Invest resources from dwarf galaxy in main galaxy to enrich trade systems and then harvest them
-  - Once harvested, enriched systems take time to recovery from the rush
+See [Star System Trade Value]() to learn more about the system and how Ruler play styles interact with it.
 
 # Resources
 ## Stable Matter -> Smart Matter or Complex Matter
