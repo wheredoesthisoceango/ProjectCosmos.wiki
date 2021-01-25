@@ -14,7 +14,7 @@ Built with Unity
 * Mobile???
 
 ## Plot Synopsis
-You and your companions, chased to the far ends of the galaxy and on your last legs, stumble upon an ancient artifact. It is an artificial wormhole that allows for the exploration of a dwarf galaxy that is unexplored. You must rebuild the Orbital station that manages the artificial wormhole to keep your control over it from galactic factions that would try to take it from you. As you go about building and managing the orbital, exploring new lands, and engaging in space battles, you will develop your character - how they fight, how they rule the Orbital, and how they manage their relationships with their crew.
+You and your companions, chased to the far ends of the galaxy and on your last legs, stumble upon an ancient artifact. It is an artificial wormhole that allows for the exploration of a dwarf galaxy that is unexplored. You must rebuild the Orbital station that manages the artificial wormhole to keep your control over it from galactic factions that would try to take it from you. As you go about building and managing the orbital, exploring new star systems and strange phenomena, and engaging in space battles, you will develop your character - how their fleet fights, how they rule the Orbital, and their relationships with the crew members.
 
 ## Inspirations
 ### Games
