@@ -1,0 +1,1 @@
+This system governs how valuable a star system is, where value relates to the amount of resources the system posses. The system also governs how each of the four play styles interacts with trade value - to increase it and harvest it for resources.
