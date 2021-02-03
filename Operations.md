@@ -1,16 +1,16 @@
 # Primary Operations
 All operations take place at Points of Interest that are located in star systems.
 
-## Secure
+## Secure Op
 Secure a PoI in a system by destroying enemy installations or ships at that PoI
 
 ### Combat
 During Fleet combat, the player can actively intervene to support their fleet(s) by activating abilities that consume antimatter fuel  
 
-## Survey
+## Survey Op
 Survey all potential PoI in a system to discover strange phenomena and anomalies. A system can only be surveyed once it is clear of visible enemies.
 
-## Study
+## Study Op
 Study a PoI where a strange phenomena or anomaly is located. Study operations can only be performed in safe systems, clear of visible enemies.
 
 ### Strange Phenomena and Anomalies
