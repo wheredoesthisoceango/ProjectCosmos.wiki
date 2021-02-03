@@ -2,7 +2,7 @@
 There are two primary areas of space to explore. The edge of the main Galaxy the Orbital system is situated in, and the dwarf galaxy that is accessed through the artificial wormhole. Depending on diplomatic relations, the player may be able to explore systems controlled by other Galactic powers.
 
 # Strange Phenomena and Anomalies
-When exploring a system, ships in a fleet can detect strange phenomena and anomalies, revealing the phenomena for future or current analysis and study. Each Strange Phenomena and Anomalies has a Sensor requirement to detect and make visible. Each Strange Phenomena and Anomalies also has a Central Compute requirement to scan and perform initial analysis.
+Strange Phenomena and Anomalies are located at Points of Interest in star systems, and are uncovered by a Survey Operation of a star system. Each Strange Phenomena and Anomalies has a Sensor requirement to detect and make visible. Each Strange Phenomena and Anomalies also has a Central Compute requirement to scan and perform initial analysis.
 
 Once initial analysis has been completed, the resolution to the Strange Phenomena and Anomalies can occur in multiple ways depending on researched technologies, character progression, and diplomatic standing. Often more study will need to be performed on data collected from the Strange Phenomena and Anomalies back at the Orbital, which will postpone the existing research project. Often, strange phenomena will require a series of tasks (further exploration, fleet combat, unique districts constructed, diplomatic negotiation) for the player to complete to fully understand the phenomena - which the player may or may not be able to do depending on their game state and the choices they've made.
 
