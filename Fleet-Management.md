@@ -9,5 +9,5 @@ Create a fleet organizational unit, which is used to manage each fleet, and add 
 # Shipyard
 Add a fleet unit to the shipyard construction queue to either construct ships from the templates assigned to it, to construct ships from templates that are missing, or to repair the ships in the fleet. A shipyard can only support the work of one fleet at a time.
 
-# Exploreable Space
+# Accessible Space
 There are two primary areas of space to explore. The edge of the main Galaxy the Orbital system is situated in, and the dwarf galaxy that is accessed through the artificial wormhole. Depending on diplomatic relations, the player may be able to explore systems controlled by other Galactic powers.
