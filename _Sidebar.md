@@ -17,7 +17,7 @@
       * [Ship Customization](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Customization)
     * [Fleet Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Fleet-Management)
       * [Exploration](https://github.com/TachikomaBot/ProjectCosmos/wiki/Exploration)
-      * [Combat](https://github.com/TachikomaBot/ProjectCosmos/wiki/Combat)
+      * [Operations](https://github.com/TachikomaBot/ProjectCosmos/wiki/Fleet-Operations)
     * [Relationship Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Relationship-Management)
       * [Dialogue System](https://github.com/TachikomaBot/ProjectCosmos/wiki/Dialogue-System)
       * [Romance System](https://github.com/TachikomaBot/ProjectCosmos/wiki/Romance-System)
