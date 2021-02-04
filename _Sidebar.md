@@ -20,6 +20,7 @@
     * [Relationship System](https://github.com/TachikomaBot/ProjectCosmos/wiki/Relationship-System)
       * [Dialogue System](https://github.com/TachikomaBot/ProjectCosmos/wiki/Dialogue-System)
       * [Romance System](https://github.com/TachikomaBot/ProjectCosmos/wiki/Romance-System)
+    * [Player Interaction and Views](https://github.com/TachikomaBot/ProjectCosmos/wiki/Player-Interaction-and-Views)
   * [Progression Systems](https://github.com/TachikomaBot/ProjectCosmos/wiki/Progression-Systems)
     * [Experience Points](https://github.com/TachikomaBot/ProjectCosmos/wiki/Experience-Points)
     * [Research Points](https://github.com/TachikomaBot/ProjectCosmos/wiki/Research-Points)
