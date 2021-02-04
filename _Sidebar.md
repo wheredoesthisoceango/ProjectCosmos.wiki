@@ -13,7 +13,7 @@
     * [Ship Customization](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Customization)
       * [Ship Templates](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Templates)
       * [Ship Components](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Components)
-    * [Exploration and Combat](https://github.com/TachikomaBot/ProjectCosmos/wiki/Space-Exploration-and-Combat)
+    * [Exploration and Combat](https://github.com/TachikomaBot/ProjectCosmos/wiki/Exploration-and-Combat)
       * [Operations](https://github.com/TachikomaBot/ProjectCosmos/wiki/Operations)
       * [Deployment](https://github.com/TachikomaBot/ProjectCosmos/wiki/Deployment)
       * [Points of Interest](https://github.com/TachikomaBot/ProjectCosmos/wiki/Points-of-Interest)
