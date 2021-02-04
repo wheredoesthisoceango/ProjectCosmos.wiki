@@ -4,7 +4,7 @@
   * [Time System](https://github.com/TachikomaBot/ProjectCosmos/wiki/Time-System)
   * [Player Motivation and Difficulty](https://github.com/TachikomaBot/ProjectCosmos/wiki/Player-Motivation-and-Difficulty)
   * [Core Gameplay Systems](https://github.com/TachikomaBot/ProjectCosmos/wiki/Core-Gameplay-Systems)
-    * [Orbital Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-Management)
+    * [Orbital Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Orbital-City-Building)
       * [Plate Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Plate-Management)
       * [Population Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Population-Management)
       * [District Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/District-Management)
