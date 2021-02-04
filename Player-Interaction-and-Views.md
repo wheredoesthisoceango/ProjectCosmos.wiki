@@ -24,6 +24,9 @@ System information for the primary galaxy relates to trade value and diplomacy.
 System information for the dwarf galaxy relates to tapped and untapped resources in systems.
 
 # Star System View
+A view of the star system as a whole (system to scale?). Small objects such as fleets (composed of ships) and installations are represented by icons. Only large objects are visible such as suns, planets, large moons and large comets or asteroids. Asteroid belts filled with small asteroids are represented as a sort of fuzzy wheel.
+
+The player can zoom out to see the whole system, at this range even planets would need to be represented by icons. The player can zoom in enough to see planets, rings and moons in detail, but fleets and installations will still be represented by icons. At the close zoom, small asteroids and comets would still likely not be visible, but would be represented by icons.
 
 ## Secure Point Operation View
 
