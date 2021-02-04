@@ -5,7 +5,6 @@
 * [Airheart Airplanes: The Turret, Frédéric Hein](https://www.artstation.com/artwork/laY4O)
 
 # Solar System View (for each system)
-![](https://images.gamewatcherstatic.com/image/file/0/85/73780/s3.jpg)
 
 Presents a view containing 3D models of ships, stations, suns, planets and their satellites
 
@@ -23,10 +22,3 @@ Presents an isometric view of a single Orbital plate, with 3D models representin
 
 ## Lenses
 Different colours that overlay the isometric view to provide District system information.
-
-# Prototype
-The two galaxy views will be static 2D images. 
-
-The Solar System view will contain VERY low poly untextured static objects.
-
-The Plate will be represented as a 2D rectangular board made up of hexagon tiles, terrain and features will be represented as 2D icons that overlay the hexagon they are on.
