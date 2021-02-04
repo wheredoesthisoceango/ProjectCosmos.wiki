@@ -14,7 +14,7 @@
     * [Ship Customization](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Customization)
       * [Ship Templates](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Templates)
       * [Ship Components](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Components)
-    * [Fleet Exploration and Combat](https://github.com/TachikomaBot/ProjectCosmos/wiki/Fleet-Exploration-and-Combat)
+    * [Space Exploration and Combat](https://github.com/TachikomaBot/ProjectCosmos/wiki/Space-Exploration-and-Combat)
       * [Deployment](https://github.com/TachikomaBot/ProjectCosmos/wiki/Deployment)
       * [Operations](https://github.com/TachikomaBot/ProjectCosmos/wiki/Operations)
     * [Relationship System](https://github.com/TachikomaBot/ProjectCosmos/wiki/Relationship-System)
