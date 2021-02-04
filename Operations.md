@@ -7,7 +7,7 @@ Secure a P.o.I. in a system by destroying enemy installations or ships at that P
 ## Survey Point
 Survey all potential P.o.I. in a system to discover strange phenomena and anomalies. A system can only be surveyed once it is clear of visible enemies. There are 3 types of survey, basic, intermediate, and advanced. Each type requires more time and better sensors to perform than the previous, but can also find rare Points. For example, intermediate surveys can reveal hidden hyperlanes.
 
-## Survey Point
+## Study Point
 Study a P.o.I. where a strange phenomena or anomaly is located. Study operations can only be performed in safe systems, clear of visible enemies.
 
 # Trade Operations
