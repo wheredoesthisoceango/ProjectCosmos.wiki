@@ -17,7 +17,7 @@
     * [Fleet Exploration and Combat](https://github.com/TachikomaBot/ProjectCosmos/wiki/Fleet-Exploration-and-Combat)
       * [Deployment](https://github.com/TachikomaBot/ProjectCosmos/wiki/Deployment)
       * [Operations](https://github.com/TachikomaBot/ProjectCosmos/wiki/Operations)
-    * [Relationship Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Relationship-Management)
+    * [Relationship System](https://github.com/TachikomaBot/ProjectCosmos/wiki/Relationship-System)
       * [Dialogue System](https://github.com/TachikomaBot/ProjectCosmos/wiki/Dialogue-System)
       * [Romance System](https://github.com/TachikomaBot/ProjectCosmos/wiki/Romance-System)
   * [Progression Systems](https://github.com/TachikomaBot/ProjectCosmos/wiki/Progression-Systems)
