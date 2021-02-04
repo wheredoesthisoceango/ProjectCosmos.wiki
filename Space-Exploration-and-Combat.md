@@ -14,3 +14,5 @@ A fleet must be fueled before it can be deployed to an operation. The amount of 
 
 # Accessible Space
 There are two primary areas of space the player can deploy their fleets to. The edge of the Primary Galaxy the Orbital system is situated in, and the dwarf galaxy that is accessed through the artificial wormhole. Depending on diplomatic relations, the player may be able to traverse through systems controlled by other Galactic powers in the Primary Galaxy.
+
+In the galaxy view all star systems (represented by their sun) are visible on the map, and only known hyperlanes between systems are displayed.
