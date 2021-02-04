@@ -8,7 +8,7 @@ Secure a PoI in a system by destroying enemy installations or ships at that PoI
 During Fleet combat, the player can actively intervene to support their fleet(s) by activating abilities that consume antimatter fuel  
 
 ## Survey Op
-Survey all potential PoI in a system to discover strange phenomena and anomalies. A system can only be surveyed once it is clear of visible enemies.
+Survey all potential PoI in a system to discover strange phenomena and anomalies. A system can only be surveyed once it is clear of visible enemies. A system must be surveyed to locate hyperlanes to adjacent systems.
 
 ## Study Op
 Study a PoI where a strange phenomena or anomaly is located. Study operations can only be performed in safe systems, clear of visible enemies.
