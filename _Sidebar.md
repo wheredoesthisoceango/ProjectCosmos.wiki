@@ -11,7 +11,7 @@
       * [Resident Workforce](https://github.com/TachikomaBot/ProjectCosmos/wiki/Resident-Workforce)
     * [Resource Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Resource-Management)
       * [Star System Trade Value](https://github.com/TachikomaBot/ProjectCosmos/wiki/Star-System-Trade-Value)
-    * [Ship Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Navy-Management)
+    * [Ship Management](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Management)
       * [Ship Templates](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Templates)
       * [Ship Components](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Components)
       * [Ship Customization](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Customization)
