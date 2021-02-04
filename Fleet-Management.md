@@ -9,5 +9,8 @@ Create a fleet organizational unit, which is used to manage each fleet, and add 
 # Shipyard
 Add a fleet unit to the shipyard construction queue to either construct ships from the templates assigned to it, to construct ships from templates that are missing, or to repair the ships in the fleet. A shipyard can only support the work of one fleet at a time.
 
+# Fuel
+A fleet must be fueled before it can be deployed to an operation. The amount of fuel required relates to the ship classes in the fleet (larger ships require more fuel). Fuel is expended to travel between star systems, for active fleet combat abilities in Secure operations, and for certain Survey operations. When a fleet has too little fuel to travel to a new system, the only option is to recall it to the Orbital for refueling. Fleets cannot transfer fuel between each other.
+
 # Accessible Space
 There are two primary areas of space the player can deploy their fleets to. The edge of the Primary Galaxy the Orbital system is situated in, and the dwarf galaxy that is accessed through the artificial wormhole. Depending on diplomatic relations, the player may be able to traverse through systems controlled by other Galactic powers in the Primary Galaxy.
