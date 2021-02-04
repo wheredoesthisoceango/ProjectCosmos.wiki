@@ -24,10 +24,15 @@ System information for the primary galaxy relates to trade value and diplomacy.
 System information for the dwarf galaxy relates to tapped and untapped resources in systems.
 
 # Star System View
-A view of the star system as a whole (system to scale?). Small objects such as fleets (composed of ships) and installations are represented by icons. Only large objects are visible such as suns, planets, large moons and large comets or asteroids. Asteroid belts filled with small asteroids are represented as a sort of fuzzy wheel.
+A view of the star system as a whole (system to scale?). Small objects such as their ships in fleets and Points of Interest are represented by icons. Only large objects are visible such as suns, planets, large moons and large comets or asteroids. Asteroid belts filled with small asteroids are represented as a sort of fuzzy wheel.
 
-The player can zoom out to see the whole system, at this range even planets would need to be represented by icons. The player can zoom in enough to see planets, rings and moons in detail, but fleets and installations will still be represented by icons. At the close zoom, small asteroids and comets would still likely not be visible, but would be represented by icons.
+The player can zoom out to see the whole system, at this range even planets would need to be represented by icons. The player can zoom in enough to see planets, rings and moons in detail, but fleets and points of interest will still be represented by icons. At the close zoom, small asteroids and comets would still likely not be visible, but would be represented by icons.
+
+The player can mouse over fleets and points of interest icons to get some information about them. If the player clicks on a fleet or P.o.I. icon they can get more detailed information. If it is a P.o.I. icon the player can perform actions relevant to the Operation the icon represents. For example, if the icon is for a Secure Point, and the player has a fleet staged to begin the Op, the player can begin the Op or cancel it and send the fleet elsewhere. If the fleet was already performing the Secure Point operation, the player would be able to use active fleet combat abilities.
 
 ## Secure Point Operation View
+A view of the Point of Interest that contains a Secure Point Operation. This is a very detailed view of fleets and installations when the Secure Operation is being performed, as friendly and enemy units engage in combat. Since the ships are visible, the camera must be placed close to the point of interest, with large stellar objects such as a planet, moon, gas giant, comet or sun in the background. 
+
+The player can zoom out far enough to see the whole battlefield, or close enough to inspect individual ships. The player can (potentially) mouse over a ship to get information about it (health, armor, hull, target). The player will have access to active fleet combat abilities in this view, through the UI.
 
 # Central Station View
