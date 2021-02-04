@@ -29,16 +29,19 @@ Weapons determine the magnitude of attack damage, rate of fire and effective ran
 * Armor is the primary defense against Lasers
 
 ## Sensors 
-Sensors determine crit chance and cloaked fleets. They are also used to detect Strange Phenomena and Anomalies.
+Sensors determine crit chance and cloaked fleets. Also used to detect Strange Phenomena.
 
-## Engines
-Determine how fast ship in a fleet get into effective weapons range and flanking while in combat. 
+## Sublight Drive
+Determine how fast ship in a fleet get into effective weapons range and flanking while in combat.
 
-## Power Core
-Determines the range of ships before needing refuelling and can be used in combat to boost the effectiveness of certain other systems.
+## FTL Drive
+Determines the range of ships before needing refuelling and the time it takes to make an FTL jump.
+
+## Reactor Core
+Determines how much power can be provided to other components.
 
 ## Distributed Compute
 Determines evasiveness and weapon targeting in combat.
 
 ## Centralized Compute
-Determines offensive and defensive electronic warfare capabilities. They are also used to perform initial analysis of Strange Phenomena and Anomalies.
+Determines offensive and defensive electronic warfare capabilities. Also used to perform analysis of Strange Phenomena.
