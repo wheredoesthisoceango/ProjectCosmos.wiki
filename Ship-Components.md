@@ -21,7 +21,7 @@ Weapons determine the magnitude of attack damage, rate of fire and effective ran
 * Fields are the primary defense against Railguns
 ### Torpedos (Subsystem)
 * Highest cost
-* Effective against ships with weak Point Defenses
+* Very effective against fields and armor
 * Point Defenses are the primary defense against Torpedos
 ### Lasers (Subsystem)
 * Lowest cost
