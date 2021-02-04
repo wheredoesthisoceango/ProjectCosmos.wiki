@@ -12,6 +12,6 @@ The player interacts through four views, the Orbital as a whole, individual Plat
 
 # Star System View
 
-## Secure Operation View
+## Secure Point Operation View
 
 # Central Station View
