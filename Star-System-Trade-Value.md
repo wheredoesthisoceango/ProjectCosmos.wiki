@@ -5,6 +5,7 @@ Just as the Orbital requires resources to function and grow, so to do the star s
 
 The growth of systems is limited by a lack of resources - if the player were to find a new source of resources (such as a never before explored dwarf galaxy) and invest them into star systems through trade, those systems trade value would grow as they could produce more stuff. Growth in one star system could ripple through the galaxy, drawing more investment to the initial system increasing its trade value and productivity in turn.
 
+# Trade Operations
 ## Raider
 - Plunder trade systems in main galaxy to fuel expansion
 - Plundered systems take time to regenerate their trade value, more defensive strength when regenerated
