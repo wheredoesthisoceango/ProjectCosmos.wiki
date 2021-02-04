@@ -11,10 +11,17 @@ A view of a single Plate, its terrain features and districts. From this view, th
 The player can zoom out to view the whole plate with low visual detail, or zoom in close to view a subsection of the plate with greater visual detail. The player can switch between active plates, but can only view one plate at a time?
 
 # Galaxy View 
+A view of the Dwarf galaxy, with the sun(s) of each system representing the system on the galaxy map and the hyperlanes between those systems. The player can zoom out to see the whole galaxy, with shaded and bordered areas corresponding to systems controlled by the alien entity, though they cannot interact with any system at this range. 
+
+The player can zoom in to see portions of the galaxy and can mouse over systems to see some details about them. The player can toggle between lenses that provide system information through color gradients.
+
+When the player clicks on a system, they are provided with a list of operations they can perform in the system. Selecting an operation will then lead the player to select a fleet(s) to perform the Op. Information about the likely outcome of pairing a fleet(s) with an Op will be displayed here. Once a fleet(s) is selected for the Op, the player can deploy the fleet(s) or cancel.
 
 ## Primary
+System information for the primary galaxy relates to trade value and diplomacy.
 
 ## Dwarf
+System information for the dwarf galaxy relates to tapped and untapped resources in systems.
 
 # Star System View
 
