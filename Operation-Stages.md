@@ -15,5 +15,5 @@ The fleet(s) will arrive at a staging point just beyond the Operation Point of I
 ## Perform
 The fleet performs whatever is required by the Operation. Once an operation has begun it will continue until complete, or it is interrupted by some external, non-player, factor.
 
-## Complete
+## Debrief
 Once the operation is complete, the player is notified of the result of the operation, and the fleet(s) (if they still exist) can then be deployed on another operation in the same system if one exists, or another system if they have the fuel, or recalled to the Orbital.
