@@ -1,4 +1,4 @@
-Space Exploration and Combat consists of exploring star systems to find Strange Phenomena and Anomalies, to scout for raw matter that can be harvested, and engaging in fleet combat to support the other exploration and resource collection. All space activities are conducted through Fleet Units.
+Exploration and Combat consists of exploring star systems to find Strange Phenomena, to scout for raw matter that can be harvested, and engaging in fleet combat to support the other exploration and resource collection. All space activities are conducted through Fleet Units.
 
 # Navy and Fleet Capacity
 The navy can support a limited number of fleets, and each fleet can support a limited number of ships. These limits can be raised through abilities in the research and play style paths.
