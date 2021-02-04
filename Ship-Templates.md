@@ -8,38 +8,48 @@ Each ship class can have at most 3 distinct templates, with customized power dis
 # Maintenance
 Larger ship classes require more Antimatter fuel to travel and have higher costs to build, repair and upgrade. In addition for Infiltrators, certain large ship classes cannot use stealth components.
 
+# Hull
+Every ship has a hull with some base health. Armor and fields are additional to the base hull. If the hull health reaches 0, the ship is destroyed.
+
 # Light and Heavy Ship Types
-Heavy ship classes cost more to construct, but their Railgun, Torpedo, Armor, Fields and Point Defense components follow better scaling curves. Light ship classes in addition to being cheaper to construct have better scaling curves for Lasers, Sensors and Engines. Both types for the same class field the same scale power core. For example, both light and heavy Frigates contain a power core capable of generating X energy.
+Heavy ship classes cost more to construct, but their Railgun, Torpedo, Armor and Fields components follow better scaling curves, in addition to higher base Hull health. Light ship classes in addition to being cheaper to construct have better scaling curves for Lasers, Point Defense, Sensors and Engines. Both types for the same class field the same scale power core. For example, both light and heavy Frigates contain a power core capable of generating X energy.
 
 # Starting Templates
 ## Gunship
 * **Purpose**: Fast, cheap, mostly only useful for early exploration. Later with upgrades and progression along the Raider Path can be useful in a swarm.
 * **Energy**: Each component requires X units of energy to function. Max X per component.
 * **Maintenance**: Cheap
+* **Hull**: 200
 
 ## Corvette
-* **Purpose**: Fast, effective against most pirates. With upgrades and progression along Operator Path can be useful for finding and analyzing Strange Phenomena and Anomalies. 
+* **Purpose**: Fast, effective against most pirates. With upgrades and progression along Operator Path can be useful for finding and analyzing Strange Phenomena. 
 * **Energy**: Each component requires X units of energy to function. Max X per component.
 * **Maintenance**: Cheap
+* **Hull**: 400
 
 ## Frigate (Light and Heavy)
-* **Purpose**: Effective against Remnant. Useful for non-Operators to find and analyze Strange Phenomena and Anomalies.
+* **Purpose**: Effective against Remnant. Useful for non-Operators to find and analyze Strange Phenomena.
 * **Energy**: Each component requires X units of energy to function. Max X per component.
 * **Maintenance**: Moderate
+* **Hull**: 800/1000
 
 # Research Locked Templates
 ## Destroyer (Light and Heavy)
 * **Purpose**: Slow, but can easily deal with smaller ship classes (if few enough in number)
 * **Energy**: Each component requires X units of energy to function. Max X per component.
+* **Hull**: 1500/1800
 
 ## Cruiser (Light and Heavy)
 * **Purpose**: Slow, excellent defenses, decent offense. System size scaling takes off here.
 * **Energy**: Each component requires X units of energy to function. Max X per component.
+* **Hull**: 2000/2400
 
 ## Battleship
 * **Purpose**: Very slow, overwhelming offense. Vulnerable to many small, fast moving targets.
 * **Energy**: Each component requires X units of energy to function. Max X per component.
+* **Hull**: 3000
 
 ## Dreadnought
 * **Purpose**: Very slow, glass cannon. Can one shot any ship class below, if it lands its shot.
 * **Energy**: Each component requires X units of energy to function. Max X per component.
+* **Hull**: 4200
