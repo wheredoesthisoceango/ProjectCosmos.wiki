@@ -47,7 +47,7 @@
     * [Galaxy View UI](https://github.com/TachikomaBot/ProjectCosmos/wiki/Galaxy-View-UI)
     * [Star System View UI](https://github.com/TachikomaBot/ProjectCosmos/wiki/Star-System-View-UI)
     * [Secure Point Operation UI](https://github.com/TachikomaBot/ProjectCosmos/wiki/Secure-Point-Operation-UI)
-    * [Strange Phenomena Collection UI](https://github.com/TachikomaBot/ProjectCosmos/wiki/Strange-Phenomena-Collection -UI)
+    * [Strange Phenomena Collection UI](https://github.com/TachikomaBot/ProjectCosmos/wiki/Strange-Phenomena-Collection-UI)
     * [Research UI](https://github.com/TachikomaBot/ProjectCosmos/wiki/Research-UI)
     * [Ruler Path UI](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ruler-Path-UI)
     * [Ship Customization UI](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Customization-UI)
