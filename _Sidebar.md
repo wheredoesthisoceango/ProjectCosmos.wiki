@@ -16,7 +16,7 @@
       * [Ship Components](https://github.com/TachikomaBot/ProjectCosmos/wiki/Ship-Components)
     * [Exploration and Combat](https://github.com/TachikomaBot/ProjectCosmos/wiki/Exploration-and-Combat)
       * [Operations](https://github.com/TachikomaBot/ProjectCosmos/wiki/Operations)
-      * [Operation Stages](https://github.com/TachikomaBot/ProjectCosmos/wiki/Operation-Stages)
+      * [Fleet Operation Game Loop](https://github.com/TachikomaBot/ProjectCosmos/wiki/Fleet-Operation-Gameloop)
       * [Points of Interest](https://github.com/TachikomaBot/ProjectCosmos/wiki/Points-of-Interest)
       * [System Trade Value](https://github.com/TachikomaBot/ProjectCosmos/wiki/System-Trade-Value)
       * [Strange Phenomena](https://github.com/TachikomaBot/ProjectCosmos/wiki/Strange-Phenomena)
