@@ -1,6 +1,6 @@
 Points of Interest are locations in star systems where Operations can take place. Point of Interest locations are noted below. Points of Interest that contain fleet operations only occur In Orbit locations.
 
-# Star
+# Star / Black Hole
 ## In Orbit 
 
 # Rocky Planet
