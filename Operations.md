@@ -1,8 +1,10 @@
 All operations take place at Points of Interest that are located in star systems.
 
 # Combat Operations
-## Secure Point
-Secure a P.o.I. in a system by destroying enemy installations or ships at that Point of Interest. During Fleet combat, the player can actively intervene to support their fleet(s) by activating abilities that consume antimatter fuel  
+## Secure
+Secure a P.o.I. in a system by destroying enemy installations or ships at that Point of Interest. During Fleet combat, the player can actively intervene to support their fleet(s) by activating abilities that consume antimatter fuel 
+
+## Sabotage?
 
 # Exploration Operations
 ## Survey Point
