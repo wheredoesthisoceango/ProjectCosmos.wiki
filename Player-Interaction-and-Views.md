@@ -15,7 +15,7 @@ A view of the Dwarf galaxy, with the sun(s) of each system representing the syst
 
 The player can zoom in to see portions of the galaxy and can mouse over systems to see some details about them. The player can toggle between lenses that provide system information through color gradients.
 
-When the player clicks on a system, they are provided with a list of operations they can perform in the system. Selecting an operation will then lead the player to select a fleet(s) to perform the Op. Information about the likely outcome of pairing a fleet(s) with an Op will be displayed here. Once a fleet(s) is selected for the Op, the player can deploy the fleet(s) or cancel.
+When the player clicks on a system, they are provided with a list of operations they can perform in the system. After selecting an operation in a system, the player can select one or more of their fleets to deploy on the operation. Information about the likely outcome of pairing a fleet(s) with an Op will be displayed for each selected fleet(s). The player can deploy the selected fleet(s) at any time, or cancel out of the Op and return to the system view if there are other Ops in it, or the Galaxy view.
 
 ## Primary
 System information for the primary galaxy relates to trade value and diplomacy.
