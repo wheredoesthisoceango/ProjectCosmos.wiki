@@ -1,5 +1,3 @@
-# Loop
-
 ## Prepare
 Fuel/Upgrade/Repair fleet at Orbital
 
