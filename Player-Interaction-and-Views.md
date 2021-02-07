@@ -1,7 +1,7 @@
 The player interacts through various view perspectives that they use to interact with all the game systems.
 
 # Orbital View
-A view of the whole Orbital as it rotates in space, along with the nearby shipyards, and streams of matter being conveyed into the Orbital for processing. The player can zoom out to see the whole Orbital system, and zoom in close enough to see rough details of the Plates (such as the presence and position of districts they have built). 
+A view of the whole Orbital as it rotates in space, along with the nearby shipyards, and streams of matter being conveyed along invisible tracks into the Orbital for processing. The player can zoom out to see the whole Orbital system, and zoom in close enough to see rough details of the Plates (such as the presence and position of districts they have built). 
 
 The camera stays fixed on the position of the Orbital as the focal point, but the player can rotate the camera around it to view the Orbital from different perspectives. The player cannot interact with the Orbital in this view, to perform any city building functions. 
 
