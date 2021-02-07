@@ -1,9 +1,10 @@
-# Primary Operations
 All operations take place at Points of Interest that are located in star systems.
 
+# Combat Operations
 ## Secure Point
 Secure a P.o.I. in a system by destroying enemy installations or ships at that Point of Interest. During Fleet combat, the player can actively intervene to support their fleet(s) by activating abilities that consume antimatter fuel  
 
+# Exploration Operations
 ## Survey Point
 Survey all potential P.o.I. in a system to discover strange phenomena and anomalies. A system can only be surveyed once it is clear of visible enemies. There are 3 types of survey, basic, intermediate, and advanced. Each type requires more time and better sensors to perform than the previous, but can also find rare Points. For example, intermediate surveys can reveal hidden hyperlanes.
 
