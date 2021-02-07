@@ -4,7 +4,7 @@ The game begins with 1 active Plate, but more can be built and added to the Orbi
 
 # What is an Orbital?
 
-The below description is shamelessly stolen from [A FEW NOTES ON THE CULTURE](http://www.vavatch.co.uk/books/banks/cultnote.htm) by author Iain M. Banks. It very likely has WAY too much detail, but I put it in just in case. Most of it won't be necessary, and the depiction in game will be different in many ways.
+The below description is shamelessly stolen from [A FEW NOTES ON THE CULTURE](http://www.vavatch.co.uk/books/banks/cultnote.htm) by author Iain M. Banks. It very likely has WAY too much information and detail, but I put it in for reference. Most of it won't be necessary, and the depiction in game will be different in many ways.
 
 > Perhaps the easiest way to envisage an Orbital is to compare it to the idea that inspired it (this sounds better than saying; Here's where I stole it from). If you know what a Ringworld is - invented by Larry Niven; a segment of a Dyson Sphere - then just discard the shadow-squares, shrink the whole thing till it's about three million kilometres across, and place in orbit around a suitable star, tilted just off the ecliptic; spin it to produce one gravity and that gives you an automatic 24-hour day-night cycle (roughly; the Culture's day is actually a bit longer). An elliptical orbit provides seasons.
 
