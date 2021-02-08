@@ -1,5 +1,7 @@
 Each ship template houses a power core that can generate a limited amount of energy in combat. Each component consumes that energy in combat, with the performance of the component scaling with the units of power provided. Larger ship classes can house larger power cores, allowing for higher scaling components.
 
+Each ship template has a set number of slots for Defense and Attack components.
+
 # Defense Components
 These slots and their components are optional.
 ## Fields
@@ -44,6 +46,9 @@ These slots and their components are optional. Weapons determine the magnitude o
 **Slot**: Offense
 
 **Desc**: Effective against fields. Armor is the primary defense against Lasers.
+
+# Drones
+These slots and their components are optional.
 
 # Core Components
 Each of these slots must be filled.
