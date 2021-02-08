@@ -4,38 +4,45 @@ Each ship template houses a power core that can generate a limited amount of ene
 These slots and their components are optional.
 ## Fields
 **Slot**: Defense
+
 **Desc**: Fields mitigate projectile damage.
 
 ## Stealth Generator
 **Slot**: Defense
+
 **Desc**: Tune their fields for stealth at the expense of damage prevention. Providing energy to this system raises the effectiveness of the stealth cloak.
 
 ## Armor 
 **Slot**: Defense
+
 **Desc**: Armor mitigates laser damage.
 
 ## Stealth Plating 
 **Slot**: Defense
+
 **Desc**: Reconfigure the shape of armor for stealth at the expense of damage prevention. Providing energy to this system raises the effectiveness of stealth armor.
 
 ## Point Defense
 **Slot**: Defense
+
 **Desc**: Point defenses counter torpedoes and attacking drones.
 
 # Weapons 
-These slots and their components are optional.
-Weapons determine the magnitude of attack damage, rate of fire and effective range (these two values are inversely linked). 
+These slots and their components are optional. Weapons determine the magnitude of attack damage, rate of fire and effective range (these two values are inversely linked). 
 
 ## Kinetics
 **Slot**: Offense
+
 **Desc**: Effective against armor. Fields are the primary defense against Kinetics.
 
 ## Torpedos
 **Slot**: Offense
+
 **Desc**: Very effective against fields and armor. Point Defenses are the primary defense against Torpedos.
 
 ## Lasers
 **Slot**: Offense
+
 **Desc**: Effective against fields. Armor is the primary defense against Lasers.
 
 # Core Components
@@ -43,24 +50,30 @@ Each of these slots must be filled.
 
 ## Sensors 
 **Slot**: Sensors
+
 **Desc**: Sensors determine crit chance and cloaked fleets. Also used to detect Strange Phenomena.
 
 ## Sublight Drive
 **Slot**: Sublight Drive
+
 **Desc**: Determine how fast ship in a fleet get into effective weapons range and flanking while in combat.
 
 ## FTL Drive
 **Slot**: FTL Drive
+
 **Desc**: Determines the range of ships before needing refuelling and the time it takes to make an FTL jump.
 
 ## Reactor Core
 **Slot**: Reactor Core
+
 **Desc**: Determines how much power can be provided to other components.
 
 ## Distributed Compute
 **Slot**: Distributed Compute
+
 **Desc**: Determines evasiveness, weapon targeting, drone effectiveness in combat.
 
 ## Centralized Compute
 **Slot**: Centralized Compute
+
 **Desc**: Determines offensive, defensive electronic warfare capabilities and drone effectiveness. Also used to perform analysis of Strange Phenomena.
