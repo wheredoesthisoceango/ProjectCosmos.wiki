@@ -30,7 +30,7 @@ These slots and their components are optional.
 **Desc**: Point defenses counter torpedoes and attacking drones.
 
 # Weapons 
-These slots and their components are optional. Weapons determine the magnitude of attack damage, rate of fire and effective range (these two values are inversely linked). 
+These slots and their components are optional.
 
 ## Kinetics
 **Slot**: Offense
@@ -49,6 +49,26 @@ These slots and their components are optional. Weapons determine the magnitude o
 
 # Drones
 These slots and their components are optional.
+
+## Offensive 
+**Slot**: Drone
+
+**Desc**: Designed to deal damage.
+
+## Defensive
+**Slot**: Drone
+
+**Desc**: Designed to mitigate incoming damage.
+
+## Maintenance
+**Slot**: Drone
+
+**Desc**: Designed to perform maintenance and repairs.
+
+## Research
+**Slot**: Drone
+
+**Desc**: Designed to perform research tasks.
 
 # Core Components
 Each of these slots must be filled.
