@@ -6,7 +6,7 @@ These slots and their components are optional.
 **Slot**: Defense
 **Desc**: Fields mitigate projectile damage.
 
-### Stealth Generator
+## Stealth Generator
 **Slot**: Defense
 **Desc**: Tune their fields for stealth at the expense of damage prevention. Providing energy to this system raises the effectiveness of the stealth cloak.
 
@@ -14,7 +14,7 @@ These slots and their components are optional.
 **Slot**: Defense
 **Desc**: Armor mitigates laser damage.
 
-### Stealth Plating 
+## Stealth Plating 
 **Slot**: Defense
 **Desc**: Reconfigure the shape of armor for stealth at the expense of damage prevention. Providing energy to this system raises the effectiveness of stealth armor.
 
@@ -22,19 +22,19 @@ These slots and their components are optional.
 **Slot**: Defense
 **Desc**: Point defenses counter torpedoes and attacking drones.
 
-## Weapons 
+# Weapons 
 These slots and their components are optional.
 Weapons determine the magnitude of attack damage, rate of fire and effective range (these two values are inversely linked). 
 
-### Kinetics
+## Kinetics
 **Slot**: Offense
 **Desc**: Effective against armor. Fields are the primary defense against Kinetics.
 
-### Torpedos
+## Torpedos
 **Slot**: Offense
 **Desc**: Very effective against fields and armor. Point Defenses are the primary defense against Torpedos.
 
-### Lasers
+## Lasers
 **Slot**: Offense
 **Desc**: Effective against fields. Armor is the primary defense against Lasers.
 
