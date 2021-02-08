@@ -12,7 +12,7 @@ These slots and their components are optional.
 ## Stealth Generator
 **Slot**: Defense
 
-**Desc**: Tune their fields for stealth at the expense of damage prevention. Providing energy to this system raises the effectiveness of the stealth cloak.
+**Desc**: Retunes fields to generate a stealth field at the expense of damage prevention.
 
 ## Armor 
 **Slot**: Defense
@@ -22,7 +22,7 @@ These slots and their components are optional.
 ## Stealth Plating 
 **Slot**: Defense
 
-**Desc**: Reconfigure the shape of armor for stealth at the expense of damage prevention. Providing energy to this system raises the effectiveness of stealth armor.
+**Desc**: Reconfigure the shape of armor for stealth at the expense of damage prevention.
 
 ## Point Defense
 **Slot**: Defense
