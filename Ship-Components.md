@@ -55,7 +55,7 @@ These slots and their components are optional.
 ## Plasma
 **Slot**: Offense
 
-**Desc**: Effective against fields. Armor is the primary defense against Lasers.
+**Desc**: Effective against hull. Armor and fields are the primary defense against Plasma.
 
 ## Electronic Warfare Intrusion Module
 **Slot**: Offense
