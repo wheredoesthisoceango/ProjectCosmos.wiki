@@ -3,12 +3,12 @@ Each ship template houses a power core that can generate a limited amount of ene
 ## Fields 
 Fields mitigate projectile damage.
 ### Stealth Generator (Subsystem)
-Infiltrators can tune their fields for stealth at the expense of damage prevention. Providing energy to this system raises the effectiveness of the stealth cloak.
+Tune their fields for stealth at the expense of damage prevention. Providing energy to this system raises the effectiveness of the stealth cloak.
 
 ## Armor 
 Armor mitigates laser damage.
 ### Stealth Plating (Subsystem)
-Infiltrators can reconfigure the shape of armor for stealth at the expense of damage prevention. Providing energy to this system raises the effectiveness of stealth armor.
+Reconfigure the shape of armor for stealth at the expense of damage prevention. Providing energy to this system raises the effectiveness of stealth armor.
 
 ## Point Defense
 PDs mitigate torpedo damage.
@@ -41,7 +41,7 @@ Determines the range of ships before needing refuelling and the time it takes to
 Determines how much power can be provided to other components.
 
 ## Distributed Compute
-Determines evasiveness and weapon targeting in combat.
+Determines evasiveness, weapon targeting, drone effectiveness in combat.
 
 ## Centralized Compute
-Determines offensive and defensive electronic warfare capabilities. Also used to perform analysis of Strange Phenomena.
+Determines offensive, defensive electronic warfare capabilities and drone effectiveness. Also used to perform analysis of Strange Phenomena.
