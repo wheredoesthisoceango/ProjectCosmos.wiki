@@ -15,41 +15,41 @@ Every ship has a hull with some base health. Armor and fields are additional to 
 Heavy ship classes cost more to construct, but their Railgun, Torpedo, Armor and Fields components follow better scaling curves, in addition to higher base Hull health. Light ship classes in addition to being cheaper to construct have better scaling curves for Lasers, Point Defense, Sensors and Engines. Both types for the same class field the same scale power core. For example, both light and heavy Frigates contain a power core capable of generating X energy.
 
 # Starting Templates
-## Gunship
-* **Purpose**: Fast, cheap, mostly only useful for early exploration. Later with upgrades and progression along the Raider Path can be useful in a swarm.
-* **Energy**: Each component requires X units of energy to function. Max X per component.
-* **Maintenance**: Cheap
-* **Hull**: 200
 
 ## Corvette
-* **Purpose**: Fast, effective against most pirates. With upgrades and progression along Operator Path can be useful for finding and analyzing Strange Phenomena. 
+* **Purpose**: Starter
 * **Energy**: Each component requires X units of energy to function. Max X per component.
 * **Maintenance**: Cheap
-* **Hull**: 400
+* **Hull**: 
 
 ## Frigate (Light and Heavy)
-* **Purpose**: Effective against Remnant. Useful for non-Operators to find and analyze Strange Phenomena.
+* **Purpose**:
 * **Energy**: Each component requires X units of energy to function. Max X per component.
 * **Maintenance**: Moderate
-* **Hull**: 800/1000
+* **Hull**:
 
 # Research Locked Templates
 ## Destroyer (Light and Heavy)
-* **Purpose**: Slow, but can easily deal with smaller ship classes (if few enough in number)
+* **Purpose**:
 * **Energy**: Each component requires X units of energy to function. Max X per component.
 * **Hull**: 1500/1800
 
 ## Cruiser (Light and Heavy)
-* **Purpose**: Slow, excellent defenses, decent offense. System size scaling takes off here.
+* **Purpose**:
 * **Energy**: Each component requires X units of energy to function. Max X per component.
-* **Hull**: 2000/2400
+* **Hull**: 
+
+## Carrier
+* **Purpose**: More drones + Fleet support
+* **Energy**: Each component requires X units of energy to function. Max X per component.
+* **Hull**: 
 
 ## Battleship
-* **Purpose**: Very slow, overwhelming offense. Vulnerable to many small, fast moving targets.
+* **Purpose**:
 * **Energy**: Each component requires X units of energy to function. Max X per component.
-* **Hull**: 3000
+* **Hull**: 
 
 ## Dreadnought
-* **Purpose**: Very slow, glass cannon. Can one shot any ship class below, if it lands its shot.
+* **Purpose**:
 * **Energy**: Each component requires X units of energy to function. Max X per component.
-* **Hull**: 4200
+* **Hull**: 
