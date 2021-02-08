@@ -29,6 +29,11 @@ These slots and their components are optional.
 
 **Desc**: Point defenses counter torpedoes and attacking drones.
 
+## Electronic Warfare Defense Barrier
+**Slot**: Defense
+
+**Desc**: EW Defense Barriers counter offensive hacks.
+
 # Weapons 
 These slots and their components are optional.
 
@@ -46,6 +51,16 @@ These slots and their components are optional.
 **Slot**: Offense
 
 **Desc**: Effective against fields. Armor is the primary defense against Lasers.
+
+## Plasma
+**Slot**: Offense
+
+**Desc**: Effective against fields. Armor is the primary defense against Lasers.
+
+## Electronic Warfare Intrusion Module
+**Slot**: Offense
+
+**Desc**: EW Intrusion Module performs offensive hacks.
 
 # Drones
 These slots and their components are optional.
@@ -96,9 +111,9 @@ Each of these slots must be filled.
 ## Distributed Compute
 **Slot**: Distributed Compute
 
-**Desc**: Determines evasiveness, weapon targeting, drone effectiveness in combat.
+**Desc**: Determines evasiveness and weapon targeting in combat.
 
 ## Centralized Compute
 **Slot**: Centralized Compute
 
-**Desc**: Determines offensive, defensive electronic warfare capabilities and drone effectiveness. Also used to perform analysis of Strange Phenomena.
+**Desc**: Determines offensive and defensive drone coordination and effectiveness. Also used to perform analysis of Strange Phenomena.
